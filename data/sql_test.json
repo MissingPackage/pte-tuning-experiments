@@ -1,0 +1,514 @@
+[
+  {
+    "prompt": "Task: Find average total_due grouped by plan in invoices, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, AVG(total_due) AS avg_total_due FROM invoices GROUP BY plan ORDER BY avg_total_due DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average weight_kg grouped by carrier in shipments, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT carrier, AVG(weight_kg) AS avg_weight_kg FROM shipments GROUP BY carrier ORDER BY avg_weight_kg DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total total_due per plan in invoices for billing_cycle = monthly.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, SUM(total_due) AS total_total_due FROM invoices WHERE billing_cycle = 'monthly' GROUP BY plan ORDER BY total_total_due DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find average total_due grouped by plan in invoices, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, AVG(total_due) AS avg_total_due FROM invoices GROUP BY plan ORDER BY avg_total_due DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total copies_sold per category in books for pub_year = 2023.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT category, SUM(copies_sold) AS total_copies_sold FROM books WHERE pub_year = 2023 GROUP BY category ORDER BY total_copies_sold DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 3 invoices by total_due where billing_cycle is monthly.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT invoice_id, total_due FROM invoices WHERE billing_cycle = 'monthly' ORDER BY total_due DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in invoices with plan equal to starter and total_due greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT COUNT(*) AS match_count FROM invoices WHERE plan = 'starter' AND total_due > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in shipments with carrier equal to FedEx and weight_kg greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT COUNT(*) AS match_count FROM shipments WHERE carrier = 'FedEx' AND weight_kg > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in shipments with carrier equal to FedEx and weight_kg greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT COUNT(*) AS match_count FROM shipments WHERE carrier = 'FedEx' AND weight_kg > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average total_due grouped by plan in invoices, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, AVG(total_due) AS avg_total_due FROM invoices GROUP BY plan ORDER BY avg_total_due DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average weight_kg grouped by carrier in shipments, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT carrier, AVG(weight_kg) AS avg_weight_kg FROM shipments GROUP BY carrier ORDER BY avg_weight_kg DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total weight_kg per carrier in shipments for hub = SIN.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT carrier, SUM(weight_kg) AS total_weight_kg FROM shipments WHERE hub = 'SIN' GROUP BY carrier ORDER BY total_weight_kg DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in books with category equal to History and copies_sold greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT COUNT(*) AS match_count FROM books WHERE category = 'History' AND copies_sold > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 invoices by total_due where billing_cycle is annual.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT invoice_id, total_due FROM invoices WHERE billing_cycle = 'annual' ORDER BY total_due DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average copies_sold grouped by category in books, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT category, AVG(copies_sold) AS avg_copies_sold FROM books GROUP BY category ORDER BY avg_copies_sold DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total total_due per plan in invoices for billing_cycle = annual.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, SUM(total_due) AS total_total_due FROM invoices WHERE billing_cycle = 'annual' GROUP BY plan ORDER BY total_total_due DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find average total_due grouped by plan in invoices, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, AVG(total_due) AS avg_total_due FROM invoices GROUP BY plan ORDER BY avg_total_due DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 3 invoices by total_due where billing_cycle is monthly.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT invoice_id, total_due FROM invoices WHERE billing_cycle = 'monthly' ORDER BY total_due DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 shipments by weight_kg where hub is DXB.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT tracking_id, weight_kg FROM shipments WHERE hub = 'DXB' ORDER BY weight_kg DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show tracking_id and weight_kg from shipments where carrier is FedEx and weight_kg >= 10000, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT tracking_id, weight_kg FROM shipments WHERE carrier = 'FedEx' AND weight_kg >= 10000 ORDER BY weight_kg DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show tracking_id and weight_kg from shipments where carrier is Maersk and weight_kg >= 50000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT tracking_id, weight_kg FROM shipments WHERE carrier = 'Maersk' AND weight_kg >= 50000 ORDER BY weight_kg DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total copies_sold per category in books for pub_year = 2025.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT category, SUM(copies_sold) AS total_copies_sold FROM books WHERE pub_year = 2025 GROUP BY category ORDER BY total_copies_sold DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find average total_due grouped by plan in invoices, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, AVG(total_due) AS avg_total_due FROM invoices GROUP BY plan ORDER BY avg_total_due DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 shipments by weight_kg where hub is AMS.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT tracking_id, weight_kg FROM shipments WHERE hub = 'AMS' ORDER BY weight_kg DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show isbn and copies_sold from books where category is Computing and copies_sold >= 50000, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE category = 'Computing' AND copies_sold >= 50000 ORDER BY copies_sold DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total total_due per plan in invoices for billing_cycle = monthly.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, SUM(total_due) AS total_total_due FROM invoices WHERE billing_cycle = 'monthly' GROUP BY plan ORDER BY total_total_due DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show isbn and copies_sold from books where category is Computing and copies_sold >= 10000, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE category = 'Computing' AND copies_sold >= 10000 ORDER BY copies_sold DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 books by copies_sold where pub_year is 2023.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE pub_year = 2023 ORDER BY copies_sold DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 books by copies_sold where pub_year is 2023.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE pub_year = 2023 ORDER BY copies_sold DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show invoice_id and total_due from invoices where plan is starter and total_due >= 50, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT invoice_id, total_due FROM invoices WHERE plan = 'starter' AND total_due >= 50 ORDER BY total_due DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total copies_sold per category in books for pub_year = 2025.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT category, SUM(copies_sold) AS total_copies_sold FROM books WHERE pub_year = 2025 GROUP BY category ORDER BY total_copies_sold DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show isbn and copies_sold from books where category is Physics and copies_sold >= 100, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE category = 'Physics' AND copies_sold >= 100 ORDER BY copies_sold DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in books with category equal to Physics and copies_sold greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT COUNT(*) AS match_count FROM books WHERE category = 'Physics' AND copies_sold > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average weight_kg grouped by carrier in shipments, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT carrier, AVG(weight_kg) AS avg_weight_kg FROM shipments GROUP BY carrier ORDER BY avg_weight_kg DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total total_due per plan in invoices for billing_cycle = monthly.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, SUM(total_due) AS total_total_due FROM invoices WHERE billing_cycle = 'monthly' GROUP BY plan ORDER BY total_total_due DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 shipments by weight_kg where hub is SIN.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT tracking_id, weight_kg FROM shipments WHERE hub = 'SIN' ORDER BY weight_kg DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 books by copies_sold where pub_year is 2025.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE pub_year = 2025 ORDER BY copies_sold DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total copies_sold per category in books for pub_year = 2023.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT category, SUM(copies_sold) AS total_copies_sold FROM books WHERE pub_year = 2023 GROUP BY category ORDER BY total_copies_sold DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total weight_kg per carrier in shipments for hub = SIN.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT carrier, SUM(weight_kg) AS total_weight_kg FROM shipments WHERE hub = 'SIN' GROUP BY carrier ORDER BY total_weight_kg DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total total_due per plan in invoices for billing_cycle = annual.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, SUM(total_due) AS total_total_due FROM invoices WHERE billing_cycle = 'annual' GROUP BY plan ORDER BY total_total_due DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total total_due per plan in invoices for billing_cycle = monthly.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, SUM(total_due) AS total_total_due FROM invoices WHERE billing_cycle = 'monthly' GROUP BY plan ORDER BY total_total_due DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total total_due per plan in invoices for billing_cycle = monthly.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, SUM(total_due) AS total_total_due FROM invoices WHERE billing_cycle = 'monthly' GROUP BY plan ORDER BY total_total_due DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total total_due per plan in invoices for billing_cycle = annual.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, SUM(total_due) AS total_total_due FROM invoices WHERE billing_cycle = 'annual' GROUP BY plan ORDER BY total_total_due DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show invoice_id and total_due from invoices where plan is pro and total_due >= 10000, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT invoice_id, total_due FROM invoices WHERE plan = 'pro' AND total_due >= 10000 ORDER BY total_due DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in books with category equal to History and copies_sold greater than 100.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT COUNT(*) AS match_count FROM books WHERE category = 'History' AND copies_sold > 100;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total weight_kg per carrier in shipments for hub = FRA.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT carrier, SUM(weight_kg) AS total_weight_kg FROM shipments WHERE hub = 'FRA' GROUP BY carrier ORDER BY total_weight_kg DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in books with category equal to Physics and copies_sold greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT COUNT(*) AS match_count FROM books WHERE category = 'Physics' AND copies_sold > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average weight_kg grouped by carrier in shipments, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT carrier, AVG(weight_kg) AS avg_weight_kg FROM shipments GROUP BY carrier ORDER BY avg_weight_kg DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show invoice_id and total_due from invoices where plan is starter and total_due >= 1000, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT invoice_id, total_due FROM invoices WHERE plan = 'starter' AND total_due >= 1000 ORDER BY total_due DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in books with category equal to History and copies_sold greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT COUNT(*) AS match_count FROM books WHERE category = 'History' AND copies_sold > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average copies_sold grouped by category in books, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT category, AVG(copies_sold) AS avg_copies_sold FROM books GROUP BY category ORDER BY avg_copies_sold DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average total_due grouped by plan in invoices, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, AVG(total_due) AS avg_total_due FROM invoices GROUP BY plan ORDER BY avg_total_due DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total weight_kg per carrier in shipments for hub = FRA.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT carrier, SUM(weight_kg) AS total_weight_kg FROM shipments WHERE hub = 'FRA' GROUP BY carrier ORDER BY total_weight_kg DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show isbn and copies_sold from books where category is Fiction and copies_sold >= 1000, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE category = 'Fiction' AND copies_sold >= 1000 ORDER BY copies_sold DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total total_due per plan in invoices for billing_cycle = monthly.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"invoices\", \"sql\": \"SELECT plan, SUM(total_due) AS total_total_due FROM invoices WHERE billing_cycle = 'monthly' GROUP BY plan ORDER BY total_total_due DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "invoices",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in shipments with carrier equal to DHL and weight_kg greater than 50000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT COUNT(*) AS match_count FROM shipments WHERE carrier = 'DHL' AND weight_kg > 50000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show isbn and copies_sold from books where category is Computing and copies_sold >= 50000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE category = 'Computing' AND copies_sold >= 50000 ORDER BY copies_sold DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total copies_sold per category in books for pub_year = 2021.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT category, SUM(copies_sold) AS total_copies_sold FROM books WHERE pub_year = 2021 GROUP BY category ORDER BY total_copies_sold DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in books with category equal to History and copies_sold greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT COUNT(*) AS match_count FROM books WHERE category = 'History' AND copies_sold > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 books by copies_sold where pub_year is 2023.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE pub_year = 2023 ORDER BY copies_sold DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 3 books by copies_sold where pub_year is 2018.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT isbn, copies_sold FROM books WHERE pub_year = 2018 ORDER BY copies_sold DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show tracking_id and weight_kg from shipments where carrier is Maersk and weight_kg >= 1000, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT tracking_id, weight_kg FROM shipments WHERE carrier = 'Maersk' AND weight_kg >= 1000 ORDER BY weight_kg DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total copies_sold per category in books for pub_year = 2018.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"books\", \"sql\": \"SELECT category, SUM(copies_sold) AS total_copies_sold FROM books WHERE pub_year = 2018 GROUP BY category ORDER BY total_copies_sold DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "books",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show tracking_id and weight_kg from shipments where carrier is FedEx and weight_kg >= 10000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"shipments\", \"sql\": \"SELECT tracking_id, weight_kg FROM shipments WHERE carrier = 'FedEx' AND weight_kg >= 10000 ORDER BY weight_kg DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "shipments",
+      "pattern": 4
+    }
+  }
+]

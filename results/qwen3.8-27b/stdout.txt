@@ -1,0 +1,258 @@
+start Sat Dec 19 18:49:07 UTC 2026
+name, memory.total [MiB]
+NVIDIA H100 80GB HBM3, 81559 MiB
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+2.8.0+cu128 5.27.1 True
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:304: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Fetching 29 files:   0%|          | 0/29 [00:00<?, ?it/s]Fetching 29 files: 100%|██████████| 29/29 [00:00<00:00, 814.75it/s]
+/root/bench/test_periodic.py:21: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  d = float((a - b).abs().max())
+in=4096 out=256: P=2 k=1 U=256 groups=8
+PASS identity == linear: max|diff|=6.258e-07
+PASS soft STE tau=1.0 == repo: max|diff|=0.000e+00
+PASS soft STE tau=0.25 == repo: max|diff|=0.000e+00
+  candidates equal to repo: True (16)
+PASS pruned 8 edits == literal page swap: max|diff|=6.258e-07
+  base vs swapped max diff 1.423 (must be > 0)
+  grad norm on logits 2.196e-02
+in=1024 out=512: P=1 k=2 U=256 groups=8
+PASS identity == linear: max|diff|=0.000e+00
+PASS soft STE tau=1.0 == repo: max|diff|=0.000e+00
+PASS soft STE tau=0.25 == repo: max|diff|=0.000e+00
+  candidates equal to repo: True (8)
+PASS pruned 4 edits == literal page swap: max|diff|=0.000e+00
+  base vs swapped max diff 2.031 (must be > 0)
+  grad norm on logits 1.874e-02
+in=5120 out=256: P=5 k=2 U=128 groups=4
+PASS identity == linear: max|diff|=1.013e-06
+PASS pruned 10 edits == literal page swap: max|diff|=1.013e-06
+  base vs swapped max diff 1.256 (must be > 0)
+  grad norm on logits 5.677e-03
+in=2048 out=128: P=1 k=1 U=128 groups=4
+PASS identity == linear: max|diff|=0.000e+00
+PASS pruned 2 edits == literal page swap: max|diff|=0.000e+00
+  base vs swapped max diff 1.791 (must be > 0)
+  grad norm on logits 5.146e-03
+ALL PASS
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:304: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|██████████| 10/10 [00:00<00:00, 688.45it/s]
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:304: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Detected NVIDIA Hopper (sm90) with Triton 3.4.0. Triton 3.9.0 or newer is recommended for Hopper and Blackwell. Please consider upgrading Triton.
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 8411.11it/s]
+[18:49:24] loaded Qwen3_5ForCausalLM /root/models/qwen3.5-0.8b on cuda:0 in 5.2s layers=[8, 10, 12, 14, 16, 18, 20, 22] lora1=14 layer_list=model.layers n=24 gate_proj=(3584, 1024)
+[18:49:24] RUN qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|pte|0|0.08
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[18:49:25]   identity check: base 0.814877 pte-identity 0.814877
+/root/bench/pte_bench.py:334: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  log(f"  step {step}/{steps} loss={float(loss):.4f}{extra}")
+[18:50:19]   step 1/200 loss=0.8731 kl=0.0000 hard=0
+[18:50:29]   step 50/200 loss=0.4269 kl=0.1361 hard=444
+[18:50:37]   step 100/200 loss=0.0740 kl=0.1959 hard=448
+[18:50:44]   step 150/200 loss=0.0801 kl=0.0993 hard=448
+[18:50:51]   step 200/200 loss=0.3907 kl=0.1097 hard=448
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[18:50:53] DONE qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|pte|0|0.08 {"phase": "main", "task": "realsql", "method": "pte", "seed": 0, "lr": 0.08, "probe_nll_pte_identity": 0.814877, "probe_nll_base": 0.814877, "train_seconds": 86.7, "raw_active_edits": 448, "adapter_bytes_theory": 3616, "entries": 448, "test_nll": 0.37321, "wikitext_ppl": 35.9359, "general_ppl": 10.1495, "exact": 3, "n_test": 16, "exact_rate": 0.1875, "format_rate": 1.0, "eval_seconds": 1.2}
+[18:50:53] RUN qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|pt3|0|0.01
+[18:50:53]   step 1/200 loss=0.9353
+[18:50:57]   step 50/200 loss=0.3693
+[18:51:02]   step 100/200 loss=0.0546
+[18:51:07]   step 150/200 loss=0.0890
+[18:51:12]   step 200/200 loss=0.4060
+[18:51:13] DONE qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|pt3|0|0.01 {"phase": "main", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.01, "train_seconds": 19.1, "adapter_bytes_theory": 6144, "test_nll": 0.3295, "wikitext_ppl": 36.0179, "general_ppl": 9.6445, "exact": 5, "n_test": 16, "exact_rate": 0.3125, "format_rate": 1.0, "eval_seconds": 1.0}
+[18:51:13] RUN qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|lora1_1L|0|0.01
+[18:51:13]   step 1/200 loss=0.8574
+[18:51:16]   step 50/200 loss=0.4647
+[18:51:19]   step 100/200 loss=0.0674
+[18:51:22]   step 150/200 loss=0.0615
+[18:51:25]   step 200/200 loss=0.2429
+[18:51:26] DONE qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|lora1_1L|0|0.01 {"phase": "main", "task": "realsql", "method": "lora1_1L", "seed": 0, "lr": 0.01, "train_seconds": 12.3, "adapter_bytes_theory": 9216, "test_nll": 0.33644, "wikitext_ppl": 32.9929, "general_ppl": 9.8561, "exact": 6, "n_test": 16, "exact_rate": 0.375, "format_rate": 1.0, "eval_seconds": 1.0}
+[18:51:26] RUN qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|lora1_8L|0|0.003
+[18:51:26]   step 1/200 loss=0.8574
+[18:51:30]   step 50/200 loss=0.4367
+[18:51:34]   step 100/200 loss=0.0289
+[18:51:38]   step 150/200 loss=0.0227
+[18:51:41]   step 200/200 loss=0.0681
+[18:51:42] DONE qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|lora1_8L|0|0.003 {"phase": "main", "task": "realsql", "method": "lora1_8L", "seed": 0, "lr": 0.003, "train_seconds": 15.2, "adapter_bytes_theory": 73728, "test_nll": 0.20333, "wikitext_ppl": 35.6495, "general_ppl": 9.5556, "exact": 9, "n_test": 16, "exact_rate": 0.5625, "format_rate": 1.0, "eval_seconds": 1.0}
+[18:51:42] RUN qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|lora8_8L|0|0.003
+[18:51:42]   step 1/200 loss=0.8574
+[18:51:46]   step 50/200 loss=0.4994
+[18:51:50]   step 100/200 loss=0.0672
+[18:51:54]   step 150/200 loss=0.0171
+[18:51:58]   step 200/200 loss=0.0362
+[18:51:59] DONE qwen3.5-0.8b|steps200|bs4|budget4092|L8,10,12,14,16,18,20,22|l114|me16|mn48|wt4x256|main|realsql|lora8_8L|0|0.003 {"phase": "main", "task": "realsql", "method": "lora8_8L", "seed": 0, "lr": 0.003, "train_seconds": 15.4, "adapter_bytes_theory": 589824, "test_nll": 0.14449, "wikitext_ppl": 38.0354, "general_ppl": 10.609, "exact": 9, "n_test": 16, "exact_rate": 0.5625, "format_rate": 1.0, "eval_seconds": 1.4}
+[18:51:59] ALL DONE in 161s; base gate_proj sha256 unchanged
+stage0 pte: {'raw_active_edits': 448, 'entries': 448, 'probe_nll_base': 0.814877, 'probe_nll_pte_identity': 0.814877, 'test_nll': 0.37321, 'train_seconds': 86.7}
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:304: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Detected NVIDIA Hopper (sm90) with Triton 3.4.0. Triton 3.9.0 or newer is recommended for Hopper and Blackwell. Please consider upgrading Triton.
+Loading weights:   0%|          | 0/851 [00:00<?, ?it/s]Loading weights: 100%|██████████| 851/851 [00:00<00:00, 8645.83it/s]
+[18:52:29] loaded Qwen3_5ForCausalLM /root/models/qwen3.8-27b on cuda:0 in 25.7s layers=[21, 27, 32, 37, 43, 48, 53, 59] lora1=37 layer_list=model.layers n=64 gate_proj=(17408, 5120)
+[18:52:32] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.04
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[18:53:06]   identity check: base 0.585845 pte-identity 0.586448
+/root/bench/pte_bench.py:334: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  log(f"  step {step}/{steps} loss={float(loss):.4f}{extra}")
+[18:53:54]   step 1/200 loss=0.6076 kl=0.0000 hard=0
+[18:54:17]   step 50/200 loss=0.4215 kl=0.0108 hard=2431
+[18:54:39]   step 100/200 loss=0.0190 kl=0.0017 hard=2085
+[18:55:00]   step 150/200 loss=0.0179 kl=0.0031 hard=2141
+[18:55:22]   step 200/200 loss=0.1281 kl=0.0042 hard=2450
+[18:55:24] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.04 {"phase": "sweep", "task": "realsql", "method": "pte", "seed": 0, "lr": 0.04, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 136.0, "raw_active_edits": 2450, "adapter_bytes_theory": 19632, "entries": 2450, "dev_nll": 0.07589, "eval_seconds": 1.5}
+[18:55:24] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.08
+[18:55:26]   identity check: base 0.585845 pte-identity 0.586448
+[18:55:26]   step 1/200 loss=0.6076 kl=0.0000 hard=0
+[18:55:51]   step 50/200 loss=0.3943 kl=0.0082 hard=3199
+[18:56:16]   step 100/200 loss=0.0214 kl=0.0023 hard=2756
+[18:56:40]   step 150/200 loss=0.0097 kl=0.0037 hard=3396
+[18:57:04]   step 200/200 loss=0.0670 kl=0.0069 hard=3573
+[18:57:06] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.08 {"phase": "sweep", "task": "realsql", "method": "pte", "seed": 0, "lr": 0.08, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 98.1, "raw_active_edits": 3573, "adapter_bytes_theory": 28616, "entries": 3573, "dev_nll": 0.0697, "eval_seconds": 1.5}
+[18:57:06] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.16
+[18:57:07]   identity check: base 0.585845 pte-identity 0.586448
+[18:57:08]   step 1/200 loss=0.6076 kl=0.0000 hard=0
+[18:57:32]   step 50/200 loss=0.3380 kl=0.0055 hard=3663
+[18:57:56]   step 100/200 loss=0.0210 kl=0.0061 hard=3997
+[18:58:21]   step 150/200 loss=0.0075 kl=0.0033 hard=4084
+[18:58:45]   step 200/200 loss=0.0299 kl=0.0069 hard=4099
+[18:58:48] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.16 {"phase": "sweep", "task": "realsql", "method": "pte", "seed": 0, "lr": 0.16, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 97.7, "raw_active_edits": 4099, "adapter_bytes_theory": 32768, "entries": 4092, "dev_nll": 0.07057, "eval_seconds": 1.5}
+[18:58:48] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.001
+[18:58:48]   step 1/200 loss=0.6727
+[18:59:04]   step 50/200 loss=0.4978
+[18:59:19]   step 100/200 loss=0.0572
+[18:59:35]   step 150/200 loss=0.0321
+[18:59:49]   step 200/200 loss=0.2697
+[18:59:51] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.001 {"phase": "sweep", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.001, "train_seconds": 61.5, "adapter_bytes_theory": 30720, "dev_nll": 0.11722, "eval_seconds": 1.4}
+[18:59:51] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.003
+[18:59:51]   step 1/200 loss=0.6727
+[19:00:06]   step 50/200 loss=0.3801
+[19:00:20]   step 100/200 loss=0.0574
+[19:00:35]   step 150/200 loss=0.0262
+[19:00:49]   step 200/200 loss=0.2827
+[19:00:51] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.003 {"phase": "sweep", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.003, "train_seconds": 58.3, "adapter_bytes_theory": 30720, "dev_nll": 0.11478, "eval_seconds": 1.4}
+[19:00:51] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.01
+[19:00:51]   step 1/200 loss=0.6727
+[19:01:05]   step 50/200 loss=0.4469
+[19:01:20]   step 100/200 loss=0.0442
+[19:01:34]   step 150/200 loss=0.0445
+[19:01:49]   step 200/200 loss=0.2622
+[19:01:50] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.01 {"phase": "sweep", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.01, "train_seconds": 57.9, "adapter_bytes_theory": 30720, "dev_nll": 0.10061, "eval_seconds": 1.4}
+[19:01:50] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.03
+[19:01:51]   step 1/200 loss=0.6727
+[19:02:04]   step 50/200 loss=0.4899
+[19:02:19]   step 100/200 loss=0.1035
+[19:02:33]   step 150/200 loss=0.0348
+[19:02:48]   step 200/200 loss=0.2741
+[19:02:49] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.03 {"phase": "sweep", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.03, "train_seconds": 57.4, "adapter_bytes_theory": 30720, "dev_nll": 0.11824, "eval_seconds": 1.4}
+[19:02:49] best lr from sweep: {'pte': 0.08, 'pt3': 0.01}
+[19:02:49] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|base|0|0.0
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[19:03:45] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|base|0|0.0 {"phase": "main", "task": "realsql", "method": "base", "seed": 0, "lr": 0.0, "adapter_bytes_theory": 0, "test_nll": 0.61178, "wikitext_ppl": 11.1154, "general_ppl": 3.8902, "exact": 23, "n_test": 200, "exact_rate": 0.115, "format_rate": 0.99, "eval_seconds": 56.2}
+[19:03:45] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|0|0.08
+[19:03:47]   identity check: base 0.585845 pte-identity 0.586448
+[19:03:47]   step 1/200 loss=0.6076 kl=0.0000 hard=0
+[19:04:11]   step 50/200 loss=0.3761 kl=0.0070 hard=3111
+[19:04:34]   step 100/200 loss=0.0265 kl=0.0020 hard=2749
+[19:04:56]   step 150/200 loss=0.0098 kl=0.0029 hard=3416
+[19:05:19]   step 200/200 loss=0.0665 kl=0.0048 hard=3574
+[19:05:44] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|0|0.08 {"phase": "main", "task": "realsql", "method": "pte", "seed": 0, "lr": 0.08, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 92.6, "raw_active_edits": 3574, "adapter_bytes_theory": 28624, "entries": 3574, "test_nll": 0.08761, "wikitext_ppl": 11.1175, "general_ppl": 3.8891, "exact": 134, "n_test": 200, "exact_rate": 0.67, "format_rate": 1.0, "eval_seconds": 24.2}
+[19:05:44] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|1|0.08
+[19:05:45]   identity check: base 0.585845 pte-identity 0.586448
+[19:05:46]   step 1/200 loss=0.6578 kl=0.0000 hard=0
+[19:06:08]   step 50/200 loss=0.0553 kl=0.0077 hard=3021
+[19:06:31]   step 100/200 loss=0.1123 kl=0.0043 hard=2725
+[19:06:54]   step 150/200 loss=0.0265 kl=0.0031 hard=3238
+[19:07:17]   step 200/200 loss=0.0438 kl=0.0147 hard=3429
+[19:07:41] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|1|0.08 {"phase": "main", "task": "realsql", "method": "pte", "seed": 1, "lr": 0.08, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 92.0, "raw_active_edits": 3429, "adapter_bytes_theory": 27464, "entries": 3429, "test_nll": 0.08809, "wikitext_ppl": 11.1469, "general_ppl": 3.8796, "exact": 134, "n_test": 200, "exact_rate": 0.67, "format_rate": 1.0, "eval_seconds": 23.1}
+[19:07:41] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|2|0.08
+[19:07:43]   identity check: base 0.585845 pte-identity 0.586448
+[19:07:43]   step 1/200 loss=0.6845 kl=0.0000 hard=0
+[19:08:06]   step 50/200 loss=0.0802 kl=0.0041 hard=2949
+[19:08:28]   step 100/200 loss=0.2291 kl=0.0036 hard=2817
+[19:08:50]   step 150/200 loss=0.0206 kl=0.0032 hard=3553
+[19:09:12]   step 200/200 loss=0.0604 kl=0.0016 hard=3629
+[19:09:37] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|2|0.08 {"phase": "main", "task": "realsql", "method": "pte", "seed": 2, "lr": 0.08, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 89.7, "raw_active_edits": 3629, "adapter_bytes_theory": 29064, "entries": 3629, "test_nll": 0.08846, "wikitext_ppl": 11.1299, "general_ppl": 3.8802, "exact": 130, "n_test": 200, "exact_rate": 0.65, "format_rate": 1.0, "eval_seconds": 23.1}
+[19:09:37] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|0|0.01
+[19:09:37]   step 1/200 loss=0.6727
+[19:09:50]   step 50/200 loss=0.3368
+[19:10:03]   step 100/200 loss=0.0259
+[19:10:17]   step 150/200 loss=0.0223
+[19:10:31]   step 200/200 loss=0.2726
+[19:10:54] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|0|0.01 {"phase": "main", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.01, "train_seconds": 54.4, "adapter_bytes_theory": 30720, "test_nll": 0.12445, "wikitext_ppl": 12.8257, "general_ppl": 4.0975, "exact": 111, "n_test": 200, "exact_rate": 0.555, "format_rate": 1.0, "eval_seconds": 23.1}
+[19:10:54] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|1|0.01
+[19:10:55]   step 1/200 loss=0.7542
+[19:11:08]   step 50/200 loss=0.1793
+[19:11:22]   step 100/200 loss=0.1647
+[19:11:36]   step 150/200 loss=0.0789
+[19:11:49]   step 200/200 loss=0.0492
+[19:12:10] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|1|0.01 {"phase": "main", "task": "realsql", "method": "pt3", "seed": 1, "lr": 0.01, "train_seconds": 54.5, "adapter_bytes_theory": 30720, "test_nll": 0.14281, "wikitext_ppl": 13.3967, "general_ppl": 4.3468, "exact": 103, "n_test": 200, "exact_rate": 0.515, "format_rate": 0.985, "eval_seconds": 21.2}
+[19:12:10] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|2|0.01
+[19:12:11]   step 1/200 loss=0.7147
+[19:12:24]   step 50/200 loss=0.2501
+[19:12:37]   step 100/200 loss=0.3891
+[19:12:51]   step 150/200 loss=0.1402
+[19:13:05]   step 200/200 loss=0.2466
+[19:13:30] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|2|0.01 {"phase": "main", "task": "realsql", "method": "pt3", "seed": 2, "lr": 0.01, "train_seconds": 54.9, "adapter_bytes_theory": 30720, "test_nll": 0.2228, "wikitext_ppl": 16.6207, "general_ppl": 6.6008, "exact": 65, "n_test": 200, "exact_rate": 0.325, "format_rate": 1.0, "eval_seconds": 24.7}
+[19:13:30] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|random_pte|0|0.0
+[19:14:09] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|random_pte|0|0.0 {"phase": "main", "task": "realsql", "method": "random_pte", "seed": 0, "lr": 0.0, "adapter_bytes_theory": 32768, "entries": 4092, "test_nll": 0.60135, "wikitext_ppl": 11.1992, "general_ppl": 3.8888, "exact": 22, "n_test": 200, "exact_rate": 0.11, "format_rate": 0.995, "eval_seconds": 39.0}
+[19:14:12] ALL DONE in 1329s; base gate_proj sha256 unchanged
+/usr/local/lib/python3.12/dist-packages/huggingface_hub/constants.py:304: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Detected NVIDIA Hopper (sm90) with Triton 3.4.0. Triton 3.9.0 or newer is recommended for Hopper and Blackwell. Please consider upgrading Triton.
+Loading weights:   0%|          | 0/851 [00:00<?, ?it/s]Loading weights:  83%|████████▎ | 708/851 [00:00<00:00, 7079.42it/s]Loading weights: 100%|██████████| 851/851 [00:00<00:00, 8252.13it/s]
+[19:14:42] loaded Qwen3_5ForCausalLM /root/models/qwen3.8-27b on cuda:0 in 26.2s layers=[21, 27, 32, 37, 43, 48, 53, 59] lora1=37 layer_list=model.layers n=64 gate_proj=(17408, 5120)
+[19:14:45] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_1L|0|0.003
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/bench/pte_bench.py:334: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  log(f"  step {step}/{steps} loss={float(loss):.4f}{extra}")
+[19:14:47]   step 1/200 loss=0.6065
+[19:14:55]   step 50/200 loss=0.3360
+[19:15:05]   step 100/200 loss=0.0254
+[19:15:14]   step 150/200 loss=0.0101
+[19:15:23]   step 200/200 loss=0.0289
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[19:15:43] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_1L|0|0.003 {"phase": "main", "task": "realsql", "method": "lora1_1L", "seed": 0, "lr": 0.003, "train_seconds": 37.4, "adapter_bytes_theory": 45056, "test_nll": 0.07693, "wikitext_ppl": 11.2145, "general_ppl": 3.9409, "exact": 133, "n_test": 200, "exact_rate": 0.665, "format_rate": 1.0, "eval_seconds": 19.8}
+[19:15:43] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_1L|1|0.003
+[19:15:43]   step 1/200 loss=0.6555
+[19:15:51]   step 50/200 loss=0.0397
+[19:16:00]   step 100/200 loss=0.0859
+[19:16:09]   step 150/200 loss=0.0323
+[19:16:17]   step 200/200 loss=0.0223
+[19:16:35] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_1L|1|0.003 {"phase": "main", "task": "realsql", "method": "lora1_1L", "seed": 1, "lr": 0.003, "train_seconds": 34.4, "adapter_bytes_theory": 45056, "test_nll": 0.08916, "wikitext_ppl": 11.142, "general_ppl": 3.9056, "exact": 132, "n_test": 200, "exact_rate": 0.66, "format_rate": 1.0, "eval_seconds": 18.0}
+[19:16:35] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_8L|0|0.001
+[19:16:35]   step 1/200 loss=0.6065
+[19:16:45]   step 50/200 loss=0.2705
+[19:16:55]   step 100/200 loss=0.0148
+[19:17:05]   step 150/200 loss=0.0016
+[19:17:14]   step 200/200 loss=0.0100
+[19:17:34] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_8L|0|0.001 {"phase": "main", "task": "realsql", "method": "lora1_8L", "seed": 0, "lr": 0.001, "train_seconds": 39.3, "adapter_bytes_theory": 360448, "test_nll": 0.06138, "wikitext_ppl": 11.1677, "general_ppl": 3.8831, "exact": 146, "n_test": 200, "exact_rate": 0.73, "format_rate": 1.0, "eval_seconds": 20.1}
+[19:17:34] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_8L|1|0.001
+[19:17:35]   step 1/200 loss=0.6555
+[19:17:45]   step 50/200 loss=0.0472
+[19:17:56]   step 100/200 loss=0.0789
+[19:18:06]   step 150/200 loss=0.0269
+[19:18:16]   step 200/200 loss=0.0227
+[19:18:37] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_8L|1|0.001 {"phase": "main", "task": "realsql", "method": "lora1_8L", "seed": 1, "lr": 0.001, "train_seconds": 41.5, "adapter_bytes_theory": 360448, "test_nll": 0.06688, "wikitext_ppl": 11.1469, "general_ppl": 3.8876, "exact": 139, "n_test": 200, "exact_rate": 0.695, "format_rate": 1.0, "eval_seconds": 20.6}
+[19:18:37] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora8_8L|0|0.001
+[19:18:37]   step 1/200 loss=0.6065
+[19:18:47]   step 50/200 loss=0.3230
+[19:18:57]   step 100/200 loss=0.0076
+[19:19:06]   step 150/200 loss=0.0045
+[19:19:16]   step 200/200 loss=0.0364
+[19:19:37] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora8_8L|0|0.001 {"phase": "main", "task": "realsql", "method": "lora8_8L", "seed": 0, "lr": 0.001, "train_seconds": 39.5, "adapter_bytes_theory": 2883584, "test_nll": 0.06123, "wikitext_ppl": 11.3089, "general_ppl": 3.9799, "exact": 139, "n_test": 200, "exact_rate": 0.695, "format_rate": 1.0, "eval_seconds": 21.0}
+[19:19:37] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora8_8L|1|0.001
+[19:19:38]   step 1/200 loss=0.6555
+[19:19:48]   step 50/200 loss=0.0663
+[19:19:59]   step 100/200 loss=0.0512
+[19:20:09]   step 150/200 loss=0.0242
+[19:20:20]   step 200/200 loss=0.0072
+[19:20:40] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora8_8L|1|0.001 {"phase": "main", "task": "realsql", "method": "lora8_8L", "seed": 1, "lr": 0.001, "train_seconds": 42.3, "adapter_bytes_theory": 2883584, "test_nll": 0.05114, "wikitext_ppl": 11.2374, "general_ppl": 3.8989, "exact": 149, "n_test": 200, "exact_rate": 0.745, "format_rate": 1.0, "eval_seconds": 19.9}
+[19:20:42] ALL DONE in 386s; base gate_proj sha256 unchanged
+finished Sat Dec 19 19:20:44 UTC 2026

@@ -1,0 +1,2562 @@
+[
+  {
+    "prompt": "Task: Show repo_name and stars from repos where language is Go and stars >= 50, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE language = 'Go' AND stars >= 50 ORDER BY stars DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show repo_name and stars from repos where language is C and stars >= 50000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE language = 'C' AND stars >= 50000 ORDER BY stars DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average temp_c grouped by zone in sensors, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, AVG(temp_c) AS avg_temp_c FROM sensors GROUP BY zone ORDER BY avg_temp_c DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total temp_c per zone in sensors for status = alert.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, SUM(temp_c) AS total_temp_c FROM sensors WHERE status = 'alert' GROUP BY zone ORDER BY total_temp_c DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in sensors with zone equal to basement and temp_c greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sensors WHERE zone = 'basement' AND temp_c > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 accounts by balance where currency is GBP.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE currency = 'GBP' ORDER BY balance DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to North and revenue greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'North' AND revenue > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 orders by amount where country is DE.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE country = 'DE' ORDER BY amount DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total bill_usd per ward in patients for visit_month = Apr.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, SUM(bill_usd) AS total_bill_usd FROM patients WHERE visit_month = 'Apr' GROUP BY ward ORDER BY total_bill_usd DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 sales by revenue where quarter is Q1.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE quarter = 'Q1' ORDER BY revenue DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 patients by bill_usd where visit_month is May.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE visit_month = 'May' ORDER BY bill_usd DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show repo_name and stars from repos where language is Rust and stars >= 100, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE language = 'Rust' AND stars >= 100 ORDER BY stars DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to shipped and amount greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'shipped' AND amount > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in accounts with tier equal to gold and balance greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT COUNT(*) AS match_count FROM accounts WHERE tier = 'gold' AND balance > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 sensors by temp_c where status is idle.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'idle' ORDER BY temp_c DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average stars grouped by language in repos, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, AVG(stars) AS avg_stars FROM repos GROUP BY language ORDER BY avg_stars DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in employees with department equal to Engineering and salary greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT COUNT(*) AS match_count FROM employees WHERE department = 'Engineering' AND salary > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show patient_id and bill_usd from patients where ward is Pediatrics and bill_usd >= 500, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE ward = 'Pediatrics' AND bill_usd >= 500 ORDER BY bill_usd DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total bill_usd per ward in patients for visit_month = May.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, SUM(bill_usd) AS total_bill_usd FROM patients WHERE visit_month = 'May' GROUP BY ward ORDER BY total_bill_usd DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in flights with airline equal to Lufthansa and delay_min greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT COUNT(*) AS match_count FROM flights WHERE airline = 'Lufthansa' AND delay_min > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total revenue per region in sales for quarter = Q1.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, SUM(revenue) AS total_revenue FROM sales WHERE quarter = 'Q1' GROUP BY region ORDER BY total_revenue DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in flights with airline equal to Lufthansa and delay_min greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT COUNT(*) AS match_count FROM flights WHERE airline = 'Lufthansa' AND delay_min > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to Rust and stars greater than 50000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'Rust' AND stars > 50000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in accounts with tier equal to platinum and balance greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT COUNT(*) AS match_count FROM accounts WHERE tier = 'platinum' AND balance > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total box_office per genre in movies for release_year = 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, SUM(box_office) AS total_box_office FROM movies WHERE release_year = 2022 GROUP BY genre ORDER BY total_box_office DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show product_name and revenue from sales where region is West and revenue >= 50000, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE region = 'West' AND revenue >= 50000 ORDER BY revenue DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show order_id and amount from orders where status is shipped and amount >= 50000, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE status = 'shipped' AND amount >= 50000 ORDER BY amount DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 sales by revenue where quarter is Q4.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE quarter = 'Q4' ORDER BY revenue DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average delay_min grouped by airline in flights, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT airline, AVG(delay_min) AS avg_delay_min FROM flights GROUP BY airline ORDER BY avg_delay_min DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 employees by salary where hire_year is 2024.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE hire_year = 2024 ORDER BY salary DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total salary per department in employees for hire_year = 2023.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, SUM(salary) AS total_salary FROM employees WHERE hire_year = 2023 GROUP BY department ORDER BY total_salary DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total revenue per region in sales for quarter = Q3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, SUM(revenue) AS total_revenue FROM sales WHERE quarter = 'Q3' GROUP BY region ORDER BY total_revenue DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total stars per language in repos for license = Apache-2.0.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, SUM(stars) AS total_stars FROM repos WHERE license = 'Apache-2.0' GROUP BY language ORDER BY total_stars DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 flights by delay_min where origin is LAX.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'LAX' ORDER BY delay_min DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 accounts by balance where currency is GBP.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE currency = 'GBP' ORDER BY balance DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 employees by salary where hire_year is 2020.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE hire_year = 2020 ORDER BY salary DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total box_office per genre in movies for release_year = 2019.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, SUM(box_office) AS total_box_office FROM movies WHERE release_year = 2019 GROUP BY genre ORDER BY total_box_office DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 sales by revenue where quarter is Q3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE quarter = 'Q3' ORDER BY revenue DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show title and box_office from movies where genre is Drama and box_office >= 5000, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE genre = 'Drama' AND box_office >= 5000 ORDER BY box_office DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to Rust and stars greater than 50000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'Rust' AND stars > 50000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average stars grouped by language in repos, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, AVG(stars) AS avg_stars FROM repos GROUP BY language ORDER BY avg_stars DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average bill_usd grouped by ward in patients, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, AVG(bill_usd) AS avg_bill_usd FROM patients GROUP BY ward ORDER BY avg_bill_usd DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 3 sensors by temp_c where status is online.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'online' ORDER BY temp_c DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total box_office per genre in movies for release_year = 2021.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, SUM(box_office) AS total_box_office FROM movies WHERE release_year = 2021 GROUP BY genre ORDER BY total_box_office DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 orders by amount where country is UK.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE country = 'UK' ORDER BY amount DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to North and revenue greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'North' AND revenue > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 sensors by temp_c where status is online.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'online' ORDER BY temp_c DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average bill_usd grouped by ward in patients, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, AVG(bill_usd) AS avg_bill_usd FROM patients GROUP BY ward ORDER BY avg_bill_usd DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to delivered and amount greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'delivered' AND amount > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show flight_code and delay_min from flights where airline is Lufthansa and delay_min >= 500, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE airline = 'Lufthansa' AND delay_min >= 500 ORDER BY delay_min DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 accounts by balance where currency is USD.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE currency = 'USD' ORDER BY balance DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average amount grouped by status in orders, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, AVG(amount) AS avg_amount FROM orders GROUP BY status ORDER BY avg_amount DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total bill_usd per ward in patients for visit_month = Feb.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, SUM(bill_usd) AS total_bill_usd FROM patients WHERE visit_month = 'Feb' GROUP BY ward ORDER BY total_bill_usd DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Engineering and salary >= 50, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Engineering' AND salary >= 50 ORDER BY salary DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to pending and amount greater than 100.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'pending' AND amount > 100;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show repo_name and stars from repos where language is Go and stars >= 250, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE language = 'Go' AND stars >= 250 ORDER BY stars DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show device_id and temp_c from sensors where zone is rack_a and temp_c >= 250, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE zone = 'rack_a' AND temp_c >= 250 ORDER BY temp_c DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show flight_code and delay_min from flights where airline is Lufthansa and delay_min >= 500, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE airline = 'Lufthansa' AND delay_min >= 500 ORDER BY delay_min DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total salary per department in employees for hire_year = 2021.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, SUM(salary) AS total_salary FROM employees WHERE hire_year = 2021 GROUP BY department ORDER BY total_salary DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Research and salary >= 50000, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Research' AND salary >= 50000 ORDER BY salary DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total delay_min per airline in flights for origin = LAX.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT airline, SUM(delay_min) AS total_delay_min FROM flights WHERE origin = 'LAX' GROUP BY airline ORDER BY total_delay_min DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 patients by bill_usd where visit_month is Feb.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE visit_month = 'Feb' ORDER BY bill_usd DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total amount per status in orders for country = US.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, SUM(amount) AS total_amount FROM orders WHERE country = 'US' GROUP BY status ORDER BY total_amount DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in flights with airline equal to United and delay_min greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT COUNT(*) AS match_count FROM flights WHERE airline = 'United' AND delay_min > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to TypeScript and stars greater than 5000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'TypeScript' AND stars > 5000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in movies with genre equal to Action and box_office greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT COUNT(*) AS match_count FROM movies WHERE genre = 'Action' AND box_office > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average balance grouped by tier in accounts, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, AVG(balance) AS avg_balance FROM accounts GROUP BY tier ORDER BY avg_balance DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Finance and salary >= 1000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Finance' AND salary >= 1000 ORDER BY salary DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average bill_usd grouped by ward in patients, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, AVG(bill_usd) AS avg_bill_usd FROM patients GROUP BY ward ORDER BY avg_bill_usd DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show flight_code and delay_min from flights where airline is Emirates and delay_min >= 50, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE airline = 'Emirates' AND delay_min >= 50 ORDER BY delay_min DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show device_id and temp_c from sensors where zone is rack_b and temp_c >= 500, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE zone = 'rack_b' AND temp_c >= 500 ORDER BY temp_c DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 orders by amount where country is DE.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE country = 'DE' ORDER BY amount DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total balance per tier in accounts for currency = JPY.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, SUM(balance) AS total_balance FROM accounts WHERE currency = 'JPY' GROUP BY tier ORDER BY total_balance DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 flights by delay_min where origin is SFO.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'SFO' ORDER BY delay_min DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in patients with ward equal to ER and bill_usd greater than 50000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT COUNT(*) AS match_count FROM patients WHERE ward = 'ER' AND bill_usd > 50000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to North and revenue greater than 100.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'North' AND revenue > 100;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show device_id and temp_c from sensors where zone is rack_a and temp_c >= 50, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE zone = 'rack_a' AND temp_c >= 50 ORDER BY temp_c DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average bill_usd grouped by ward in patients, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, AVG(bill_usd) AS avg_bill_usd FROM patients GROUP BY ward ORDER BY avg_bill_usd DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show flight_code and delay_min from flights where airline is United and delay_min >= 1000, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE airline = 'United' AND delay_min >= 1000 ORDER BY delay_min DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total salary per department in employees for hire_year = 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, SUM(salary) AS total_salary FROM employees WHERE hire_year = 2022 GROUP BY department ORDER BY total_salary DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in movies with genre equal to Action and box_office greater than 5000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT COUNT(*) AS match_count FROM movies WHERE genre = 'Action' AND box_office > 5000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total temp_c per zone in sensors for status = idle.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, SUM(temp_c) AS total_temp_c FROM sensors WHERE status = 'idle' GROUP BY zone ORDER BY total_temp_c DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to South and revenue greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'South' AND revenue > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 flights by delay_min where origin is ORD.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'ORD' ORDER BY delay_min DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total amount per status in orders for country = JP.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, SUM(amount) AS total_amount FROM orders WHERE country = 'JP' GROUP BY status ORDER BY total_amount DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show product_name and revenue from sales where region is East and revenue >= 10000, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE region = 'East' AND revenue >= 10000 ORDER BY revenue DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in patients with ward equal to ER and bill_usd greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT COUNT(*) AS match_count FROM patients WHERE ward = 'ER' AND bill_usd > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average temp_c grouped by zone in sensors, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, AVG(temp_c) AS avg_temp_c FROM sensors GROUP BY zone ORDER BY avg_temp_c DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average balance grouped by tier in accounts, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, AVG(balance) AS avg_balance FROM accounts GROUP BY tier ORDER BY avg_balance DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total revenue per region in sales for quarter = Q4.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, SUM(revenue) AS total_revenue FROM sales WHERE quarter = 'Q4' GROUP BY region ORDER BY total_revenue DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total balance per tier in accounts for currency = GBP.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, SUM(balance) AS total_balance FROM accounts WHERE currency = 'GBP' GROUP BY tier ORDER BY total_balance DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total salary per department in employees for hire_year = 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, SUM(salary) AS total_salary FROM employees WHERE hire_year = 2022 GROUP BY department ORDER BY total_salary DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show repo_name and stars from repos where language is Python and stars >= 250, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE language = 'Python' AND stars >= 250 ORDER BY stars DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show product_name and revenue from sales where region is South and revenue >= 500, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE region = 'South' AND revenue >= 500 ORDER BY revenue DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show acct_no and balance from accounts where tier is gold and balance >= 100, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE tier = 'gold' AND balance >= 100 ORDER BY balance DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show acct_no and balance from accounts where tier is gold and balance >= 250, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE tier = 'gold' AND balance >= 250 ORDER BY balance DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total bill_usd per ward in patients for visit_month = Feb.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, SUM(bill_usd) AS total_bill_usd FROM patients WHERE visit_month = 'Feb' GROUP BY ward ORDER BY total_bill_usd DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total revenue per region in sales for quarter = Q3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, SUM(revenue) AS total_revenue FROM sales WHERE quarter = 'Q3' GROUP BY region ORDER BY total_revenue DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 patients by bill_usd where visit_month is Jan.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE visit_month = 'Jan' ORDER BY bill_usd DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average stars grouped by language in repos, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, AVG(stars) AS avg_stars FROM repos GROUP BY language ORDER BY avg_stars DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to Rust and stars greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'Rust' AND stars > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total bill_usd per ward in patients for visit_month = Mar.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, SUM(bill_usd) AS total_bill_usd FROM patients WHERE visit_month = 'Mar' GROUP BY ward ORDER BY total_bill_usd DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 employees by salary where hire_year is 2020.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE hire_year = 2020 ORDER BY salary DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 sales by revenue where quarter is Q2.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE quarter = 'Q2' ORDER BY revenue DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 orders by amount where country is UK.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE country = 'UK' ORDER BY amount DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show patient_id and bill_usd from patients where ward is Cardiology and bill_usd >= 5000, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE ward = 'Cardiology' AND bill_usd >= 5000 ORDER BY bill_usd DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total delay_min per airline in flights for origin = SFO.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT airline, SUM(delay_min) AS total_delay_min FROM flights WHERE origin = 'SFO' GROUP BY airline ORDER BY total_delay_min DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total balance per tier in accounts for currency = EUR.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, SUM(balance) AS total_balance FROM accounts WHERE currency = 'EUR' GROUP BY tier ORDER BY total_balance DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in patients with ward equal to Pediatrics and bill_usd greater than 100.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT COUNT(*) AS match_count FROM patients WHERE ward = 'Pediatrics' AND bill_usd > 100;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to delivered and amount greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'delivered' AND amount > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in movies with genre equal to Action and box_office greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT COUNT(*) AS match_count FROM movies WHERE genre = 'Action' AND box_office > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in flights with airline equal to Delta and delay_min greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT COUNT(*) AS match_count FROM flights WHERE airline = 'Delta' AND delay_min > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show acct_no and balance from accounts where tier is silver and balance >= 5000, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE tier = 'silver' AND balance >= 5000 ORDER BY balance DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show repo_name and stars from repos where language is Python and stars >= 5000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE language = 'Python' AND stars >= 5000 ORDER BY stars DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show title and box_office from movies where genre is Action and box_office >= 250, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE genre = 'Action' AND box_office >= 250 ORDER BY box_office DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to West and revenue greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'West' AND revenue > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Support and salary >= 250, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Support' AND salary >= 250 ORDER BY salary DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 accounts by balance where currency is EUR.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE currency = 'EUR' ORDER BY balance DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to East and revenue greater than 50000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'East' AND revenue > 50000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average stars grouped by language in repos, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, AVG(stars) AS avg_stars FROM repos GROUP BY language ORDER BY avg_stars DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show order_id and amount from orders where status is refunded and amount >= 5000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE status = 'refunded' AND amount >= 5000 ORDER BY amount DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average box_office grouped by genre in movies, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, AVG(box_office) AS avg_box_office FROM movies GROUP BY genre ORDER BY avg_box_office DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average balance grouped by tier in accounts, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, AVG(balance) AS avg_balance FROM accounts GROUP BY tier ORDER BY avg_balance DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in patients with ward equal to ER and bill_usd greater than 250.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT COUNT(*) AS match_count FROM patients WHERE ward = 'ER' AND bill_usd > 250;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show flight_code and delay_min from flights where airline is Lufthansa and delay_min >= 250, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE airline = 'Lufthansa' AND delay_min >= 250 ORDER BY delay_min DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show acct_no and balance from accounts where tier is basic and balance >= 1000, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE tier = 'basic' AND balance >= 1000 ORDER BY balance DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 accounts by balance where currency is USD.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE currency = 'USD' ORDER BY balance DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in sensors with zone equal to rack_b and temp_c greater than 50000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sensors WHERE zone = 'rack_b' AND temp_c > 50000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to delivered and amount greater than 50000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'delivered' AND amount > 50000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in accounts with tier equal to silver and balance greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT COUNT(*) AS match_count FROM accounts WHERE tier = 'silver' AND balance > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total temp_c per zone in sensors for status = alert.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, SUM(temp_c) AS total_temp_c FROM sensors WHERE status = 'alert' GROUP BY zone ORDER BY total_temp_c DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show patient_id and bill_usd from patients where ward is ER and bill_usd >= 100, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE ward = 'ER' AND bill_usd >= 100 ORDER BY bill_usd DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 sales by revenue where quarter is Q1.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE quarter = 'Q1' ORDER BY revenue DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total temp_c per zone in sensors for status = online.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, SUM(temp_c) AS total_temp_c FROM sensors WHERE status = 'online' GROUP BY zone ORDER BY total_temp_c DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to C and stars greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'C' AND stars > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in employees with department equal to Finance and salary greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT COUNT(*) AS match_count FROM employees WHERE department = 'Finance' AND salary > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 flights by delay_min where origin is SFO.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'SFO' ORDER BY delay_min DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 accounts by balance where currency is EUR.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE currency = 'EUR' ORDER BY balance DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in accounts with tier equal to platinum and balance greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT COUNT(*) AS match_count FROM accounts WHERE tier = 'platinum' AND balance > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 flights by delay_min where origin is SFO.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'SFO' ORDER BY delay_min DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average delay_min grouped by airline in flights, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT airline, AVG(delay_min) AS avg_delay_min FROM flights GROUP BY airline ORDER BY avg_delay_min DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total balance per tier in accounts for currency = GBP.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, SUM(balance) AS total_balance FROM accounts WHERE currency = 'GBP' GROUP BY tier ORDER BY total_balance DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in accounts with tier equal to basic and balance greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT COUNT(*) AS match_count FROM accounts WHERE tier = 'basic' AND balance > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average temp_c grouped by zone in sensors, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, AVG(temp_c) AS avg_temp_c FROM sensors GROUP BY zone ORDER BY avg_temp_c DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to North and revenue greater than 5000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'North' AND revenue > 5000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average stars grouped by language in repos, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, AVG(stars) AS avg_stars FROM repos GROUP BY language ORDER BY avg_stars DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in accounts with tier equal to silver and balance greater than 250.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT COUNT(*) AS match_count FROM accounts WHERE tier = 'silver' AND balance > 250;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 flights by delay_min where origin is ORD.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'ORD' ORDER BY delay_min DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 sensors by temp_c where status is online.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'online' ORDER BY temp_c DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total delay_min per airline in flights for origin = ATL.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT airline, SUM(delay_min) AS total_delay_min FROM flights WHERE origin = 'ATL' GROUP BY airline ORDER BY total_delay_min DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 sales by revenue where quarter is Q4.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE quarter = 'Q4' ORDER BY revenue DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show title and box_office from movies where genre is Comedy and box_office >= 50000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE genre = 'Comedy' AND box_office >= 50000 ORDER BY box_office DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average bill_usd grouped by ward in patients, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, AVG(bill_usd) AS avg_bill_usd FROM patients GROUP BY ward ORDER BY avg_bill_usd DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 sensors by temp_c where status is online.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'online' ORDER BY temp_c DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in movies with genre equal to SciFi and box_office greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT COUNT(*) AS match_count FROM movies WHERE genre = 'SciFi' AND box_office > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total salary per department in employees for hire_year = 2023.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, SUM(salary) AS total_salary FROM employees WHERE hire_year = 2023 GROUP BY department ORDER BY total_salary DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 employees by salary where hire_year is 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE hire_year = 2022 ORDER BY salary DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 employees by salary where hire_year is 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE hire_year = 2022 ORDER BY salary DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total salary per department in employees for hire_year = 2020.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, SUM(salary) AS total_salary FROM employees WHERE hire_year = 2020 GROUP BY department ORDER BY total_salary DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show product_name and revenue from sales where region is East and revenue >= 1000, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE region = 'East' AND revenue >= 1000 ORDER BY revenue DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Engineering and salary >= 10000, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Engineering' AND salary >= 10000 ORDER BY salary DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to South and revenue greater than 250.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'South' AND revenue > 250;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Engineering and salary >= 10000, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Engineering' AND salary >= 10000 ORDER BY salary DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in employees with department equal to Research and salary greater than 100.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT COUNT(*) AS match_count FROM employees WHERE department = 'Research' AND salary > 100;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in sensors with zone equal to roof and temp_c greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sensors WHERE zone = 'roof' AND temp_c > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to refunded and amount greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'refunded' AND amount > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to pending and amount greater than 5000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'pending' AND amount > 5000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show title and box_office from movies where genre is Action and box_office >= 5000, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE genre = 'Action' AND box_office >= 5000 ORDER BY box_office DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to South and revenue greater than 5000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'South' AND revenue > 5000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to West and revenue greater than 250.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'West' AND revenue > 250;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average temp_c grouped by zone in sensors, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, AVG(temp_c) AS avg_temp_c FROM sensors GROUP BY zone ORDER BY avg_temp_c DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total amount per status in orders for country = UK.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, SUM(amount) AS total_amount FROM orders WHERE country = 'UK' GROUP BY status ORDER BY total_amount DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Engineering and salary >= 50, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Engineering' AND salary >= 50 ORDER BY salary DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total temp_c per zone in sensors for status = idle.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, SUM(temp_c) AS total_temp_c FROM sensors WHERE status = 'idle' GROUP BY zone ORDER BY total_temp_c DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 accounts by balance where currency is JPY.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE currency = 'JPY' ORDER BY balance DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 3 employees by salary where hire_year is 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE hire_year = 2022 ORDER BY salary DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total stars per language in repos for license = GPL-3.0.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, SUM(stars) AS total_stars FROM repos WHERE license = 'GPL-3.0' GROUP BY language ORDER BY total_stars DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 employees by salary where hire_year is 2021.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE hire_year = 2021 ORDER BY salary DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in accounts with tier equal to gold and balance greater than 5000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT COUNT(*) AS match_count FROM accounts WHERE tier = 'gold' AND balance > 5000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 sales by revenue where quarter is Q2.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE quarter = 'Q2' ORDER BY revenue DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average balance grouped by tier in accounts, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, AVG(balance) AS avg_balance FROM accounts GROUP BY tier ORDER BY avg_balance DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show repo_name and stars from repos where language is Rust and stars >= 10000, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE language = 'Rust' AND stars >= 10000 ORDER BY stars DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 movies by box_office where release_year is 2021.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE release_year = 2021 ORDER BY box_office DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 3 flights by delay_min where origin is ATL.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'ATL' ORDER BY delay_min DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in employees with department equal to Engineering and salary greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT COUNT(*) AS match_count FROM employees WHERE department = 'Engineering' AND salary > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 repos by stars where license is Apache-2.0.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE license = 'Apache-2.0' ORDER BY stars DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in employees with department equal to Support and salary greater than 50000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT COUNT(*) AS match_count FROM employees WHERE department = 'Support' AND salary > 50000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average balance grouped by tier in accounts, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, AVG(balance) AS avg_balance FROM accounts GROUP BY tier ORDER BY avg_balance DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show repo_name and stars from repos where language is Rust and stars >= 50000, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE language = 'Rust' AND stars >= 50000 ORDER BY stars DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in patients with ward equal to Cardiology and bill_usd greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT COUNT(*) AS match_count FROM patients WHERE ward = 'Cardiology' AND bill_usd > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in sensors with zone equal to rack_b and temp_c greater than 250.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sensors WHERE zone = 'rack_b' AND temp_c > 250;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average balance grouped by tier in accounts, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, AVG(balance) AS avg_balance FROM accounts GROUP BY tier ORDER BY avg_balance DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 accounts by balance where currency is USD.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE currency = 'USD' ORDER BY balance DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total amount per status in orders for country = DE.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, SUM(amount) AS total_amount FROM orders WHERE country = 'DE' GROUP BY status ORDER BY total_amount DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in employees with department equal to Research and salary greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT COUNT(*) AS match_count FROM employees WHERE department = 'Research' AND salary > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in flights with airline equal to Delta and delay_min greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT COUNT(*) AS match_count FROM flights WHERE airline = 'Delta' AND delay_min > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 3 sensors by temp_c where status is online.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'online' ORDER BY temp_c DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 movies by box_office where release_year is 2023.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE release_year = 2023 ORDER BY box_office DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to Rust and stars greater than 50000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'Rust' AND stars > 50000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show product_name and revenue from sales where region is South and revenue >= 500, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE region = 'South' AND revenue >= 500 ORDER BY revenue DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Engineering and salary >= 5000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Engineering' AND salary >= 5000 ORDER BY salary DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 orders by amount where country is CA.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE country = 'CA' ORDER BY amount DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 accounts by balance where currency is EUR.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE currency = 'EUR' ORDER BY balance DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average bill_usd grouped by ward in patients, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, AVG(bill_usd) AS avg_bill_usd FROM patients GROUP BY ward ORDER BY avg_bill_usd DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 repos by stars where license is GPL-3.0.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE license = 'GPL-3.0' ORDER BY stars DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total amount per status in orders for country = JP.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, SUM(amount) AS total_amount FROM orders WHERE country = 'JP' GROUP BY status ORDER BY total_amount DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in movies with genre equal to Comedy and box_office greater than 250.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT COUNT(*) AS match_count FROM movies WHERE genre = 'Comedy' AND box_office > 250;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total temp_c per zone in sensors for status = idle.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, SUM(temp_c) AS total_temp_c FROM sensors WHERE status = 'idle' GROUP BY zone ORDER BY total_temp_c DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 flights by delay_min where origin is JFK.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'JFK' ORDER BY delay_min DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to TypeScript and stars greater than 100.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'TypeScript' AND stars > 100;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to refunded and amount greater than 5000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'refunded' AND amount > 5000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to C and stars greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'C' AND stars > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 sensors by temp_c where status is alert.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'alert' ORDER BY temp_c DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to delivered and amount greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'delivered' AND amount > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 employees by salary where hire_year is 2021.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE hire_year = 2021 ORDER BY salary DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show acct_no and balance from accounts where tier is silver and balance >= 100, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE tier = 'silver' AND balance >= 100 ORDER BY balance DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total box_office per genre in movies for release_year = 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, SUM(box_office) AS total_box_office FROM movies WHERE release_year = 2022 GROUP BY genre ORDER BY total_box_office DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total box_office per genre in movies for release_year = 2019.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, SUM(box_office) AS total_box_office FROM movies WHERE release_year = 2019 GROUP BY genre ORDER BY total_box_office DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show acct_no and balance from accounts where tier is gold and balance >= 5000, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE tier = 'gold' AND balance >= 5000 ORDER BY balance DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show acct_no and balance from accounts where tier is gold and balance >= 10000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT acct_no, balance FROM accounts WHERE tier = 'gold' AND balance >= 10000 ORDER BY balance DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average bill_usd grouped by ward in patients, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, AVG(bill_usd) AS avg_bill_usd FROM patients GROUP BY ward ORDER BY avg_bill_usd DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 orders by amount where country is UK.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE country = 'UK' ORDER BY amount DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total bill_usd per ward in patients for visit_month = May.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, SUM(bill_usd) AS total_bill_usd FROM patients WHERE visit_month = 'May' GROUP BY ward ORDER BY total_bill_usd DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in orders with status equal to shipped and amount greater than 5000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT COUNT(*) AS match_count FROM orders WHERE status = 'shipped' AND amount > 5000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to Python and stars greater than 250.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'Python' AND stars > 250;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find average stars grouped by language in repos, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, AVG(stars) AS avg_stars FROM repos GROUP BY language ORDER BY avg_stars DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average amount grouped by status in orders, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, AVG(amount) AS avg_amount FROM orders GROUP BY status ORDER BY avg_amount DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show title and box_office from movies where genre is Comedy and box_office >= 50000, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE genre = 'Comedy' AND box_office >= 50000 ORDER BY box_office DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average amount grouped by status in orders, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, AVG(amount) AS avg_amount FROM orders GROUP BY status ORDER BY avg_amount DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 flights by delay_min where origin is JFK.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'JFK' ORDER BY delay_min DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show title and box_office from movies where genre is Drama and box_office >= 50, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE genre = 'Drama' AND box_office >= 50 ORDER BY box_office DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average delay_min grouped by airline in flights, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT airline, AVG(delay_min) AS avg_delay_min FROM flights GROUP BY airline ORDER BY avg_delay_min DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in movies with genre equal to Comedy and box_office greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT COUNT(*) AS match_count FROM movies WHERE genre = 'Comedy' AND box_office > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total bill_usd per ward in patients for visit_month = Apr.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, SUM(bill_usd) AS total_bill_usd FROM patients WHERE visit_month = 'Apr' GROUP BY ward ORDER BY total_bill_usd DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total revenue per region in sales for quarter = Q4.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, SUM(revenue) AS total_revenue FROM sales WHERE quarter = 'Q4' GROUP BY region ORDER BY total_revenue DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show product_name and revenue from sales where region is South and revenue >= 5000, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE region = 'South' AND revenue >= 5000 ORDER BY revenue DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total salary per department in employees for hire_year = 2024.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, SUM(salary) AS total_salary FROM employees WHERE hire_year = 2024 GROUP BY department ORDER BY total_salary DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total revenue per region in sales for quarter = Q1.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, SUM(revenue) AS total_revenue FROM sales WHERE quarter = 'Q1' GROUP BY region ORDER BY total_revenue DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to C and stars greater than 500.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'C' AND stars > 500;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total bill_usd per ward in patients for visit_month = Apr.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, SUM(bill_usd) AS total_bill_usd FROM patients WHERE visit_month = 'Apr' GROUP BY ward ORDER BY total_bill_usd DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in employees with department equal to Finance and salary greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT COUNT(*) AS match_count FROM employees WHERE department = 'Finance' AND salary > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total delay_min per airline in flights for origin = SFO.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT airline, SUM(delay_min) AS total_delay_min FROM flights WHERE origin = 'SFO' GROUP BY airline ORDER BY total_delay_min DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total stars per language in repos for license = GPL-3.0.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, SUM(stars) AS total_stars FROM repos WHERE license = 'GPL-3.0' GROUP BY language ORDER BY total_stars DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find average salary grouped by department in employees, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department ORDER BY avg_salary DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in patients with ward equal to ER and bill_usd greater than 100.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT COUNT(*) AS match_count FROM patients WHERE ward = 'ER' AND bill_usd > 100;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 10 sensors by temp_c where status is alert.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'alert' ORDER BY temp_c DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total box_office per genre in movies for release_year = 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, SUM(box_office) AS total_box_office FROM movies WHERE release_year = 2022 GROUP BY genre ORDER BY total_box_office DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 sales by revenue where quarter is Q2.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE quarter = 'Q2' ORDER BY revenue DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total salary per department in employees for hire_year = 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT department, SUM(salary) AS total_salary FROM employees WHERE hire_year = 2022 GROUP BY department ORDER BY total_salary DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total delay_min per airline in flights for origin = SFO.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT airline, SUM(delay_min) AS total_delay_min FROM flights WHERE origin = 'SFO' GROUP BY airline ORDER BY total_delay_min DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find average delay_min grouped by airline in flights, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT airline, AVG(delay_min) AS avg_delay_min FROM flights GROUP BY airline ORDER BY avg_delay_min DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average bill_usd grouped by ward in patients, returning the top 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT ward, AVG(bill_usd) AS avg_bill_usd FROM patients GROUP BY ward ORDER BY avg_bill_usd DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total stars per language in repos for license = Apache-2.0.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, SUM(stars) AS total_stars FROM repos WHERE license = 'Apache-2.0' GROUP BY language ORDER BY total_stars DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in movies with genre equal to SciFi and box_office greater than 50.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT COUNT(*) AS match_count FROM movies WHERE genre = 'SciFi' AND box_office > 50;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show patient_id and bill_usd from patients where ward is Pediatrics and bill_usd >= 250, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE ward = 'Pediatrics' AND bill_usd >= 250 ORDER BY bill_usd DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 3 flights by delay_min where origin is SFO.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'SFO' ORDER BY delay_min DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average balance grouped by tier in accounts, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, AVG(balance) AS avg_balance FROM accounts GROUP BY tier ORDER BY avg_balance DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in movies with genre equal to Comedy and box_office greater than 5000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT COUNT(*) AS match_count FROM movies WHERE genre = 'Comedy' AND box_office > 5000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 movies by box_office where release_year is 2020.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE release_year = 2020 ORDER BY box_office DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show device_id and temp_c from sensors where zone is basement and temp_c >= 10000, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE zone = 'basement' AND temp_c >= 10000 ORDER BY temp_c DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total balance per tier in accounts for currency = GBP.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, SUM(balance) AS total_balance FROM accounts WHERE currency = 'GBP' GROUP BY tier ORDER BY total_balance DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Count records in employees with department equal to Finance and salary greater than 100.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT COUNT(*) AS match_count FROM employees WHERE department = 'Finance' AND salary > 100;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in sensors with zone equal to rack_b and temp_c greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sensors WHERE zone = 'rack_b' AND temp_c > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Engineering and salary >= 10000, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Engineering' AND salary >= 10000 ORDER BY salary DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total box_office per genre in movies for release_year = 2019.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, SUM(box_office) AS total_box_office FROM movies WHERE release_year = 2019 GROUP BY genre ORDER BY total_box_office DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Compute total amount per status in orders for country = CA.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, SUM(amount) AS total_amount FROM orders WHERE country = 'CA' GROUP BY status ORDER BY total_amount DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show order_id and amount from orders where status is shipped and amount >= 500, limit 3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE status = 'shipped' AND amount >= 500 ORDER BY amount DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 repos by stars where license is BSD-3.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE license = 'BSD-3' ORDER BY stars DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average box_office grouped by genre in movies, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, AVG(box_office) AS avg_box_office FROM movies GROUP BY genre ORDER BY avg_box_office DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 flights by delay_min where origin is JFK.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT flight_code, delay_min FROM flights WHERE origin = 'JFK' ORDER BY delay_min DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Compute total temp_c per zone in sensors for status = idle.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, SUM(temp_c) AS total_temp_c FROM sensors WHERE status = 'idle' GROUP BY zone ORDER BY total_temp_c DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show repo_name and stars from repos where language is Python and stars >= 500, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT repo_name, stars FROM repos WHERE language = 'Python' AND stars >= 500 ORDER BY stars DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in sales with region equal to South and revenue greater than 100.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sales WHERE region = 'South' AND revenue > 100;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show patient_id and bill_usd from patients where ward is ER and bill_usd >= 50, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE ward = 'ER' AND bill_usd >= 50 ORDER BY bill_usd DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Show product_name and revenue from sales where region is West and revenue >= 10000, limit 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE region = 'West' AND revenue >= 10000 ORDER BY revenue DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average amount grouped by status in orders, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT status, AVG(amount) AS avg_amount FROM orders GROUP BY status ORDER BY avg_amount DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in sensors with zone equal to rack_a and temp_c greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sensors WHERE zone = 'rack_a' AND temp_c > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to Rust and stars greater than 10000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'Rust' AND stars > 10000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 5 sensors by temp_c where status is alert.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'alert' ORDER BY temp_c DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Count records in repos with language equal to C and stars greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT COUNT(*) AS match_count FROM repos WHERE language = 'C' AND stars > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 orders by amount where country is DE.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"orders\", \"sql\": \"SELECT order_id, amount FROM orders WHERE country = 'DE' ORDER BY amount DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "orders",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find average balance grouped by tier in accounts, returning the top 10.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"accounts\", \"sql\": \"SELECT tier, AVG(balance) AS avg_balance FROM accounts GROUP BY tier ORDER BY avg_balance DESC LIMIT 10;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "accounts",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find average stars grouped by language in repos, returning the top 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, AVG(stars) AS avg_stars FROM repos GROUP BY language ORDER BY avg_stars DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Compute total stars per language in repos for license = Apache-2.0.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"repos\", \"sql\": \"SELECT language, SUM(stars) AS total_stars FROM repos WHERE license = 'Apache-2.0' GROUP BY language ORDER BY total_stars DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "repos",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show device_id and temp_c from sensors where zone is roof and temp_c >= 250, limit 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE zone = 'roof' AND temp_c >= 250 ORDER BY temp_c DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Count records in flights with airline equal to Emirates and delay_min greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"flights\", \"sql\": \"SELECT COUNT(*) AS match_count FROM flights WHERE airline = 'Emirates' AND delay_min > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "flights",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Compute total temp_c per zone in sensors for status = idle.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT zone, SUM(temp_c) AS total_temp_c FROM sensors WHERE status = 'idle' GROUP BY zone ORDER BY total_temp_c DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find average revenue grouped by region in sales, returning the top 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, AVG(revenue) AS avg_revenue FROM sales GROUP BY region ORDER BY avg_revenue DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Count records in sensors with zone equal to rack_b and temp_c greater than 1000.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT COUNT(*) AS match_count FROM sensors WHERE zone = 'rack_b' AND temp_c > 1000;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Show full_name and salary from employees where department is Engineering and salary >= 500, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"employees\", \"sql\": \"SELECT full_name, salary FROM employees WHERE department = 'Engineering' AND salary >= 500 ORDER BY salary DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "employees",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find average box_office grouped by genre in movies, returning the top 15.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT genre, AVG(box_office) AS avg_box_office FROM movies GROUP BY genre ORDER BY avg_box_office DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: List the top 15 movies by box_office where release_year is 2022.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"movies\", \"sql\": \"SELECT title, box_office FROM movies WHERE release_year = 2022 ORDER BY box_office DESC LIMIT 15;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "movies",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show product_name and revenue from sales where region is East and revenue >= 50, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT product_name, revenue FROM sales WHERE region = 'East' AND revenue >= 50 ORDER BY revenue DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Compute total revenue per region in sales for quarter = Q2.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sales\", \"sql\": \"SELECT region, SUM(revenue) AS total_revenue FROM sales WHERE quarter = 'Q2' GROUP BY region ORDER BY total_revenue DESC;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sales",
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Show patient_id and bill_usd from patients where ward is Cardiology and bill_usd >= 100, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE ward = 'Cardiology' AND bill_usd >= 100 ORDER BY bill_usd DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 20 sensors by temp_c where status is alert.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'alert' ORDER BY temp_c DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Show device_id and temp_c from sensors where zone is basement and temp_c >= 1000, limit 5.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE zone = 'basement' AND temp_c >= 1000 ORDER BY temp_c DESC LIMIT 5;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Show patient_id and bill_usd from patients where ward is Pediatrics and bill_usd >= 10000, limit 20.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"patients\", \"sql\": \"SELECT patient_id, bill_usd FROM patients WHERE ward = 'Pediatrics' AND bill_usd >= 10000 ORDER BY bill_usd DESC LIMIT 20;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "patients",
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: List the top 3 sensors by temp_c where status is online.\nResponse:\n",
+    "target": "{\"mode\": \"SQL\", \"table\": \"sensors\", \"sql\": \"SELECT device_id, temp_c FROM sensors WHERE status = 'online' ORDER BY temp_c DESC LIMIT 3;\", \"read_only\": true}\n",
+    "meta": {
+      "table": "sensors",
+      "pattern": 0
+    }
+  }
+]

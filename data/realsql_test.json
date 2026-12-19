@@ -1,0 +1,802 @@
+[
+ {
+  "prompt": "Schema: CREATE TABLE exhibition (artist_id VARCHAR, year VARCHAR); CREATE TABLE artist (name VARCHAR); CREATE TABLE artist (name VARCHAR, artist_id VARCHAR)\nQuestion: Show all artist names who didn't have an exhibition in 2004.\nSQL:\n",
+  "target": "SELECT name FROM artist EXCEPT SELECT T2.name FROM exhibition AS T1 JOIN artist AS T2 ON T1.artist_id = T2.artist_id WHERE T1.year = 2004\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_26 (instant_messaging VARCHAR, telephony VARCHAR)\nQuestion: What is Instant Messaging, when Telephony is \"Yes with integrated Sametime\"?\nSQL:\n",
+  "target": "SELECT instant_messaging FROM table_name_26 WHERE telephony = \"yes with integrated sametime\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_45 (venue VARCHAR, score VARCHAR)\nQuestion: What is the venue of the match with a score of 33-22?\nSQL:\n",
+  "target": "SELECT venue FROM table_name_45 WHERE score = \"33-22\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_1414702_3 (established INTEGER, high_school VARCHAR)\nQuestion: When was Mount Tahoma established?\nSQL:\n",
+  "target": "SELECT MAX(established) FROM table_1414702_3 WHERE high_school = \"Mount Tahoma\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_11 (result_f___a VARCHAR, h___a VARCHAR, attendance VARCHAR)\nQuestion: What is the result F-A with an H/A of h and more than 31,727 attending?\nSQL:\n",
+  "target": "SELECT result_f___a FROM table_name_11 WHERE h___a = \"h\" AND attendance > 31 OFFSET 727\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_31 (ht VARCHAR, venue VARCHAR)\nQuestion: What was the HT for the game at Stadio Luigi Ferraris?\nSQL:\n",
+  "target": "SELECT ht FROM table_name_31 WHERE venue = \"stadio luigi ferraris\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_81 (agg VARCHAR, team_1 VARCHAR)\nQuestion: What is Team 1 Al-Hilal's Agg.?\nSQL:\n",
+  "target": "SELECT agg FROM table_name_81 WHERE team_1 = \"al-hilal\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_65 (home_team VARCHAR, crowd INTEGER)\nQuestion: When the Crowd is larger than 23,327, what Home team is playing?\nSQL:\n",
+  "target": "SELECT home_team FROM table_name_65 WHERE crowd > 23 OFFSET 327\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE problems (problem_id VARCHAR, date_problem_reported INTEGER)\nQuestion: What are the ids of the problems which are reported after 1978-06-26?\nSQL:\n",
+  "target": "SELECT problem_id FROM problems WHERE date_problem_reported > \"1978-06-26\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_21 (attendance INTEGER, decision VARCHAR, visitor VARCHAR)\nQuestion: What was the lowest attendance at the game against chicago when conklin made the decision?\nSQL:\n",
+  "target": "SELECT MIN(attendance) FROM table_name_21 WHERE decision = \"conklin\" AND visitor = \"chicago\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_16570286_4 (wickets VARCHAR, average VARCHAR)\nQuestion: How many wickets were there when average was 22.66?\nSQL:\n",
+  "target": "SELECT wickets FROM table_16570286_4 WHERE average = \"22.66\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_1341453_34 (party VARCHAR, first_elected VARCHAR)\nQuestion: What's the party elected in the district that first elected in 1990?\nSQL:\n",
+  "target": "SELECT party FROM table_1341453_34 WHERE first_elected = \"1990\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_26409328_1 (production_code VARCHAR, us_viewers__millions_ VARCHAR)\nQuestion: what is the production code of the episode viewed by 5.36 million u.s. people?\nSQL:\n",
+  "target": "SELECT production_code FROM table_26409328_1 WHERE us_viewers__millions_ = \"5.36\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_11 (agg VARCHAR)\nQuestion: What was the 1st leg of the match that had an aggregate of 4-3?\nSQL:\n",
+  "target": "SELECT 1 AS st_leg FROM table_name_11 WHERE agg = \"4-3\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_48 (ergative VARCHAR, nominative VARCHAR)\nQuestion: Mis-i is the nominative of what ergative?\nSQL:\n",
+  "target": "SELECT ergative FROM table_name_48 WHERE nominative = \"mis-i\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_32 (producer VARCHAR, director VARCHAR)\nQuestion: What is Director Bona Fajardo's Producer?\nSQL:\n",
+  "target": "SELECT producer FROM table_name_32 WHERE director = \"bona fajardo\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_52 (year INTEGER, tournament VARCHAR, points VARCHAR)\nQuestion: What is the lowest year that has hypo-meeting as the tournament, with 8002 as the points?\nSQL:\n",
+  "target": "SELECT MIN(year) FROM table_name_52 WHERE tournament = \"hypo-meeting\" AND points = \"8002\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_78 (tournament VARCHAR, surface VARCHAR, date VARCHAR)\nQuestion: Which tournament has hard as the surface and apr. 12, 1998 as the date?\nSQL:\n",
+  "target": "SELECT tournament FROM table_name_78 WHERE surface = \"hard\" AND date = \"apr. 12, 1998\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_180802_3 (sanskrit_word VARCHAR, color VARCHAR)\nQuestion: What is the sanskrit word for the color red?\nSQL:\n",
+  "target": "SELECT sanskrit_word FROM table_180802_3 WHERE color = \"red\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_89 (record VARCHAR, date VARCHAR)\nQuestion: What is Record, when Date is \"March 1\"?\nSQL:\n",
+  "target": "SELECT record FROM table_name_89 WHERE date = \"march 1\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_33 (result VARCHAR, nominated_work VARCHAR, award VARCHAR)\nQuestion: When Marlene was nominated for the Olivier Award, what was the result?\nSQL:\n",
+  "target": "SELECT result FROM table_name_33 WHERE nominated_work = \"marlene\" AND award = \"olivier award\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_74 (service VARCHAR, network VARCHAR)\nQuestion: Which service does the network of atn urdu offer?\nSQL:\n",
+  "target": "SELECT service FROM table_name_74 WHERE network = \"atn urdu\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_1507423_5 (top_10 VARCHAR, position VARCHAR)\nQuestion: How many entries arr there for the top 10 for the 78th position?\nSQL:\n",
+  "target": "SELECT COUNT(top_10) FROM table_1507423_5 WHERE position = \"78th\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_76 (team__number2 VARCHAR)\nQuestion: What is 1st Leg, when Team #2 is \"Emelec\"?\nSQL:\n",
+  "target": "SELECT 1 AS st_leg FROM table_name_76 WHERE team__number2 = \"emelec\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_13282157_3 (points VARCHAR, country VARCHAR)\nQuestion: Name the number of points for south korea\nSQL:\n",
+  "target": "SELECT COUNT(points) FROM table_13282157_3 WHERE country = \"South Korea\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_1876825_3 (title VARCHAR, production_code VARCHAR)\nQuestion: What is the name of the episode with the production code of 06-00-218?\nSQL:\n",
+  "target": "SELECT title FROM table_1876825_3 WHERE production_code = \"06-00-218\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_4 (points INTEGER, engine VARCHAR, year VARCHAR)\nQuestion: What is the average Points when the engine was a climax straight-4 earlier than 1958?\nSQL:\n",
+  "target": "SELECT AVG(points) FROM table_name_4 WHERE engine = \"climax straight-4\" AND year < 1958\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_29 (lane VARCHAR, heat VARCHAR, name VARCHAR)\nQuestion: what is the number of times that the heat is 3 and the name is cxhristy ekpukhon ihunaegbo?\nSQL:\n",
+  "target": "SELECT COUNT(lane) FROM table_name_29 WHERE heat = 3 AND name = \"cxhristy ekpukhon ihunaegbo\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_56 (decision VARCHAR, visitor VARCHAR)\nQuestion: What was the decision of the Lightning game when the Canadiens were the away team?\nSQL:\n",
+  "target": "SELECT decision FROM table_name_56 WHERE visitor = \"canadiens\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_42 (place VARCHAR, score VARCHAR)\nQuestion: In which area was there a score of 68?\nSQL:\n",
+  "target": "SELECT place FROM table_name_42 WHERE score = 68\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_69 (election INTEGER, _number_of_seats_won VARCHAR, _number_of_candidates_nominated VARCHAR, _percentage_of_popular_vote VARCHAR)\nQuestion: What is the earliest election with more than 7 candidates nominated, a percentage of the popular vote of 2.75%, and 0 seats won?\nSQL:\n",
+  "target": "SELECT MIN(election) FROM table_name_69 WHERE _number_of_candidates_nominated > 7 AND _percentage_of_popular_vote = \"2.75%\" AND _number_of_seats_won < 0\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE Employees (Id VARCHAR)\nQuestion: How many employees do we have?\nSQL:\n",
+  "target": "SELECT COUNT(*) FROM Employees\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_53 (volume_lbs VARCHAR, set_4 VARCHAR)\nQuestion: How many lbs does a set 4 of 115lb x 8reps have?\nSQL:\n",
+  "target": "SELECT volume_lbs FROM table_name_53 WHERE set_4 = \"115lb x 8reps\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_94 (employee__real_name_ VARCHAR, role VARCHAR, pick__number VARCHAR, brand__from_ VARCHAR)\nQuestion: What is the real name of the male wrestler from Raw with a pick # smaller than 6?\nSQL:\n",
+  "target": "SELECT employee__real_name_ FROM table_name_94 WHERE pick__number < 6 AND brand__from_ = \"raw\" AND role = \"male wrestler\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_13 (tournament VARCHAR, score VARCHAR)\nQuestion: What Tournament had a Score of 6\u20133, 2\u20136, 6\u20133?\nSQL:\n",
+  "target": "SELECT tournament FROM table_name_13 WHERE score = \"6\u20133, 2\u20136, 6\u20133\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_71 (winner VARCHAR, week_of VARCHAR, runner_up VARCHAR)\nQuestion: Who is the winner in the week listed as 26 June 2 weeks, when the runner-up is Arantxa S\u00e1nchez Vicario?\nSQL:\n",
+  "target": "SELECT winner FROM table_name_71 WHERE week_of = \"26 june 2 weeks\" AND runner_up = \"arantxa s\u00e1nchez vicario\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_22 (lane VARCHAR, heat VARCHAR, nationality VARCHAR)\nQuestion: What lane number was Hungary and had a heat of 4?\nSQL:\n",
+  "target": "SELECT COUNT(lane) FROM table_name_22 WHERE heat = 4 AND nationality = \"hungary\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_11680175_1 (year VARCHAR, eichst\u00e4dt VARCHAR)\nQuestion: How many years where Eichst\u00e4dt had a number of 939?\nSQL:\n",
+  "target": "SELECT COUNT(year) FROM table_11680175_1 WHERE eichst\u00e4dt = 939\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_43 (against INTEGER, draws INTEGER)\nQuestion: What's the most against when the draws are more than 0?\nSQL:\n",
+  "target": "SELECT MAX(against) FROM table_name_43 WHERE draws > 0\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_98 (score VARCHAR, year VARCHAR, category VARCHAR)\nQuestion: What was the Score after 1991 in Category IVA?\nSQL:\n",
+  "target": "SELECT score FROM table_name_98 WHERE year > 1991 AND category = \"iva\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_33 (area VARCHAR, decile VARCHAR, roll VARCHAR)\nQuestion: What is the area of the school with a decile of 2 and a roll number 222?\nSQL:\n",
+  "target": "SELECT area FROM table_name_33 WHERE decile = \"2\" AND roll = \"222\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_93 (player VARCHAR, date VARCHAR)\nQuestion: Which player is associated with the date July 6, 1949?\nSQL:\n",
+  "target": "SELECT player FROM table_name_93 WHERE date = \"july 6, 1949\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_80 (laps INTEGER, year VARCHAR)\nQuestion: Which Laps has a Year of 2007?\nSQL:\n",
+  "target": "SELECT AVG(laps) FROM table_name_80 WHERE year = 2007\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE college (state VARCHAR, enr INTEGER)\nQuestion: What is the number of states that has some colleges whose enrollment is smaller than the average enrollment?\nSQL:\n",
+  "target": "SELECT COUNT(DISTINCT state) FROM college WHERE enr < (SELECT AVG(enr) FROM college)\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_30 (record VARCHAR, score VARCHAR)\nQuestion: which Record has a Score of 1\u20134?\nSQL:\n",
+  "target": "SELECT record FROM table_name_30 WHERE score = \"1\u20134\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_71 (score VARCHAR, date VARCHAR, away_team VARCHAR)\nQuestion: What is the Score on 27 Jan 1990 with an Away Team of Queens Park Rangers?\nSQL:\n",
+  "target": "SELECT score FROM table_name_71 WHERE date = \"27 jan 1990\" AND away_team = \"queens park rangers\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_17120964_7 (man_of_the_match VARCHAR, attendance VARCHAR)\nQuestion: When the attendance was 1568, who was man of the match?\nSQL:\n",
+  "target": "SELECT man_of_the_match FROM table_17120964_7 WHERE attendance = 1568\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE phone (Carrier VARCHAR, Memory_in_G INTEGER)\nQuestion: Show the carriers that have both phones with memory smaller than 32 and phones with memory bigger than 64.\nSQL:\n",
+  "target": "SELECT Carrier FROM phone WHERE Memory_in_G < 32 INTERSECT SELECT Carrier FROM phone WHERE Memory_in_G > 64\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_2385460_1 (lines VARCHAR, route VARCHAR)\nQuestion: Name the number of lines for porta nolana - ottaviano- sarno\nSQL:\n",
+  "target": "SELECT COUNT(lines) FROM table_2385460_1 WHERE route = \"Porta Nolana - Ottaviano- Sarno\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_13018116_1 (played VARCHAR, pts_agst VARCHAR)\nQuestion: What is the number of played when points against 645?\nSQL:\n",
+  "target": "SELECT COUNT(played) FROM table_13018116_1 WHERE pts_agst = 645\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_224844_4 (reason_for_change VARCHAR, district VARCHAR)\nQuestion: Why was a seat left open fo Connecticut at-large?\nSQL:\n",
+  "target": "SELECT reason_for_change FROM table_224844_4 WHERE district = \"Connecticut At-large\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_14875671_1 (opponent VARCHAR, week VARCHAR)\nQuestion: Who was the opponent in week 4?\nSQL:\n",
+  "target": "SELECT opponent FROM table_14875671_1 WHERE week = 4\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE CMI_Cross_References (source_system_code VARCHAR, master_customer_id VARCHAR, cmi_cross_ref_id VARCHAR); CREATE TABLE Parking_Fines (council_tax_id VARCHAR, cmi_cross_ref_id VARCHAR)\nQuestion: Wat is the tax source system code and master customer id of the taxes related to each parking fine id?\nSQL:\n",
+  "target": "SELECT T1.source_system_code, T1.master_customer_id, T2.council_tax_id FROM CMI_Cross_References AS T1 JOIN Parking_Fines AS T2 ON T1.cmi_cross_ref_id = T2.cmi_cross_ref_id\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_8 (score VARCHAR, to_par VARCHAR)\nQuestion: What is Score, when To Par is \"E\"?\nSQL:\n",
+  "target": "SELECT score FROM table_name_8 WHERE to_par = \"e\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_95 (points INTEGER, games INTEGER)\nQuestion: What is the fewest number of points associated with more than 8 games?\nSQL:\n",
+  "target": "SELECT MIN(points) FROM table_name_95 WHERE games > 8\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_6 (losses INTEGER, conceded VARCHAR, wins VARCHAR)\nQuestion: How many loses does the team have that conceded 25 and won more than 6 games?\nSQL:\n",
+  "target": "SELECT SUM(losses) FROM table_name_6 WHERE conceded = 25 AND wins > 6\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_18 (finish VARCHAR, player VARCHAR)\nQuestion: Jack Nicklaus finished in what place?\nSQL:\n",
+  "target": "SELECT finish FROM table_name_18 WHERE player = \"jack nicklaus\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_97 (party VARCHAR, name VARCHAR)\nQuestion: What party is Marie-Dominique Simonet part of?\nSQL:\n",
+  "target": "SELECT party FROM table_name_97 WHERE name = \"marie-dominique simonet\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_15 (driver VARCHAR, winnings VARCHAR, car__number VARCHAR, laps VARCHAR, points VARCHAR)\nQuestion: Who is the Driver that has a Laps smaller than 498,  less than 58 points, a car number bigger than 22 and who has won $93,514?\nSQL:\n",
+  "target": "SELECT driver FROM table_name_15 WHERE laps < 498 AND points < 58 AND car__number > 22 AND winnings = \"$93,514\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_66 (Id VARCHAR)\nQuestion: What is the 2000 figure when 2010 is 3R and 2001 is A?\nSQL:\n",
+  "target": "SELECT 2000 FROM table_name_66 WHERE 2001 = \"a\" AND 2010 = \"3r\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_24 (frequency_mhz INTEGER, call_sign VARCHAR)\nQuestion: Name the least frequency Mhz with call sign of k202ag\nSQL:\n",
+  "target": "SELECT MIN(frequency_mhz) FROM table_name_24 WHERE call_sign = \"k202ag\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_50 (away_team VARCHAR, venue VARCHAR)\nQuestion: Which Away team played at the Windy Hill Venue?\nSQL:\n",
+  "target": "SELECT away_team FROM table_name_50 WHERE venue = \"windy hill\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_70 (chassis VARCHAR, year VARCHAR)\nQuestion: What is shown for Chassis for the year of 2007?\nSQL:\n",
+  "target": "SELECT chassis FROM table_name_70 WHERE year = 2007\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_48 (class VARCHAR, year VARCHAR, points VARCHAR, team VARCHAR)\nQuestion: Which class has fewer than 89 points and the Honda team later than 1987?\nSQL:\n",
+  "target": "SELECT class FROM table_name_48 WHERE points < 89 AND team = \"honda\" AND year > 1987\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_97 (grid VARCHAR, laps VARCHAR)\nQuestion: I want the Grid for Laps of 35\nSQL:\n",
+  "target": "SELECT grid FROM table_name_97 WHERE laps = 35\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_40 (final_score VARCHAR, opponent VARCHAR)\nQuestion: What was the final score when the opponent was Atl\u00e9tico Choloma?\nSQL:\n",
+  "target": "SELECT final_score FROM table_name_40 WHERE opponent = \"atl\u00e9tico choloma\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_51 (record_company VARCHAR, pianist VARCHAR)\nQuestion: What record company did pianist Solomon Cutner record for?\nSQL:\n",
+  "target": "SELECT record_company FROM table_name_51 WHERE pianist = \"solomon cutner\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_25580292_13 (aggressive_rider VARCHAR, sprint_classification VARCHAR, mountains_classification VARCHAR)\nQuestion: Who was the aggressive rider when the sprint classification was  andr\u00e9 greipel and mountains classification was timothy roe?\nSQL:\n",
+  "target": "SELECT aggressive_rider FROM table_25580292_13 WHERE sprint_classification = \"Andr\u00e9 Greipel\" AND mountains_classification = \"Timothy Roe\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE products (product_name VARCHAR, product_id VARCHAR, product_price INTEGER)\nQuestion: Return the names and ids of all products whose price is between 600 and 700.\nSQL:\n",
+  "target": "SELECT product_name, product_id FROM products WHERE product_price BETWEEN 600 AND 700\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_76 (home_team VARCHAR, away_team VARCHAR)\nQuestion: Who was the home team when Geelong was the away team?\nSQL:\n",
+  "target": "SELECT home_team FROM table_name_76 WHERE away_team = \"geelong\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_85 (time VARCHAR, country VARCHAR)\nQuestion: What time does Belgium have?\nSQL:\n",
+  "target": "SELECT time FROM table_name_85 WHERE country = \"belgium\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_50 (power VARCHAR, city_of_license VARCHAR)\nQuestion: What is the power when the city of license is Beaver Creek?\nSQL:\n",
+  "target": "SELECT power FROM table_name_50 WHERE city_of_license = \"beaver creek\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_189598_7 (name VARCHAR, land_area__km\u00b2_ VARCHAR)\nQuestion: When 14.85 kilometers squared is the land area what is the name?\nSQL:\n",
+  "target": "SELECT name FROM table_189598_7 WHERE land_area__km\u00b2_ = \"14.85\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_30 (stadium VARCHAR, final_score VARCHAR)\nQuestion: In what stadium did a game result in a final scoreline reading 27-34?\nSQL:\n",
+  "target": "SELECT stadium FROM table_name_30 WHERE final_score = \"27-34\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_14477002_1 (record VARCHAR, location VARCHAR)\nQuestion: List the total number of records from Lambeau Field.\nSQL:\n",
+  "target": "SELECT COUNT(record) FROM table_14477002_1 WHERE location = \"Lambeau Field\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_12983929_1 (construction_start VARCHAR, net_power VARCHAR, unit VARCHAR)\nQuestion: When did the construction of the unit Chinon B1 with net power of 905 MW start?\nSQL:\n",
+  "target": "SELECT construction_start FROM table_12983929_1 WHERE net_power = \"905 MW\" AND unit = \"Chinon B1\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_20854943_2 (sail_number VARCHAR, skipper VARCHAR)\nQuestion: How many sail numbers for boat skippered by Geoff Ross?\nSQL:\n",
+  "target": "SELECT COUNT(sail_number) FROM table_20854943_2 WHERE skipper = \"Geoff Ross\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_23647668_2 (third_place VARCHAR, season VARCHAR)\nQuestion: Who was in third place in the 1980 season?\nSQL:\n",
+  "target": "SELECT third_place FROM table_23647668_2 WHERE season = 1980\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_79 (championship VARCHAR, score_in_the_final VARCHAR)\nQuestion: Which championship had a score in the final of 3\u20136, 6\u20134, 5\u20137?\nSQL:\n",
+  "target": "SELECT championship FROM table_name_79 WHERE score_in_the_final = \"3\u20136, 6\u20134, 5\u20137\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_79 (assisted VARCHAR, solo VARCHAR, sack VARCHAR)\nQuestion: what is the assisted when the solo is 6 and sack is less than 5?\nSQL:\n",
+  "target": "SELECT assisted FROM table_name_79 WHERE solo = 6 AND sack < 5\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_70 (club_team VARCHAR, overall VARCHAR)\nQuestion: What club team has 216 overall?\nSQL:\n",
+  "target": "SELECT club_team FROM table_name_70 WHERE overall = 216\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_83 (communes INTEGER, cantons VARCHAR, area__square_km_ VARCHAR)\nQuestion: How many communes associated with over 10 cantons and an area (Square km) of 1,589?\nSQL:\n",
+  "target": "SELECT AVG(communes) FROM table_name_83 WHERE cantons > 10 AND area__square_km_ = 1 OFFSET 589\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_53 (english VARCHAR, german VARCHAR)\nQuestion: What's the English word for apfel?\nSQL:\n",
+  "target": "SELECT english FROM table_name_53 WHERE german = \"apfel\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_22 (venue VARCHAR, city VARCHAR)\nQuestion: What is the venue in Seattle?\nSQL:\n",
+  "target": "SELECT venue FROM table_name_22 WHERE city = \"seattle\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE votes (contestant_number VARCHAR); CREATE TABLE contestants (contestant_number VARCHAR, contestant_name VARCHAR)\nQuestion: Of all the contestants who got voted, what is the contestant number and name of the contestant who got least votes?\nSQL:\n",
+  "target": "SELECT T1.contestant_number, T1.contestant_name FROM contestants AS T1 JOIN votes AS T2 ON T1.contestant_number = T2.contestant_number GROUP BY T1.contestant_number ORDER BY COUNT(*) LIMIT 1\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_85 (country VARCHAR, airport VARCHAR)\nQuestion: The Brisbane airport is located in which country?\nSQL:\n",
+  "target": "SELECT country FROM table_name_85 WHERE airport = \"brisbane airport\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_26842217_16 (broadcast VARCHAR, home_team VARCHAR)\nQuestion: On what network was the Kentucky game broadcast?\nSQL:\n",
+  "target": "SELECT broadcast FROM table_26842217_16 WHERE home_team = \"Kentucky\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_31 (nation VARCHAR, gold VARCHAR, total VARCHAR)\nQuestion: What is the nation that had more than 1 gold medal and a total of 62 medals?\nSQL:\n",
+  "target": "SELECT nation FROM table_name_31 WHERE gold > 1 AND total = 62\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_92 (ngc_number VARCHAR, right_ascension___j2000__ VARCHAR)\nQuestion: I want the NGC number for right ascension of 08h11m13.6s\nSQL:\n",
+  "target": "SELECT ngc_number FROM table_name_92 WHERE right_ascension___j2000__ = \"08h11m13.6s\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_45 (against INTEGER, date VARCHAR)\nQuestion: What was the average of againsts on 21/5/1997?\nSQL:\n",
+  "target": "SELECT AVG(against) FROM table_name_45 WHERE date = \"21/5/1997\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_76 (away_team VARCHAR, home_team VARCHAR)\nQuestion: When fitzroy was the home team, how much did the away team score?\nSQL:\n",
+  "target": "SELECT away_team AS score FROM table_name_76 WHERE home_team = \"fitzroy\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_75 (third_place VARCHAR, runner_up VARCHAR)\nQuestion: Name the third place for anders j\u00e4rryd\nSQL:\n",
+  "target": "SELECT third_place FROM table_name_75 WHERE runner_up = \"anders j\u00e4rryd\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_11 (stages VARCHAR, distance VARCHAR)\nQuestion: How many stages are in a distance of 2,192 km?\nSQL:\n",
+  "target": "SELECT stages FROM table_name_11 WHERE distance = \"2,192 km\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_32 (bronze INTEGER, total INTEGER)\nQuestion: Name the average bronze for total less than 1\nSQL:\n",
+  "target": "SELECT AVG(bronze) FROM table_name_32 WHERE total < 1\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_1496582_1 (gdp_millions_of_usd__2009_ INTEGER, country___territory VARCHAR)\nQuestion: What was the GDP (in millions USD) of Hong Kong in 2009?\nSQL:\n",
+  "target": "SELECT MAX(gdp_millions_of_usd__2009_) FROM table_1496582_1 WHERE country___territory = \"Hong Kong\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_283203_1 (capacity VARCHAR, club VARCHAR)\nQuestion: What is the capacity for the Home Venue of the New Zealand Breakers club?\nSQL:\n",
+  "target": "SELECT capacity FROM table_283203_1 WHERE club = \"New Zealand Breakers\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_2562572_20 (largest_ethnic_group__2002_ VARCHAR, population__2011_ VARCHAR)\nQuestion: Name the largest ethnic group for 24112\nSQL:\n",
+  "target": "SELECT largest_ethnic_group__2002_ FROM table_2562572_20 WHERE population__2011_ = 24112\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE stadium (name VARCHAR, stadium_id VARCHAR); CREATE TABLE concert (stadium_id VARCHAR)\nQuestion: Show the stadium name and the number of concerts in each stadium.\nSQL:\n",
+  "target": "SELECT T2.name, COUNT(*) FROM concert AS T1 JOIN stadium AS T2 ON T1.stadium_id = T2.stadium_id GROUP BY T1.stadium_id\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_245800_2 (duration__days_ VARCHAR, flight_down VARCHAR)\nQuestion: How many days were the station of Soyuz 35 in flight down were in orbit?\nSQL:\n",
+  "target": "SELECT duration__days_ FROM table_245800_2 WHERE flight_down = \"Soyuz 35\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_81 (home_captain VARCHAR, venue VARCHAR)\nQuestion: What is the Home Captain which has Waca Ground as a Venue\nSQL:\n",
+  "target": "SELECT home_captain FROM table_name_81 WHERE venue = \"waca ground\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_23 (city VARCHAR, tickets_available_since VARCHAR, date VARCHAR)\nQuestion: What city had tickets available since March 28, 2008 and went on sale on September 4, 2009?\nSQL:\n",
+  "target": "SELECT city FROM table_name_23 WHERE tickets_available_since = \"march 28, 2008\" AND date = \"september 4, 2009\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_46 (date INTEGER, surface VARCHAR, partner VARCHAR)\nQuestion: What is the earliest Date David Adams played on a Clay Surface with Brett Steven as Partner?\nSQL:\n",
+  "target": "SELECT MIN(date) FROM table_name_46 WHERE surface = \"clay\" AND partner = \"brett steven\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_84 (points INTEGER, nation VARCHAR, places VARCHAR)\nQuestion: What is the number of points for east germany, and a Places of 88?\nSQL:\n",
+  "target": "SELECT SUM(points) FROM table_name_84 WHERE nation = \"east germany\" AND places = \"88\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_12 (total VARCHAR, set_3 VARCHAR)\nQuestion: What was the total when the set 3 score was 25\u201327?\nSQL:\n",
+  "target": "SELECT total FROM table_name_12 WHERE set_3 = \"25\u201327\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE round (Member_ID VARCHAR, Rank_in_Round INTEGER); CREATE TABLE member (Name VARCHAR, Member_ID VARCHAR)\nQuestion: Show the names of members that have a rank in round higher than 3.\nSQL:\n",
+  "target": "SELECT T1.Name FROM member AS T1 JOIN round AS T2 ON T1.Member_ID = T2.Member_ID WHERE T2.Rank_in_Round > 3\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_26842217_4 (site VARCHAR, visiting_team VARCHAR)\nQuestion: Where's the louisiana-lafayette as a visiting team?\nSQL:\n",
+  "target": "SELECT site FROM table_26842217_4 WHERE visiting_team = \"Louisiana-Lafayette\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE mountain (Height VARCHAR, Mountain_ID VARCHAR); CREATE TABLE climber (Name VARCHAR, Mountain_ID VARCHAR)\nQuestion: Show the names of climbers and the heights of mountains they climb.\nSQL:\n",
+  "target": "SELECT T1.Name, T2.Height FROM climber AS T1 JOIN mountain AS T2 ON T1.Mountain_ID = T2.Mountain_ID\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_39 (score VARCHAR, surface VARCHAR, date VARCHAR)\nQuestion: Which score has a Surface of hardcourt, and a Date of september 30, 1984?\nSQL:\n",
+  "target": "SELECT score FROM table_name_39 WHERE surface = \"hardcourt\" AND date = \"september 30, 1984\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_96 (team__number2 VARCHAR)\nQuestion: What is 2nd Leg, when Team #2 is \"San Lorenzo\"?\nSQL:\n",
+  "target": "SELECT 2 AS nd_leg FROM table_name_96 WHERE team__number2 = \"san lorenzo\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_62 (player VARCHAR, to_par VARCHAR, score VARCHAR)\nQuestion: what player has To par of \u20133, and a Score of 73-68=141?\nSQL:\n",
+  "target": "SELECT player FROM table_name_62 WHERE to_par = \"\u20133\" AND score = 73 - 68 = 141\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_28 (name VARCHAR, nationality VARCHAR, lane VARCHAR)\nQuestion: Who was from Great Britain in lane 5?\nSQL:\n",
+  "target": "SELECT name FROM table_name_28 WHERE nationality = \"great britain\" AND lane = 5\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_22825679_1 (percentage VARCHAR, team VARCHAR)\nQuestion: Name the percentage for ole miss\nSQL:\n",
+  "target": "SELECT percentage FROM table_22825679_1 WHERE team = \"Ole Miss\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_88 (nationality VARCHAR, name VARCHAR)\nQuestion: Swimmer Aurore Mongel has what nationality?\nSQL:\n",
+  "target": "SELECT nationality FROM table_name_88 WHERE name = \"aurore mongel\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_12 (score_points VARCHAR, event VARCHAR, rank_points VARCHAR)\nQuestion: What is Score Points, when Event is \"WC Rio De Janeiro\", and when Rank Points is \"10\"?\nSQL:\n",
+  "target": "SELECT score_points FROM table_name_12 WHERE event = \"wc rio de janeiro\" AND rank_points = \"10\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE Flight (origin VARCHAR)\nQuestion: Which origin has most number of flights?\nSQL:\n",
+  "target": "SELECT origin FROM Flight GROUP BY origin ORDER BY COUNT(*) DESC LIMIT 1\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_23 (draws INTEGER, goals_against INTEGER)\nQuestion: When the goals against were higher than 30, what was the average number of draws?\nSQL:\n",
+  "target": "SELECT AVG(draws) FROM table_name_23 WHERE goals_against > 30\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_93 (result VARCHAR, guest VARCHAR)\nQuestion: What was the result when the guest was fc z\u00fcrich (asl)?\nSQL:\n",
+  "target": "SELECT result FROM table_name_93 WHERE guest = \"fc z\u00fcrich (asl)\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_13 (virtual_channel VARCHAR, call_sign VARCHAR)\nQuestion: Call sign of k43hb-ld is what virtual channel?\nSQL:\n",
+  "target": "SELECT virtual_channel FROM table_name_13 WHERE call_sign = \"k43hb-ld\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_27 (rank VARCHAR, reb_avg INTEGER)\nQuestion: How many ranks have a rebound average smaller than 6.1?\nSQL:\n",
+  "target": "SELECT COUNT(rank) FROM table_name_27 WHERE reb_avg < 6.1\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_24 (games INTEGER, term_ VARCHAR, c_ VARCHAR)\nQuestion: What is the of games when for the term [c] of 1969 \u2013 1973?\nSQL:\n",
+  "target": "SELECT SUM(games) FROM table_name_24 WHERE term_[c_] = \"1969 \u2013 1973\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_82 (score VARCHAR, country VARCHAR, player VARCHAR)\nQuestion: What was Fuzzy Zoeller's score in the United States?\nSQL:\n",
+  "target": "SELECT score FROM table_name_82 WHERE country = \"united states\" AND player = \"fuzzy zoeller\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_57 (home_team VARCHAR, away_team VARCHAR)\nQuestion: Which Home team has an Away team of everton?\nSQL:\n",
+  "target": "SELECT home_team FROM table_name_57 WHERE away_team = \"everton\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_78 (trophy VARCHAR, season VARCHAR)\nQuestion: What is the Trophy with a Season with 2008\u20132009?\nSQL:\n",
+  "target": "SELECT trophy FROM table_name_78 WHERE season = \"2008\u20132009\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_35 (Id VARCHAR)\nQuestion: What was the 2008 value when 2012 was Grand Slam Tournaments?\nSQL:\n",
+  "target": "SELECT 2008 FROM table_name_35 WHERE 2012 = \"grand slam tournaments\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_15652027_1 (extortion_theft_3 VARCHAR, united_nations_mission VARCHAR)\nQuestion: What is the extortion and theft rates where the United Nations Observer Mission Uganda-Rwanda is active?\nSQL:\n",
+  "target": "SELECT extortion_theft_3 FROM table_15652027_1 WHERE united_nations_mission = \"United Nations Observer Mission Uganda-Rwanda\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_6 (gold INTEGER, bronze INTEGER)\nQuestion: What is the average number of gold medals with more than 1 bronze medal?\nSQL:\n",
+  "target": "SELECT AVG(gold) FROM table_name_6 WHERE bronze > 1\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_10682862_68 (standard INTEGER, first_title VARCHAR)\nQuestion: What's the standard of the country who won its first title in 1992?\nSQL:\n",
+  "target": "SELECT MAX(standard) FROM table_10682862_68 WHERE first_title = 1992\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_36 (metas_volantes_classification VARCHAR, stage VARCHAR)\nQuestion: Who led the metas volantes classification for stage 4?\nSQL:\n",
+  "target": "SELECT metas_volantes_classification FROM table_name_36 WHERE stage = 4\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE member (member_name VARCHAR, party_id VARCHAR)\nQuestion: Show the member names which are in both the party with id 3 and the party with id 1.\nSQL:\n",
+  "target": "SELECT member_name FROM member WHERE party_id = 3 INTERSECT SELECT member_name FROM member WHERE party_id = 1\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_28253870_1 (founded VARCHAR, institution VARCHAR)\nQuestion: Name the founded for florida state university\nSQL:\n",
+  "target": "SELECT founded FROM table_28253870_1 WHERE institution = \"Florida State University\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_20010140_10 (date VARCHAR, high_assists VARCHAR)\nQuestion: how many dates where high assists is stu douglass (5) \u2013 4\nSQL:\n",
+  "target": "SELECT COUNT(date) FROM table_20010140_10 WHERE high_assists = \"Stu Douglass (5) \u2013 4\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_14009909_1 (first_elected VARCHAR, committee VARCHAR)\nQuestion: How many of the elected officials are on the Economic Matters committee?\nSQL:\n",
+  "target": "SELECT COUNT(first_elected) FROM table_14009909_1 WHERE committee = \"Economic Matters\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_87 (profits__billion_ INTEGER, sales__billion_$_ VARCHAR, headquarters VARCHAR, market_value__billion_$_ VARCHAR)\nQuestion: What is the highest profits in billions of the company headquartered in the USA with a market value of 194.87 billions and less than 76.66 billions in sales?\nSQL:\n",
+  "target": "SELECT MAX(profits__billion_) AS $_ FROM table_name_87 WHERE headquarters = \"usa\" AND market_value__billion_$_ = 194.87 AND sales__billion_$_ < 76.66\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_42 (time VARCHAR, lane VARCHAR, rank VARCHAR)\nQuestion: For the swimmer in the lane less than 4, and is ranked greater than 4 what was the time?\nSQL:\n",
+  "target": "SELECT time FROM table_name_42 WHERE lane < 4 AND rank > 4\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE department (school_code VARCHAR, dept_name VARCHAR)\nQuestion: What is the code of the school where the accounting department belongs to?\nSQL:\n",
+  "target": "SELECT school_code FROM department WHERE dept_name = \"Accounting\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE Addresses (city VARCHAR)\nQuestion: List all cities of addresses in alphabetical order.\nSQL:\n",
+  "target": "SELECT city FROM Addresses ORDER BY city\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_97 (athletes VARCHAR, country VARCHAR)\nQuestion: What is the name of the athlete from Myanmar?\nSQL:\n",
+  "target": "SELECT athletes FROM table_name_97 WHERE country = \"myanmar\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_24018430_3 (us_viewers__millions_ VARCHAR, no_in_season VARCHAR)\nQuestion: what number is us viewers in season 12?\nSQL:\n",
+  "target": "SELECT us_viewers__millions_ FROM table_24018430_3 WHERE no_in_season = 12\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_1011906_1 (population_canada_2011_census INTEGER, seat_of_rcm VARCHAR)\nQuestion: what is the minimum\u00a0population canada 2011 census\u00a0with\u00a0seat of rcm\u00a0being cowansville\nSQL:\n",
+  "target": "SELECT MIN(population_canada_2011_census) FROM table_1011906_1 WHERE seat_of_rcm = \"Cowansville\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_23 (ungegn VARCHAR, khmer VARCHAR)\nQuestion: what's the ungegn for the \u17e1\u17e0\u17e0 khmer?\nSQL:\n",
+  "target": "SELECT ungegn FROM table_name_23 WHERE khmer = \"\u17e1\u17e0\u17e0\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_12834315_5 (bayonet_lug VARCHAR, barrel_profile VARCHAR, name VARCHAR)\nQuestion: What is the bayonet lug status for a m4 hbar and m4le carbine equipped?\nSQL:\n",
+  "target": "SELECT bayonet_lug FROM table_12834315_5 WHERE barrel_profile = \"M4 HBAR\" AND name = \"M4LE Carbine\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_20 (home_team VARCHAR, away_team VARCHAR)\nQuestion: What is the home team score with Away team Richmond?\nSQL:\n",
+  "target": "SELECT home_team AS score FROM table_name_20 WHERE away_team = \"richmond\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_27914076_1 (coverage VARCHAR, branding VARCHAR)\nQuestion: Name the number of coverage for  106.7 energy fm\nSQL:\n",
+  "target": "SELECT COUNT(coverage) FROM table_27914076_1 WHERE branding = \"106.7 Energy FM\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_70 (synchronisation VARCHAR, fieldbus VARCHAR)\nQuestion: What is the synchronisation for the controlnet fieldbus?\nSQL:\n",
+  "target": "SELECT synchronisation FROM table_name_70 WHERE fieldbus = \"controlnet\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_77 (result VARCHAR, tournament VARCHAR, year VARCHAR, white VARCHAR)\nQuestion: What is Result, when Year is greater than 1999, when White is \"Kramnik\", and when Tournament is \"Mainz CC Champions Duel (5)\"?\nSQL:\n",
+  "target": "SELECT result FROM table_name_77 WHERE year > 1999 AND white = \"kramnik\" AND tournament = \"mainz cc champions duel (5)\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_95 (speed VARCHAR, noaa VARCHAR)\nQuestion: What is the speed of the higher harmonics that have an NOAA of 37?\nSQL:\n",
+  "target": "SELECT speed FROM table_name_95 WHERE noaa = \"37\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_1 (points INTEGER, draws VARCHAR, goals_against VARCHAR, goals_for VARCHAR, wins VARCHAR)\nQuestion: WHAT ARE THE HIGHEST POINTS WITH GOALS LARGER THAN 48, WINS LESS THAN 19, GOALS AGAINST SMALLER THAN 44, DRAWS LARGER THAN 5?\nSQL:\n",
+  "target": "SELECT MAX(points) FROM table_name_1 WHERE goals_for > 48 AND wins < 19 AND goals_against < 44 AND draws > 5\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_49 (pick INTEGER, college VARCHAR, round VARCHAR)\nQuestion: WHAT IS THE AVERAGE PICK FOR PURDUE, WITH A ROUND SMALLER THAN 5?\nSQL:\n",
+  "target": "SELECT AVG(pick) FROM table_name_49 WHERE college = \"purdue\" AND round < 5\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_62 (total_votes VARCHAR, members VARCHAR)\nQuestion: What was Holly Scouler's total votes\nSQL:\n",
+  "target": "SELECT total_votes FROM table_name_62 WHERE members = \"holly scouler\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_67 (attendance INTEGER, h___a VARCHAR, opponents VARCHAR)\nQuestion: What is the smallest number of people to attend a game with an H/A of h and the opponent was Roma?\nSQL:\n",
+  "target": "SELECT MIN(attendance) FROM table_name_67 WHERE h___a = \"h\" AND opponents = \"roma\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_92 (tournament VARCHAR, opponent VARCHAR)\nQuestion: Which Tournament has an Opponent of meike babel?\nSQL:\n",
+  "target": "SELECT tournament FROM table_name_92 WHERE opponent = \"meike babel\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_1341453_32 (party VARCHAR, incumbent VARCHAR)\nQuestion: What is the party of the district incumbent Jim Saxton?\nSQL:\n",
+  "target": "SELECT party FROM table_1341453_32 WHERE incumbent = \"Jim Saxton\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_84 (year INTEGER, from_album VARCHAR)\nQuestion: How many years were there albums by heat wave?\nSQL:\n",
+  "target": "SELECT SUM(year) FROM table_name_84 WHERE from_album = \"heat wave\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_55 (result VARCHAR, opponent VARCHAR)\nQuestion: What was the result when the opponent was Celtic?\nSQL:\n",
+  "target": "SELECT result FROM table_name_55 WHERE opponent = \"celtic\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_6 (year_won INTEGER, finish VARCHAR, country VARCHAR)\nQuestion: Which year won has a Finish of t24, and a Country of england?\nSQL:\n",
+  "target": "SELECT AVG(year_won) FROM table_name_6 WHERE finish = \"t24\" AND country = \"england\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_13 (total VARCHAR, player VARCHAR, to_par VARCHAR, finish VARCHAR)\nQuestion: What is the Total, when To Par is less than 14, when Finish is T12, and when Player is \"Julius Boros\"?\nSQL:\n",
+  "target": "SELECT total FROM table_name_13 WHERE to_par < 14 AND finish = \"t12\" AND player = \"julius boros\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_18 (type VARCHAR, group VARCHAR)\nQuestion: What is the type of station that is in the movies group?\nSQL:\n",
+  "target": "SELECT type FROM table_name_18 WHERE group = \"movies\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_62 (years VARCHAR, character VARCHAR)\nQuestion: What years have joyce couwenberg as the character?\nSQL:\n",
+  "target": "SELECT years FROM table_name_62 WHERE character = \"joyce couwenberg\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_2538117_5 (founding_university VARCHAR, organization VARCHAR)\nQuestion: What was the founding university of the organization Tau Epsilon Phi 1?\nSQL:\n",
+  "target": "SELECT founding_university FROM table_2538117_5 WHERE organization = \"Tau Epsilon Phi 1\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_24 (draw INTEGER, televoting VARCHAR, jury VARCHAR)\nQuestion: Televoting of 9, and a Jury smaller than 10 had what sum of draw?\nSQL:\n",
+  "target": "SELECT SUM(draw) FROM table_name_24 WHERE televoting = 9 AND jury < 10\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_54 (date VARCHAR, week VARCHAR, opponent VARCHAR)\nQuestion: On what date was the game where is was later than Week 4 of the season and the opponent was the New York Giants?\nSQL:\n",
+  "target": "SELECT date FROM table_name_54 WHERE week > 4 AND opponent = \"new york giants\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_1849243_1 (broadcast_date VARCHAR, archive VARCHAR)\nQuestion: What is the broadcast date of the 16mm t/r episode?\nSQL:\n",
+  "target": "SELECT broadcast_date FROM table_1849243_1 WHERE archive = \"16mm t/r\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_48 (place VARCHAR, player VARCHAR)\nQuestion: Which Place has a Player of justin leonard?\nSQL:\n",
+  "target": "SELECT place FROM table_name_48 WHERE player = \"justin leonard\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE Residents (date_moved_in INTEGER)\nQuestion: When is the last day any resident moved in?\nSQL:\n",
+  "target": "SELECT MAX(date_moved_in) FROM Residents\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_27277284_27 (voltage VARCHAR, order_part_number VARCHAR)\nQuestion: What is the operating voltage of part number amql64dam22gg?\nSQL:\n",
+  "target": "SELECT voltage FROM table_27277284_27 WHERE order_part_number = \"AMQL64DAM22GG\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_6 (years_as_tallest VARCHAR, name VARCHAR)\nQuestion: How many years as tallest building was Independence Hall?\nSQL:\n",
+  "target": "SELECT years_as_tallest FROM table_name_6 WHERE name = \"independence hall\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_33 (date VARCHAR, partner VARCHAR)\nQuestion: Which Date has a Partner of daniella dominikovic?\nSQL:\n",
+  "target": "SELECT date FROM table_name_33 WHERE partner = \"daniella dominikovic\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_26 (mountains_classification VARCHAR, points_classification VARCHAR, general_classification VARCHAR)\nQuestion: What's the mountains classification when the points classification is Alessandro Petacchi and the general classification is Danilo Di Luca?\nSQL:\n",
+  "target": "SELECT mountains_classification FROM table_name_26 WHERE points_classification = \"alessandro petacchi\" AND general_classification = \"danilo di luca\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_37 (week VARCHAR, date VARCHAR)\nQuestion: What was the Week on September 5, 1993?\nSQL:\n",
+  "target": "SELECT week FROM table_name_37 WHERE date = \"september 5, 1993\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_59 (score VARCHAR, date VARCHAR)\nQuestion: What is the score of the game played on February 18?\nSQL:\n",
+  "target": "SELECT score FROM table_name_59 WHERE date = \"february 18\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_23215145_2 (team VARCHAR)\nQuestion: If the team is Worcester, what is the 2005-2006 points?\nSQL:\n",
+  "target": "SELECT 2005 AS _06_points FROM table_23215145_2 WHERE team = \"Worcester\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_90 (year VARCHAR, bronze VARCHAR)\nQuestion: What is the total number of Year, when Bronze is \"Jamie Stevenson\"?\nSQL:\n",
+  "target": "SELECT COUNT(year) FROM table_name_90 WHERE bronze = \"jamie stevenson\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_93 (number_of_dances INTEGER, rank_by_average VARCHAR, place VARCHAR)\nQuestion: What is the lowest number of dances with a rank larger than 4 and a place of 8?\nSQL:\n",
+  "target": "SELECT MIN(number_of_dances) FROM table_name_93 WHERE rank_by_average > 4 AND place = 8\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_45 (series_ep VARCHAR, netflix VARCHAR)\nQuestion: Which series episode has a netflix figure of s04e21?\nSQL:\n",
+  "target": "SELECT series_ep FROM table_name_45 WHERE netflix = \"s04e21\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_17327458_1 (outgoing_manager VARCHAR, date_of_vacancy VARCHAR)\nQuestion: Who left a position on 29 May?\nSQL:\n",
+  "target": "SELECT outgoing_manager FROM table_17327458_1 WHERE date_of_vacancy = \"29 May\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_27539272_7 (points INTEGER, score VARCHAR)\nQuestion: What are the most points scored in a game where the score was 1-2?\nSQL:\n",
+  "target": "SELECT MAX(points) FROM table_27539272_7 WHERE score = \"1-2\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_96 (years VARCHAR, name VARCHAR)\nQuestion: What years does plateau school serve?\nSQL:\n",
+  "target": "SELECT years FROM table_name_96 WHERE name = \"plateau school\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_64 (total INTEGER, gold VARCHAR, silver VARCHAR, bronze VARCHAR)\nQuestion: what is the average total when silver is more than 2, bronze is 12 and gold is less than 12?\nSQL:\n",
+  "target": "SELECT AVG(total) FROM table_name_64 WHERE silver > 2 AND bronze = 12 AND gold < 12\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_56 (designation VARCHAR, manufacturer VARCHAR, quantity VARCHAR)\nQuestion: Which Designation has a Manufacturer of siemens, and a Quantity of 52?\nSQL:\n",
+  "target": "SELECT designation FROM table_name_56 WHERE manufacturer = \"siemens\" AND quantity = 52\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_25034983_2 (start VARCHAR, nickname VARCHAR)\nQuestion: In which year did the voice of muscatine show start?\nSQL:\n",
+  "target": "SELECT start FROM table_25034983_2 WHERE nickname = \"Voice of Muscatine\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_91 (lost INTEGER, points INTEGER)\nQuestion: Which Lost has Points larger than 13?\nSQL:\n",
+  "target": "SELECT AVG(lost) FROM table_name_91 WHERE points > 13\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_65 (season VARCHAR, losses VARCHAR)\nQuestion: Which season has Losses of 30?\nSQL:\n",
+  "target": "SELECT season FROM table_name_65 WHERE losses = \"30\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_20887670_1 (year_joined VARCHAR, colors VARCHAR)\nQuestion: in what year did the colors red and gold join?\nSQL:\n",
+  "target": "SELECT COUNT(year_joined) FROM table_20887670_1 WHERE colors = \"Red and Gold\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_27969432_3 (no_in_series INTEGER)\nQuestion: What is the lowest numbered episode in the series?\nSQL:\n",
+  "target": "SELECT MIN(no_in_series) FROM table_27969432_3\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_30007801_1 (country_territory VARCHAR)\nQuestion: How many 3rd runner up values does Turkey have?\nSQL:\n",
+  "target": "SELECT COUNT(3 AS rd_runner_up) FROM table_30007801_1 WHERE country_territory = \"Turkey\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_42 (eliminated VARCHAR, entered INTEGER)\nQuestion: Which Eliminated has an Entered smaller than 2?\nSQL:\n",
+  "target": "SELECT eliminated AS by FROM table_name_42 WHERE entered < 2\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_61 (total_area VARCHAR, outlet VARCHAR, _percentage_in_state VARCHAR)\nQuestion: What is the total area of the Arkansas River outlet with a % in-state of a021 100%?\nSQL:\n",
+  "target": "SELECT total_area FROM table_name_61 WHERE outlet = \"arkansas river\" AND _percentage_in_state = \"a021 100%\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_57 (name VARCHAR, roll VARCHAR)\nQuestion: With what Name does the Roll of 637 belong?\nSQL:\n",
+  "target": "SELECT name FROM table_name_57 WHERE roll = \"637\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_74 (attendance VARCHAR, home_team VARCHAR)\nQuestion: How many people attended the game with home team Witton Albion?\nSQL:\n",
+  "target": "SELECT attendance FROM table_name_74 WHERE home_team = \"witton albion\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_20174050_23 (notes VARCHAR, reader VARCHAR)\nQuestion: how many notes were read by reader varma, idria indira varma?\nSQL:\n",
+  "target": "SELECT COUNT(notes) FROM table_20174050_23 WHERE reader = \"Varma, Idria Indira Varma\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_38 (democratic_ticket VARCHAR, socialist_labor_ticket VARCHAR)\nQuestion: Who's the Democratic ticket with a Socialist Labor ticket of belle j. rosen?\nSQL:\n",
+  "target": "SELECT democratic_ticket FROM table_name_38 WHERE socialist_labor_ticket = \"belle j. rosen\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_2305948_1 (_number VARCHAR, name VARCHAR)\nQuestion: What are the rank/s of Eddie Guerrero?\nSQL:\n",
+  "target": "SELECT _number FROM table_2305948_1 WHERE name = \"Eddie Guerrero\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_63 (terry_kilrea__dropped_out_ VARCHAR, polling_firm VARCHAR, bob_chiarelli VARCHAR)\nQuestion: What are the polling dates for polling firm Holinshed when Terry Kilrea dropped out and Bob Chiarelli has 22.5%?\nSQL:\n",
+  "target": "SELECT terry_kilrea__dropped_out_ FROM table_name_63 WHERE polling_firm = \"holinshed\" AND bob_chiarelli = \"22.5%\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_22 (lema_sublema VARCHAR, votes VARCHAR, ch_of_deputies VARCHAR)\nQuestion: Which LEMA/SUBLEMA that has Votes smaller than 218656, and a Ch of Deputies of 0?\nSQL:\n",
+  "target": "SELECT lema_sublema FROM table_name_22 WHERE votes < 218656 AND ch_of_deputies = \"0\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_36 (points INTEGER, position INTEGER)\nQuestion: Which Points is the lowest one that has a Position larger than 5?\nSQL:\n",
+  "target": "SELECT MIN(points) FROM table_name_36 WHERE position > 5\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE TV_series (Channel VARCHAR, Episode VARCHAR); CREATE TABLE TV_Channel (series_name VARCHAR, id VARCHAR)\nQuestion: What is the TV Channel of TV series with Episode \"A Love of a Lifetime\"? List the TV Channel's series name.\nSQL:\n",
+  "target": "SELECT T1.series_name FROM TV_Channel AS T1 JOIN TV_series AS T2 ON T1.id = T2.Channel WHERE T2.Episode = \"A Love of a Lifetime\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_1147701_5 (torque__nm VARCHAR, engine_code VARCHAR)\nQuestion: Name the torque of the engine is d5244 t5\nSQL:\n",
+  "target": "SELECT torque__nm AS @rpm_ FROM table_1147701_5 WHERE engine_code = \"D5244 T5\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_83 (college_hall_of_fame VARCHAR, position VARCHAR)\nQuestion: What is the college hall of fame of the player who plays fullback?\nSQL:\n",
+  "target": "SELECT college_hall_of_fame FROM table_name_83 WHERE position = \"fullback\"\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE table_name_21 (grid VARCHAR, laps VARCHAR)\nQuestion: what is the grid when the laps is 2?\nSQL:\n",
+  "target": "SELECT grid FROM table_name_21 WHERE laps = 2\n"
+ },
+ {
+  "prompt": "Schema: CREATE TABLE Student_Enrolment (degree_program_id VARCHAR); CREATE TABLE Degree_Programs (degree_summary_name VARCHAR, degree_program_id VARCHAR)\nQuestion: Find the kind of program which most number of students are enrolled in?\nSQL:\n",
+  "target": "SELECT T1.degree_summary_name FROM Degree_Programs AS T1 JOIN Student_Enrolment AS T2 ON T1.degree_program_id = T2.degree_program_id GROUP BY T1.degree_summary_name ORDER BY COUNT(*) DESC LIMIT 1\n"
+ }
+]

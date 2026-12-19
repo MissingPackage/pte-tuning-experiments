@@ -1,0 +1,2242 @@
+[
+  {
+    "prompt": "Task: Calculate the total cost of 9 sensors at $15 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 9 * 15 = 135\n[STEP 2] Tax = 135 * 20/100 = 27\n[CHECK] 135 + 27 = 162\n[RESULT] 162\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (87 + 81) - 65 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 87 + 81 = 168\n[STEP 2] Subtract 65: 168 - 65 = 103\n[CHECK] 103 + 65 = 168\n[RESULT] 103\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 21 = 75.\nResponse:\n",
+    "target": "[STEP 1] Subtract 21: 9x = 75 - 21 = 54\n[STEP 2] Divide by 9: x = 54 / 9 = 6\n[CHECK] 9 * 6 + 21 = 75\n[RESULT] 6\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (91 + 30) - 65 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 91 + 30 = 121\n[STEP 2] Subtract 65: 121 - 65 = 56\n[CHECK] 56 + 65 = 121\n[RESULT] 56\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 6x + 10 = 76.\nResponse:\n",
+    "target": "[STEP 1] Subtract 10: 6x = 76 - 10 = 66\n[STEP 2] Divide by 6: x = 66 / 6 = 11\n[CHECK] 6 * 11 + 10 = 76\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 5 by 11 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 5 * 11 = 55\n[STEP 2] Perimeter = 2 * (5 + 11) = 32\n[CHECK] 55 / 5 = 11\n[RESULT] area=55, perimeter=32\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 4x + 30 = 50.\nResponse:\n",
+    "target": "[STEP 1] Subtract 30: 4x = 50 - 30 = 20\n[STEP 2] Divide by 4: x = 20 / 4 = 5\n[CHECK] 4 * 5 + 30 = 50\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (28 + 46) - 82 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 28 + 46 = 74\n[STEP 2] Subtract 82: 74 - 82 = -8\n[CHECK] -8 + 82 = 74\n[RESULT] -8\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 12 liters per hour for 6 hours plus a 22 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 12 * 6 = 72\n[STEP 2] Add burst = 72 + 22 = 94\n[CHECK] (94 - 22) / 6 = 12\n[RESULT] 94\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 73 liters per hour for 4 hours plus a 22 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 73 * 4 = 292\n[STEP 2] Add burst = 292 + 22 = 314\n[CHECK] (314 - 22) / 4 = 73\n[RESULT] 314\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 drives at $15 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 15 = 270\n[STEP 2] Tax = 270 * 8/100 = 21.60\n[CHECK] 270 + 21.60 = 291.60\n[RESULT] 291.60\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 14 by 22 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 14 * 22 = 308\n[STEP 2] Perimeter = 2 * (14 + 22) = 72\n[CHECK] 308 / 14 = 22\n[RESULT] area=308, perimeter=72\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 13x + 19 = 123.\nResponse:\n",
+    "target": "[STEP 1] Subtract 19: 13x = 123 - 19 = 104\n[STEP 2] Divide by 13: x = 104 / 13 = 8\n[CHECK] 13 * 8 + 19 = 123\n[RESULT] 8\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 13 GPUs at $20 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 13 * 20 = 260\n[STEP 2] Tax = 260 * 8/100 = 20.80\n[CHECK] 260 + 20.80 = 280.80\n[RESULT] 280.80\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 13 meters per hour for 11 hours plus a 37 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 13 * 11 = 143\n[STEP 2] Add burst = 143 + 37 = 180\n[CHECK] (180 - 37) / 11 = 13\n[RESULT] 180\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 18 liters per hour for 6 hours plus a 17 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 18 * 6 = 108\n[STEP 2] Add burst = 108 + 17 = 125\n[CHECK] (125 - 17) / 6 = 18\n[RESULT] 125\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 19 by 20 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 19 * 20 = 380\n[STEP 2] Perimeter = 2 * (19 + 20) = 78\n[CHECK] 380 / 19 = 20\n[RESULT] area=380, perimeter=78\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 12x + 18 = 54.\nResponse:\n",
+    "target": "[STEP 1] Subtract 18: 12x = 54 - 18 = 36\n[STEP 2] Divide by 12: x = 36 / 12 = 3\n[CHECK] 12 * 3 + 18 = 54\n[RESULT] 3\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 8 by 10 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 8 * 10 = 80\n[STEP 2] Perimeter = 2 * (8 + 10) = 36\n[CHECK] 80 / 8 = 10\n[RESULT] area=80, perimeter=36\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (59 + 79) - 68 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 59 + 79 = 138\n[STEP 2] Subtract 68: 138 - 68 = 70\n[CHECK] 70 + 68 = 138\n[RESULT] 70\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 71 watts per hour for 12 hours plus a 34 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 71 * 12 = 852\n[STEP 2] Add burst = 852 + 34 = 886\n[CHECK] (886 - 34) / 12 = 71\n[RESULT] 886\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 15 batteries at $75 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 15 * 75 = 1125\n[STEP 2] Tax = 1125 * 5/100 = 56.25\n[CHECK] 1125 + 56.25 = 1181.25\n[RESULT] 1181.25\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 10x + 30 = 100.\nResponse:\n",
+    "target": "[STEP 1] Subtract 30: 10x = 100 - 30 = 70\n[STEP 2] Divide by 10: x = 70 / 10 = 7\n[CHECK] 10 * 7 + 30 = 100\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (83 + 95) - 25 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 83 + 95 = 178\n[STEP 2] Subtract 25: 178 - 25 = 153\n[CHECK] 153 + 25 = 178\n[RESULT] 153\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 29 kilograms per hour for 7 hours plus a 22 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 29 * 7 = 203\n[STEP 2] Add burst = 203 + 22 = 225\n[CHECK] (225 - 22) / 7 = 29\n[RESULT] 225\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 44 = 62.\nResponse:\n",
+    "target": "[STEP 1] Subtract 44: 9x = 62 - 44 = 18\n[STEP 2] Divide by 9: x = 18 / 9 = 2\n[CHECK] 9 * 2 + 44 = 62\n[RESULT] 2\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (43 + 57) - 51 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 43 + 57 = 100\n[STEP 2] Subtract 51: 100 - 51 = 49\n[CHECK] 49 + 51 = 100\n[RESULT] 49\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (85 + 56) - 47 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 85 + 56 = 141\n[STEP 2] Subtract 47: 141 - 47 = 94\n[CHECK] 94 + 47 = 141\n[RESULT] 94\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 8 by 4 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 8 * 4 = 32\n[STEP 2] Perimeter = 2 * (8 + 4) = 24\n[CHECK] 32 / 8 = 4\n[RESULT] area=32, perimeter=24\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 11 batteries at $250 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 11 * 250 = 2750\n[STEP 2] Tax = 2750 * 5/100 = 137.50\n[CHECK] 2750 + 137.50 = 2887.50\n[RESULT] 2887.50\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 10 by 5 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 10 * 5 = 50\n[STEP 2] Perimeter = 2 * (10 + 5) = 30\n[CHECK] 50 / 10 = 5\n[RESULT] area=50, perimeter=30\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 44 watts per hour for 10 hours plus a 16 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 44 * 10 = 440\n[STEP 2] Add burst = 440 + 16 = 456\n[CHECK] (456 - 16) / 10 = 44\n[RESULT] 456\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 30 kilograms per hour for 12 hours plus a 35 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 30 * 12 = 360\n[STEP 2] Add burst = 360 + 35 = 395\n[CHECK] (395 - 35) / 12 = 30\n[RESULT] 395\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (37 + 69) - 58 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 37 + 69 = 106\n[STEP 2] Subtract 58: 106 - 58 = 48\n[CHECK] 48 + 58 = 106\n[RESULT] 48\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (88 + 69) - 24 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 88 + 69 = 157\n[STEP 2] Subtract 24: 157 - 24 = 133\n[CHECK] 133 + 24 = 157\n[RESULT] 133\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 10 servers at $100 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 10 * 100 = 1000\n[STEP 2] Tax = 1000 * 10/100 = 100\n[CHECK] 1000 + 100 = 1100\n[RESULT] 1100\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 18 by 6 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 18 * 6 = 108\n[STEP 2] Perimeter = 2 * (18 + 6) = 48\n[CHECK] 108 / 18 = 6\n[RESULT] area=108, perimeter=48\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 13 by 8 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 13 * 8 = 104\n[STEP 2] Perimeter = 2 * (13 + 8) = 42\n[CHECK] 104 / 13 = 8\n[RESULT] area=104, perimeter=42\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 18 by 20 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 18 * 20 = 360\n[STEP 2] Perimeter = 2 * (18 + 20) = 76\n[CHECK] 360 / 18 = 20\n[RESULT] area=360, perimeter=76\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 13x + 76 = 141.\nResponse:\n",
+    "target": "[STEP 1] Subtract 76: 13x = 141 - 76 = 65\n[STEP 2] Divide by 13: x = 65 / 13 = 5\n[CHECK] 13 * 5 + 76 = 141\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 GPUs at $20 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 20 = 360\n[STEP 2] Tax = 360 * 5/100 = 18\n[CHECK] 360 + 18 = 378\n[RESULT] 378\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 14 monitors at $250 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 14 * 250 = 3500\n[STEP 2] Tax = 3500 * 12/100 = 420\n[CHECK] 3500 + 420 = 3920\n[RESULT] 3920\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 19 watts per hour for 3 hours plus a 22 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 19 * 3 = 57\n[STEP 2] Add burst = 57 + 22 = 79\n[CHECK] (79 - 22) / 3 = 19\n[RESULT] 79\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 8x + 60 = 156.\nResponse:\n",
+    "target": "[STEP 1] Subtract 60: 8x = 156 - 60 = 96\n[STEP 2] Divide by 8: x = 96 / 8 = 12\n[CHECK] 8 * 12 + 60 = 156\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 75 liters per hour for 12 hours plus a 21 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 75 * 12 = 900\n[STEP 2] Add burst = 900 + 21 = 921\n[CHECK] (921 - 21) / 12 = 75\n[RESULT] 921\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 14 by 24 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 14 * 24 = 336\n[STEP 2] Perimeter = 2 * (14 + 24) = 76\n[CHECK] 336 / 14 = 24\n[RESULT] area=336, perimeter=76\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 5 servers at $15 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 5 * 15 = 75\n[STEP 2] Tax = 75 * 10/100 = 7.50\n[CHECK] 75 + 7.50 = 82.50\n[RESULT] 82.50\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 14x + 28 = 196.\nResponse:\n",
+    "target": "[STEP 1] Subtract 28: 14x = 196 - 28 = 168\n[STEP 2] Divide by 14: x = 168 / 14 = 12\n[CHECK] 14 * 12 + 28 = 196\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (41 + 27) - 25 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 41 + 27 = 68\n[STEP 2] Subtract 25: 68 - 25 = 43\n[CHECK] 43 + 25 = 68\n[RESULT] 43\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 89 kilograms per hour for 11 hours plus a 41 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 89 * 11 = 979\n[STEP 2] Add burst = 979 + 41 = 1020\n[CHECK] (1020 - 41) / 11 = 89\n[RESULT] 1020\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 9 by 10 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 9 * 10 = 90\n[STEP 2] Perimeter = 2 * (9 + 10) = 38\n[CHECK] 90 / 9 = 10\n[RESULT] area=90, perimeter=38\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 58 watts per hour for 12 hours plus a 13 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 58 * 12 = 696\n[STEP 2] Add burst = 696 + 13 = 709\n[CHECK] (709 - 13) / 12 = 58\n[RESULT] 709\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 23 by 15 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 23 * 15 = 345\n[STEP 2] Perimeter = 2 * (23 + 15) = 76\n[CHECK] 345 / 23 = 15\n[RESULT] area=345, perimeter=76\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 13x + 47 = 138.\nResponse:\n",
+    "target": "[STEP 1] Subtract 47: 13x = 138 - 47 = 91\n[STEP 2] Divide by 13: x = 91 / 13 = 7\n[CHECK] 13 * 7 + 47 = 138\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 10 by 20 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 10 * 20 = 200\n[STEP 2] Perimeter = 2 * (10 + 20) = 60\n[CHECK] 200 / 10 = 20\n[RESULT] area=200, perimeter=60\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 58 meters per hour for 11 hours plus a 23 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 58 * 11 = 638\n[STEP 2] Add burst = 638 + 23 = 661\n[CHECK] (661 - 23) / 11 = 58\n[RESULT] 661\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 88 liters per hour for 10 hours plus a 30 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 88 * 10 = 880\n[STEP 2] Add burst = 880 + 30 = 910\n[CHECK] (910 - 30) / 10 = 88\n[RESULT] 910\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (17 + 75) - 31 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 17 + 75 = 92\n[STEP 2] Subtract 31: 92 - 31 = 61\n[CHECK] 61 + 31 = 92\n[RESULT] 61\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (19 + 57) - 76 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 19 + 57 = 76\n[STEP 2] Subtract 76: 76 - 76 = 0\n[CHECK] 0 + 76 = 76\n[RESULT] 0\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 7 cables at $40 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 7 * 40 = 280\n[STEP 2] Tax = 280 * 5/100 = 14\n[CHECK] 280 + 14 = 294\n[RESULT] 294\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 19 drives at $12 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 19 * 12 = 228\n[STEP 2] Tax = 228 * 8/100 = 18.24\n[CHECK] 228 + 18.24 = 246.24\n[RESULT] 246.24\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 46 liters per hour for 8 hours plus a 11 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 46 * 8 = 368\n[STEP 2] Add burst = 368 + 11 = 379\n[CHECK] (379 - 11) / 8 = 46\n[RESULT] 379\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (80 + 91) - 24 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 80 + 91 = 171\n[STEP 2] Subtract 24: 171 - 24 = 147\n[CHECK] 147 + 24 = 171\n[RESULT] 147\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 83 liters per hour for 9 hours plus a 22 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 83 * 9 = 747\n[STEP 2] Add burst = 747 + 22 = 769\n[CHECK] (769 - 22) / 9 = 83\n[RESULT] 769\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 15 routers at $12 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 15 * 12 = 180\n[STEP 2] Tax = 180 * 12/100 = 21.60\n[CHECK] 180 + 21.60 = 201.60\n[RESULT] 201.60\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 29 meters per hour for 6 hours plus a 16 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 29 * 6 = 174\n[STEP 2] Add burst = 174 + 16 = 190\n[CHECK] (190 - 16) / 6 = 29\n[RESULT] 190\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (80 + 70) - 19 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 80 + 70 = 150\n[STEP 2] Subtract 19: 150 - 19 = 131\n[CHECK] 131 + 19 = 150\n[RESULT] 131\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 66 meters per hour for 2 hours plus a 5 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 66 * 2 = 132\n[STEP 2] Add burst = 132 + 5 = 137\n[CHECK] (137 - 5) / 2 = 66\n[RESULT] 137\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 servers at $40 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 40 = 720\n[STEP 2] Tax = 720 * 10/100 = 72\n[CHECK] 720 + 72 = 792\n[RESULT] 792\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 3 GPUs at $25 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 3 * 25 = 75\n[STEP 2] Tax = 75 * 12/100 = 9\n[CHECK] 75 + 9 = 84\n[RESULT] 84\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (38 + 64) - 79 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 38 + 64 = 102\n[STEP 2] Subtract 79: 102 - 79 = 23\n[CHECK] 23 + 79 = 102\n[RESULT] 23\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (47 + 46) - 57 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 47 + 46 = 93\n[STEP 2] Subtract 57: 93 - 57 = 36\n[CHECK] 36 + 57 = 93\n[RESULT] 36\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 13x + 63 = 193.\nResponse:\n",
+    "target": "[STEP 1] Subtract 63: 13x = 193 - 63 = 130\n[STEP 2] Divide by 13: x = 130 / 13 = 10\n[CHECK] 13 * 10 + 63 = 193\n[RESULT] 10\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (57 + 59) - 17 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 57 + 59 = 116\n[STEP 2] Subtract 17: 116 - 17 = 99\n[CHECK] 99 + 17 = 116\n[RESULT] 99\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 9 by 25 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 9 * 25 = 225\n[STEP 2] Perimeter = 2 * (9 + 25) = 68\n[CHECK] 225 / 9 = 25\n[RESULT] area=225, perimeter=68\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 14 batteries at $75 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 14 * 75 = 1050\n[STEP 2] Tax = 1050 * 20/100 = 210\n[CHECK] 1050 + 210 = 1260\n[RESULT] 1260\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 10 meters per hour for 7 hours plus a 34 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 10 * 7 = 70\n[STEP 2] Add burst = 70 + 34 = 104\n[CHECK] (104 - 34) / 7 = 10\n[RESULT] 104\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 13 GPUs at $20 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 13 * 20 = 260\n[STEP 2] Tax = 260 * 20/100 = 52\n[CHECK] 260 + 52 = 312\n[RESULT] 312\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 82 watts per hour for 12 hours plus a 39 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 82 * 12 = 984\n[STEP 2] Add burst = 984 + 39 = 1023\n[CHECK] (1023 - 39) / 12 = 82\n[RESULT] 1023\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 10x + 47 = 147.\nResponse:\n",
+    "target": "[STEP 1] Subtract 47: 10x = 147 - 47 = 100\n[STEP 2] Divide by 10: x = 100 / 10 = 10\n[CHECK] 10 * 10 + 47 = 147\n[RESULT] 10\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 15 by 15 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 15 * 15 = 225\n[STEP 2] Perimeter = 2 * (15 + 15) = 60\n[CHECK] 225 / 15 = 15\n[RESULT] area=225, perimeter=60\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 14x + 47 = 145.\nResponse:\n",
+    "target": "[STEP 1] Subtract 47: 14x = 145 - 47 = 98\n[STEP 2] Divide by 14: x = 98 / 14 = 7\n[CHECK] 14 * 7 + 47 = 145\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 11 routers at $15 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 11 * 15 = 165\n[STEP 2] Tax = 165 * 20/100 = 33\n[CHECK] 165 + 33 = 198\n[RESULT] 198\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 67 liters per hour for 3 hours plus a 50 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 67 * 3 = 201\n[STEP 2] Add burst = 201 + 50 = 251\n[CHECK] (251 - 50) / 3 = 67\n[RESULT] 251\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 12 meters per hour for 12 hours plus a 5 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 12 * 12 = 144\n[STEP 2] Add burst = 144 + 5 = 149\n[CHECK] (149 - 5) / 12 = 12\n[RESULT] 149\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 8 by 13 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 8 * 13 = 104\n[STEP 2] Perimeter = 2 * (8 + 13) = 42\n[CHECK] 104 / 8 = 13\n[RESULT] area=104, perimeter=42\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (35 + 73) - 73 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 35 + 73 = 108\n[STEP 2] Subtract 73: 108 - 73 = 35\n[CHECK] 35 + 73 = 108\n[RESULT] 35\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (92 + 54) - 62 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 92 + 54 = 146\n[STEP 2] Subtract 62: 146 - 62 = 84\n[CHECK] 84 + 62 = 146\n[RESULT] 84\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 10x + 69 = 99.\nResponse:\n",
+    "target": "[STEP 1] Subtract 69: 10x = 99 - 69 = 30\n[STEP 2] Divide by 10: x = 30 / 10 = 3\n[CHECK] 10 * 3 + 69 = 99\n[RESULT] 3\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 9 drives at $100 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 9 * 100 = 900\n[STEP 2] Tax = 900 * 5/100 = 45\n[CHECK] 900 + 45 = 945\n[RESULT] 945\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 19 cables at $50 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 19 * 50 = 950\n[STEP 2] Tax = 950 * 20/100 = 190\n[CHECK] 950 + 190 = 1140\n[RESULT] 1140\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 15 by 23 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 15 * 23 = 345\n[STEP 2] Perimeter = 2 * (15 + 23) = 76\n[CHECK] 345 / 15 = 23\n[RESULT] area=345, perimeter=76\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 7x + 20 = 90.\nResponse:\n",
+    "target": "[STEP 1] Subtract 20: 7x = 90 - 20 = 70\n[STEP 2] Divide by 7: x = 70 / 7 = 10\n[CHECK] 7 * 10 + 20 = 90\n[RESULT] 10\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 24 meters per hour for 10 hours plus a 10 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 24 * 10 = 240\n[STEP 2] Add burst = 240 + 10 = 250\n[CHECK] (250 - 10) / 10 = 24\n[RESULT] 250\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 14x + 42 = 210.\nResponse:\n",
+    "target": "[STEP 1] Subtract 42: 14x = 210 - 42 = 168\n[STEP 2] Divide by 14: x = 168 / 14 = 12\n[CHECK] 14 * 12 + 42 = 210\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 19 = 118.\nResponse:\n",
+    "target": "[STEP 1] Subtract 19: 9x = 118 - 19 = 99\n[STEP 2] Divide by 9: x = 99 / 9 = 11\n[CHECK] 9 * 11 + 19 = 118\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 41 liters per hour for 12 hours plus a 49 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 41 * 12 = 492\n[STEP 2] Add burst = 492 + 49 = 541\n[CHECK] (541 - 49) / 12 = 41\n[RESULT] 541\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 23 by 10 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 23 * 10 = 230\n[STEP 2] Perimeter = 2 * (23 + 10) = 66\n[CHECK] 230 / 23 = 10\n[RESULT] area=230, perimeter=66\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (95 + 62) - 37 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 95 + 62 = 157\n[STEP 2] Subtract 37: 157 - 37 = 120\n[CHECK] 120 + 37 = 157\n[RESULT] 120\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 38 kilograms per hour for 11 hours plus a 31 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 38 * 11 = 418\n[STEP 2] Add burst = 418 + 31 = 449\n[CHECK] (449 - 31) / 11 = 38\n[RESULT] 449\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 4 by 4 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 4 * 4 = 16\n[STEP 2] Perimeter = 2 * (4 + 4) = 16\n[CHECK] 16 / 4 = 4\n[RESULT] area=16, perimeter=16\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (63 + 33) - 69 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 63 + 33 = 96\n[STEP 2] Subtract 69: 96 - 69 = 27\n[CHECK] 27 + 69 = 96\n[RESULT] 27\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 13 by 5 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 13 * 5 = 65\n[STEP 2] Perimeter = 2 * (13 + 5) = 36\n[CHECK] 65 / 13 = 5\n[RESULT] area=65, perimeter=36\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (94 + 45) - 74 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 94 + 45 = 139\n[STEP 2] Subtract 74: 139 - 74 = 65\n[CHECK] 65 + 74 = 139\n[RESULT] 65\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 29 = 104.\nResponse:\n",
+    "target": "[STEP 1] Subtract 29: 15x = 104 - 29 = 75\n[STEP 2] Divide by 15: x = 75 / 15 = 5\n[CHECK] 15 * 5 + 29 = 104\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 30 liters per hour for 4 hours plus a 25 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 30 * 4 = 120\n[STEP 2] Add burst = 120 + 25 = 145\n[CHECK] (145 - 25) / 4 = 30\n[RESULT] 145\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 23 by 10 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 23 * 10 = 230\n[STEP 2] Perimeter = 2 * (23 + 10) = 66\n[CHECK] 230 / 23 = 10\n[RESULT] area=230, perimeter=66\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 14x + 37 = 163.\nResponse:\n",
+    "target": "[STEP 1] Subtract 37: 14x = 163 - 37 = 126\n[STEP 2] Divide by 14: x = 126 / 14 = 9\n[CHECK] 14 * 9 + 37 = 163\n[RESULT] 9\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 10x + 75 = 115.\nResponse:\n",
+    "target": "[STEP 1] Subtract 75: 10x = 115 - 75 = 40\n[STEP 2] Divide by 10: x = 40 / 10 = 4\n[CHECK] 10 * 4 + 75 = 115\n[RESULT] 4\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 48 watts per hour for 7 hours plus a 32 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 48 * 7 = 336\n[STEP 2] Add burst = 336 + 32 = 368\n[CHECK] (368 - 32) / 7 = 48\n[RESULT] 368\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 5x + 30 = 65.\nResponse:\n",
+    "target": "[STEP 1] Subtract 30: 5x = 65 - 30 = 35\n[STEP 2] Divide by 5: x = 35 / 5 = 7\n[CHECK] 5 * 7 + 30 = 65\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 9 GPUs at $50 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 9 * 50 = 450\n[STEP 2] Tax = 450 * 8/100 = 36\n[CHECK] 450 + 36 = 486\n[RESULT] 486\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 14x + 46 = 214.\nResponse:\n",
+    "target": "[STEP 1] Subtract 46: 14x = 214 - 46 = 168\n[STEP 2] Divide by 14: x = 168 / 14 = 12\n[CHECK] 14 * 12 + 46 = 214\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 17 by 18 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 17 * 18 = 306\n[STEP 2] Perimeter = 2 * (17 + 18) = 70\n[CHECK] 306 / 17 = 18\n[RESULT] area=306, perimeter=70\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 7x + 24 = 108.\nResponse:\n",
+    "target": "[STEP 1] Subtract 24: 7x = 108 - 24 = 84\n[STEP 2] Divide by 7: x = 84 / 7 = 12\n[CHECK] 7 * 12 + 24 = 108\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 11 batteries at $120 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 11 * 120 = 1320\n[STEP 2] Tax = 1320 * 5/100 = 66\n[CHECK] 1320 + 66 = 1386\n[RESULT] 1386\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (74 + 92) - 52 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 74 + 92 = 166\n[STEP 2] Subtract 52: 166 - 52 = 114\n[CHECK] 114 + 52 = 166\n[RESULT] 114\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 8 routers at $25 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 8 * 25 = 200\n[STEP 2] Tax = 200 * 12/100 = 24\n[CHECK] 200 + 24 = 224\n[RESULT] 224\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 42 = 147.\nResponse:\n",
+    "target": "[STEP 1] Subtract 42: 15x = 147 - 42 = 105\n[STEP 2] Divide by 15: x = 105 / 15 = 7\n[CHECK] 15 * 7 + 42 = 147\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 24 by 15 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 24 * 15 = 360\n[STEP 2] Perimeter = 2 * (24 + 15) = 78\n[CHECK] 360 / 24 = 15\n[RESULT] area=360, perimeter=78\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (47 + 25) - 70 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 47 + 25 = 72\n[STEP 2] Subtract 70: 72 - 70 = 2\n[CHECK] 2 + 70 = 72\n[RESULT] 2\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 40 = 85.\nResponse:\n",
+    "target": "[STEP 1] Subtract 40: 15x = 85 - 40 = 45\n[STEP 2] Divide by 15: x = 45 / 15 = 3\n[CHECK] 15 * 3 + 40 = 85\n[RESULT] 3\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 3x + 40 = 58.\nResponse:\n",
+    "target": "[STEP 1] Subtract 40: 3x = 58 - 40 = 18\n[STEP 2] Divide by 3: x = 18 / 3 = 6\n[CHECK] 3 * 6 + 40 = 58\n[RESULT] 6\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 2x + 29 = 37.\nResponse:\n",
+    "target": "[STEP 1] Subtract 29: 2x = 37 - 29 = 8\n[STEP 2] Divide by 2: x = 8 / 2 = 4\n[CHECK] 2 * 4 + 29 = 37\n[RESULT] 4\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 8 sensors at $75 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 8 * 75 = 600\n[STEP 2] Tax = 600 * 20/100 = 120\n[CHECK] 600 + 120 = 720\n[RESULT] 720\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 3x + 38 = 71.\nResponse:\n",
+    "target": "[STEP 1] Subtract 38: 3x = 71 - 38 = 33\n[STEP 2] Divide by 3: x = 33 / 3 = 11\n[CHECK] 3 * 11 + 38 = 71\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 7 by 14 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 7 * 14 = 98\n[STEP 2] Perimeter = 2 * (7 + 14) = 42\n[CHECK] 98 / 7 = 14\n[RESULT] area=98, perimeter=42\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 11x + 56 = 78.\nResponse:\n",
+    "target": "[STEP 1] Subtract 56: 11x = 78 - 56 = 22\n[STEP 2] Divide by 11: x = 22 / 11 = 2\n[CHECK] 11 * 2 + 56 = 78\n[RESULT] 2\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 33 meters per hour for 11 hours plus a 31 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 33 * 11 = 363\n[STEP 2] Add burst = 363 + 31 = 394\n[CHECK] (394 - 31) / 11 = 33\n[RESULT] 394\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 4 by 8 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 4 * 8 = 32\n[STEP 2] Perimeter = 2 * (4 + 8) = 24\n[CHECK] 32 / 4 = 8\n[RESULT] area=32, perimeter=24\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 5 by 21 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 5 * 21 = 105\n[STEP 2] Perimeter = 2 * (5 + 21) = 52\n[CHECK] 105 / 5 = 21\n[RESULT] area=105, perimeter=52\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 14 = 164.\nResponse:\n",
+    "target": "[STEP 1] Subtract 14: 15x = 164 - 14 = 150\n[STEP 2] Divide by 15: x = 150 / 15 = 10\n[CHECK] 15 * 10 + 14 = 164\n[RESULT] 10\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 11x + 77 = 198.\nResponse:\n",
+    "target": "[STEP 1] Subtract 77: 11x = 198 - 77 = 121\n[STEP 2] Divide by 11: x = 121 / 11 = 11\n[CHECK] 11 * 11 + 77 = 198\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 82 meters per hour for 8 hours plus a 37 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 82 * 8 = 656\n[STEP 2] Add burst = 656 + 37 = 693\n[CHECK] (693 - 37) / 8 = 82\n[RESULT] 693\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 25 by 23 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 25 * 23 = 575\n[STEP 2] Perimeter = 2 * (25 + 23) = 96\n[CHECK] 575 / 25 = 23\n[RESULT] area=575, perimeter=96\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (72 + 78) - 90 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 72 + 78 = 150\n[STEP 2] Subtract 90: 150 - 90 = 60\n[CHECK] 60 + 90 = 150\n[RESULT] 60\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 17 by 21 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 17 * 21 = 357\n[STEP 2] Perimeter = 2 * (17 + 21) = 76\n[CHECK] 357 / 17 = 21\n[RESULT] area=357, perimeter=76\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 12 by 22 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 12 * 22 = 264\n[STEP 2] Perimeter = 2 * (12 + 22) = 68\n[CHECK] 264 / 12 = 22\n[RESULT] area=264, perimeter=68\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 88 liters per hour for 8 hours plus a 46 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 88 * 8 = 704\n[STEP 2] Add burst = 704 + 46 = 750\n[CHECK] (750 - 46) / 8 = 88\n[RESULT] 750\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 sensors at $12 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 12 = 216\n[STEP 2] Tax = 216 * 20/100 = 43.20\n[CHECK] 216 + 43.20 = 259.20\n[RESULT] 259.20\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 2x + 74 = 86.\nResponse:\n",
+    "target": "[STEP 1] Subtract 74: 2x = 86 - 74 = 12\n[STEP 2] Divide by 2: x = 12 / 2 = 6\n[CHECK] 2 * 6 + 74 = 86\n[RESULT] 6\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 4 GPUs at $75 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 4 * 75 = 300\n[STEP 2] Tax = 300 * 12/100 = 36\n[CHECK] 300 + 36 = 336\n[RESULT] 336\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 3 sensors at $50 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 3 * 50 = 150\n[STEP 2] Tax = 150 * 8/100 = 12\n[CHECK] 150 + 12 = 162\n[RESULT] 162\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 17 by 24 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 17 * 24 = 408\n[STEP 2] Perimeter = 2 * (17 + 24) = 82\n[CHECK] 408 / 17 = 24\n[RESULT] area=408, perimeter=82\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 11 by 6 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 11 * 6 = 66\n[STEP 2] Perimeter = 2 * (11 + 6) = 34\n[CHECK] 66 / 11 = 6\n[RESULT] area=66, perimeter=34\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 59 = 158.\nResponse:\n",
+    "target": "[STEP 1] Subtract 59: 9x = 158 - 59 = 99\n[STEP 2] Divide by 9: x = 99 / 9 = 11\n[CHECK] 9 * 11 + 59 = 158\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 58 watts per hour for 2 hours plus a 49 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 58 * 2 = 116\n[STEP 2] Add burst = 116 + 49 = 165\n[CHECK] (165 - 49) / 2 = 58\n[RESULT] 165\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (48 + 43) - 73 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 48 + 43 = 91\n[STEP 2] Subtract 73: 91 - 73 = 18\n[CHECK] 18 + 73 = 91\n[RESULT] 18\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 16 drives at $25 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 16 * 25 = 400\n[STEP 2] Tax = 400 * 20/100 = 80\n[CHECK] 400 + 80 = 480\n[RESULT] 480\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 10 by 6 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 10 * 6 = 60\n[STEP 2] Perimeter = 2 * (10 + 6) = 32\n[CHECK] 60 / 10 = 6\n[RESULT] area=60, perimeter=32\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 21 = 126.\nResponse:\n",
+    "target": "[STEP 1] Subtract 21: 15x = 126 - 21 = 105\n[STEP 2] Divide by 15: x = 105 / 15 = 7\n[CHECK] 15 * 7 + 21 = 126\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 53 meters per hour for 7 hours plus a 46 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 53 * 7 = 371\n[STEP 2] Add burst = 371 + 46 = 417\n[CHECK] (417 - 46) / 7 = 53\n[RESULT] 417\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 33 watts per hour for 3 hours plus a 38 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 33 * 3 = 99\n[STEP 2] Add burst = 99 + 38 = 137\n[CHECK] (137 - 38) / 3 = 33\n[RESULT] 137\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 14x + 38 = 136.\nResponse:\n",
+    "target": "[STEP 1] Subtract 38: 14x = 136 - 38 = 98\n[STEP 2] Divide by 14: x = 98 / 14 = 7\n[CHECK] 14 * 7 + 38 = 136\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 67 liters per hour for 12 hours plus a 13 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 67 * 12 = 804\n[STEP 2] Add burst = 804 + 13 = 817\n[CHECK] (817 - 13) / 12 = 67\n[RESULT] 817\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 4x + 14 = 42.\nResponse:\n",
+    "target": "[STEP 1] Subtract 14: 4x = 42 - 14 = 28\n[STEP 2] Divide by 4: x = 28 / 4 = 7\n[CHECK] 4 * 7 + 14 = 42\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 18 = 93.\nResponse:\n",
+    "target": "[STEP 1] Subtract 18: 15x = 93 - 18 = 75\n[STEP 2] Divide by 15: x = 75 / 15 = 5\n[CHECK] 15 * 5 + 18 = 93\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 12 servers at $120 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 12 * 120 = 1440\n[STEP 2] Tax = 1440 * 5/100 = 72\n[CHECK] 1440 + 72 = 1512\n[RESULT] 1512\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 58 liters per hour for 2 hours plus a 27 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 58 * 2 = 116\n[STEP 2] Add burst = 116 + 27 = 143\n[CHECK] (143 - 27) / 2 = 58\n[RESULT] 143\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 77 = 242.\nResponse:\n",
+    "target": "[STEP 1] Subtract 77: 15x = 242 - 77 = 165\n[STEP 2] Divide by 15: x = 165 / 15 = 11\n[CHECK] 15 * 11 + 77 = 242\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 9 drives at $250 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 9 * 250 = 2250\n[STEP 2] Tax = 2250 * 5/100 = 112.50\n[CHECK] 2250 + 112.50 = 2362.50\n[RESULT] 2362.50\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 31 meters per hour for 6 hours plus a 19 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 31 * 6 = 186\n[STEP 2] Add burst = 186 + 19 = 205\n[CHECK] (205 - 19) / 6 = 31\n[RESULT] 205\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 22 kilograms per hour for 4 hours plus a 14 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 22 * 4 = 88\n[STEP 2] Add burst = 88 + 14 = 102\n[CHECK] (102 - 14) / 4 = 22\n[RESULT] 102\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 5 by 17 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 5 * 17 = 85\n[STEP 2] Perimeter = 2 * (5 + 17) = 44\n[CHECK] 85 / 5 = 17\n[RESULT] area=85, perimeter=44\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 18 by 17 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 18 * 17 = 306\n[STEP 2] Perimeter = 2 * (18 + 17) = 70\n[CHECK] 306 / 18 = 17\n[RESULT] area=306, perimeter=70\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 6x + 53 = 101.\nResponse:\n",
+    "target": "[STEP 1] Subtract 53: 6x = 101 - 53 = 48\n[STEP 2] Divide by 6: x = 48 / 6 = 8\n[CHECK] 6 * 8 + 53 = 101\n[RESULT] 8\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 76 kilograms per hour for 5 hours plus a 22 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 76 * 5 = 380\n[STEP 2] Add burst = 380 + 22 = 402\n[CHECK] (402 - 22) / 5 = 76\n[RESULT] 402\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 77 liters per hour for 10 hours plus a 7 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 77 * 10 = 770\n[STEP 2] Add burst = 770 + 7 = 777\n[CHECK] (777 - 7) / 10 = 77\n[RESULT] 777\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 21 kilograms per hour for 8 hours plus a 14 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 21 * 8 = 168\n[STEP 2] Add burst = 168 + 14 = 182\n[CHECK] (182 - 14) / 8 = 21\n[RESULT] 182\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 7x + 48 = 90.\nResponse:\n",
+    "target": "[STEP 1] Subtract 48: 7x = 90 - 48 = 42\n[STEP 2] Divide by 7: x = 42 / 7 = 6\n[CHECK] 7 * 6 + 48 = 90\n[RESULT] 6\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 27 meters per hour for 2 hours plus a 47 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 27 * 2 = 54\n[STEP 2] Add burst = 54 + 47 = 101\n[CHECK] (101 - 47) / 2 = 27\n[RESULT] 101\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 14 = 194.\nResponse:\n",
+    "target": "[STEP 1] Subtract 14: 15x = 194 - 14 = 180\n[STEP 2] Divide by 15: x = 180 / 15 = 12\n[CHECK] 15 * 12 + 14 = 194\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 13 by 5 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 13 * 5 = 65\n[STEP 2] Perimeter = 2 * (13 + 5) = 36\n[CHECK] 65 / 13 = 5\n[RESULT] area=65, perimeter=36\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 8x + 23 = 119.\nResponse:\n",
+    "target": "[STEP 1] Subtract 23: 8x = 119 - 23 = 96\n[STEP 2] Divide by 8: x = 96 / 8 = 12\n[CHECK] 8 * 12 + 23 = 119\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (49 + 95) - 26 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 49 + 95 = 144\n[STEP 2] Subtract 26: 144 - 26 = 118\n[CHECK] 118 + 26 = 144\n[RESULT] 118\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 60 kilograms per hour for 4 hours plus a 49 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 60 * 4 = 240\n[STEP 2] Add burst = 240 + 49 = 289\n[CHECK] (289 - 49) / 4 = 60\n[RESULT] 289\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 16 by 18 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 16 * 18 = 288\n[STEP 2] Perimeter = 2 * (16 + 18) = 68\n[CHECK] 288 / 16 = 18\n[RESULT] area=288, perimeter=68\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 63 liters per hour for 6 hours plus a 42 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 63 * 6 = 378\n[STEP 2] Add burst = 378 + 42 = 420\n[CHECK] (420 - 42) / 6 = 63\n[RESULT] 420\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 14 servers at $20 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 14 * 20 = 280\n[STEP 2] Tax = 280 * 5/100 = 14\n[CHECK] 280 + 14 = 294\n[RESULT] 294\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 25 meters per hour for 2 hours plus a 32 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 25 * 2 = 50\n[STEP 2] Add burst = 50 + 32 = 82\n[CHECK] (82 - 32) / 2 = 25\n[RESULT] 82\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 24 by 9 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 24 * 9 = 216\n[STEP 2] Perimeter = 2 * (24 + 9) = 66\n[CHECK] 216 / 24 = 9\n[RESULT] area=216, perimeter=66\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (61 + 26) - 21 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 61 + 26 = 87\n[STEP 2] Subtract 21: 87 - 21 = 66\n[CHECK] 66 + 21 = 87\n[RESULT] 66\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 24 by 12 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 24 * 12 = 288\n[STEP 2] Perimeter = 2 * (24 + 12) = 72\n[CHECK] 288 / 24 = 12\n[RESULT] area=288, perimeter=72\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 5 by 21 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 5 * 21 = 105\n[STEP 2] Perimeter = 2 * (5 + 21) = 52\n[CHECK] 105 / 5 = 21\n[RESULT] area=105, perimeter=52\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (84 + 59) - 71 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 84 + 59 = 143\n[STEP 2] Subtract 71: 143 - 71 = 72\n[CHECK] 72 + 71 = 143\n[RESULT] 72\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 11 = 38.\nResponse:\n",
+    "target": "[STEP 1] Subtract 11: 9x = 38 - 11 = 27\n[STEP 2] Divide by 9: x = 27 / 9 = 3\n[CHECK] 9 * 3 + 11 = 38\n[RESULT] 3\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 19 GPUs at $25 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 19 * 25 = 475\n[STEP 2] Tax = 475 * 20/100 = 95\n[CHECK] 475 + 95 = 570\n[RESULT] 570\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 18 by 12 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 18 * 12 = 216\n[STEP 2] Perimeter = 2 * (18 + 12) = 60\n[CHECK] 216 / 18 = 12\n[RESULT] area=216, perimeter=60\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 72 liters per hour for 12 hours plus a 34 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 72 * 12 = 864\n[STEP 2] Add burst = 864 + 34 = 898\n[CHECK] (898 - 34) / 12 = 72\n[RESULT] 898\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 32 = 131.\nResponse:\n",
+    "target": "[STEP 1] Subtract 32: 9x = 131 - 32 = 99\n[STEP 2] Divide by 9: x = 99 / 9 = 11\n[CHECK] 9 * 11 + 32 = 131\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 42 meters per hour for 11 hours plus a 10 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 42 * 11 = 462\n[STEP 2] Add burst = 462 + 10 = 472\n[CHECK] (472 - 10) / 11 = 42\n[RESULT] 472\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (38 + 19) - 78 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 38 + 19 = 57\n[STEP 2] Subtract 78: 57 - 78 = -21\n[CHECK] -21 + 78 = 57\n[RESULT] -21\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (33 + 55) - 95 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 33 + 55 = 88\n[STEP 2] Subtract 95: 88 - 95 = -7\n[CHECK] -7 + 95 = 88\n[RESULT] -7\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 7 servers at $50 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 7 * 50 = 350\n[STEP 2] Tax = 350 * 20/100 = 70\n[CHECK] 350 + 70 = 420\n[RESULT] 420\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 18 meters per hour for 12 hours plus a 8 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 18 * 12 = 216\n[STEP 2] Add burst = 216 + 8 = 224\n[CHECK] (224 - 8) / 12 = 18\n[RESULT] 224\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 3x + 71 = 107.\nResponse:\n",
+    "target": "[STEP 1] Subtract 71: 3x = 107 - 71 = 36\n[STEP 2] Divide by 3: x = 36 / 3 = 12\n[CHECK] 3 * 12 + 71 = 107\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 7 servers at $250 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 7 * 250 = 1750\n[STEP 2] Tax = 1750 * 5/100 = 87.50\n[CHECK] 1750 + 87.50 = 1837.50\n[RESULT] 1837.50\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 13 by 19 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 13 * 19 = 247\n[STEP 2] Perimeter = 2 * (13 + 19) = 64\n[CHECK] 247 / 13 = 19\n[RESULT] area=247, perimeter=64\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 12 drives at $75 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 12 * 75 = 900\n[STEP 2] Tax = 900 * 10/100 = 90\n[CHECK] 900 + 90 = 990\n[RESULT] 990\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (25 + 65) - 18 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 25 + 65 = 90\n[STEP 2] Subtract 18: 90 - 18 = 72\n[CHECK] 72 + 18 = 90\n[RESULT] 72\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (21 + 49) - 28 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 21 + 49 = 70\n[STEP 2] Subtract 28: 70 - 28 = 42\n[CHECK] 42 + 28 = 70\n[RESULT] 42\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 17 cables at $250 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 17 * 250 = 4250\n[STEP 2] Tax = 4250 * 20/100 = 850\n[CHECK] 4250 + 850 = 5100\n[RESULT] 5100\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 56 kilograms per hour for 8 hours plus a 30 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 56 * 8 = 448\n[STEP 2] Add burst = 448 + 30 = 478\n[CHECK] (478 - 30) / 8 = 56\n[RESULT] 478\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 14 by 21 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 14 * 21 = 294\n[STEP 2] Perimeter = 2 * (14 + 21) = 70\n[CHECK] 294 / 14 = 21\n[RESULT] area=294, perimeter=70\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 10 by 16 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 10 * 16 = 160\n[STEP 2] Perimeter = 2 * (10 + 16) = 52\n[CHECK] 160 / 10 = 16\n[RESULT] area=160, perimeter=52\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 10 servers at $15 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 10 * 15 = 150\n[STEP 2] Tax = 150 * 8/100 = 12\n[CHECK] 150 + 12 = 162\n[RESULT] 162\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 75 kilograms per hour for 5 hours plus a 38 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 75 * 5 = 375\n[STEP 2] Add burst = 375 + 38 = 413\n[CHECK] (413 - 38) / 5 = 75\n[RESULT] 413\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (80 + 86) - 56 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 80 + 86 = 166\n[STEP 2] Subtract 56: 166 - 56 = 110\n[CHECK] 110 + 56 = 166\n[RESULT] 110\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 4x + 38 = 66.\nResponse:\n",
+    "target": "[STEP 1] Subtract 38: 4x = 66 - 38 = 28\n[STEP 2] Divide by 4: x = 28 / 4 = 7\n[CHECK] 4 * 7 + 38 = 66\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 24 by 22 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 24 * 22 = 528\n[STEP 2] Perimeter = 2 * (24 + 22) = 92\n[CHECK] 528 / 24 = 22\n[RESULT] area=528, perimeter=92\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 5 GPUs at $75 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 5 * 75 = 375\n[STEP 2] Tax = 375 * 8/100 = 30\n[CHECK] 375 + 30 = 405\n[RESULT] 405\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (40 + 81) - 51 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 40 + 81 = 121\n[STEP 2] Subtract 51: 121 - 51 = 70\n[CHECK] 70 + 51 = 121\n[RESULT] 70\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (21 + 58) - 48 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 21 + 58 = 79\n[STEP 2] Subtract 48: 79 - 48 = 31\n[CHECK] 31 + 48 = 79\n[RESULT] 31\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 4x + 75 = 119.\nResponse:\n",
+    "target": "[STEP 1] Subtract 75: 4x = 119 - 75 = 44\n[STEP 2] Divide by 4: x = 44 / 4 = 11\n[CHECK] 4 * 11 + 75 = 119\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 75 = 129.\nResponse:\n",
+    "target": "[STEP 1] Subtract 75: 9x = 129 - 75 = 54\n[STEP 2] Divide by 9: x = 54 / 9 = 6\n[CHECK] 9 * 6 + 75 = 129\n[RESULT] 6\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 13x + 45 = 175.\nResponse:\n",
+    "target": "[STEP 1] Subtract 45: 13x = 175 - 45 = 130\n[STEP 2] Divide by 13: x = 130 / 13 = 10\n[CHECK] 13 * 10 + 45 = 175\n[RESULT] 10\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 11 GPUs at $250 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 11 * 250 = 2750\n[STEP 2] Tax = 2750 * 8/100 = 220\n[CHECK] 2750 + 220 = 2970\n[RESULT] 2970\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (73 + 81) - 69 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 73 + 81 = 154\n[STEP 2] Subtract 69: 154 - 69 = 85\n[CHECK] 85 + 69 = 154\n[RESULT] 85\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (24 + 34) - 90 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 24 + 34 = 58\n[STEP 2] Subtract 90: 58 - 90 = -32\n[CHECK] -32 + 90 = 58\n[RESULT] -32\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 7 servers at $12 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 7 * 12 = 84\n[STEP 2] Tax = 84 * 20/100 = 16.80\n[CHECK] 84 + 16.80 = 100.80\n[RESULT] 100.80\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 15 by 13 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 15 * 13 = 195\n[STEP 2] Perimeter = 2 * (15 + 13) = 56\n[CHECK] 195 / 15 = 13\n[RESULT] area=195, perimeter=56\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 6x + 26 = 56.\nResponse:\n",
+    "target": "[STEP 1] Subtract 26: 6x = 56 - 26 = 30\n[STEP 2] Divide by 6: x = 30 / 6 = 5\n[CHECK] 6 * 5 + 26 = 56\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 4 GPUs at $15 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 4 * 15 = 60\n[STEP 2] Tax = 60 * 20/100 = 12\n[CHECK] 60 + 12 = 72\n[RESULT] 72\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 17 cables at $50 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 17 * 50 = 850\n[STEP 2] Tax = 850 * 5/100 = 42.50\n[CHECK] 850 + 42.50 = 892.50\n[RESULT] 892.50\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 30 watts per hour for 5 hours plus a 41 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 30 * 5 = 150\n[STEP 2] Add burst = 150 + 41 = 191\n[CHECK] (191 - 41) / 5 = 30\n[RESULT] 191\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 9 by 11 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 9 * 11 = 99\n[STEP 2] Perimeter = 2 * (9 + 11) = 40\n[CHECK] 99 / 9 = 11\n[RESULT] area=99, perimeter=40\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 8 servers at $250 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 8 * 250 = 2000\n[STEP 2] Tax = 2000 * 20/100 = 400\n[CHECK] 2000 + 400 = 2400\n[RESULT] 2400\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 11x + 79 = 123.\nResponse:\n",
+    "target": "[STEP 1] Subtract 79: 11x = 123 - 79 = 44\n[STEP 2] Divide by 11: x = 44 / 11 = 4\n[CHECK] 11 * 4 + 79 = 123\n[RESULT] 4\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 59 kilograms per hour for 5 hours plus a 38 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 59 * 5 = 295\n[STEP 2] Add burst = 295 + 38 = 333\n[CHECK] (333 - 38) / 5 = 59\n[RESULT] 333\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 8 by 6 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 8 * 6 = 48\n[STEP 2] Perimeter = 2 * (8 + 6) = 28\n[CHECK] 48 / 8 = 6\n[RESULT] area=48, perimeter=28\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 cables at $25 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 25 = 450\n[STEP 2] Tax = 450 * 20/100 = 90\n[CHECK] 450 + 90 = 540\n[RESULT] 540\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (18 + 29) - 77 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 18 + 29 = 47\n[STEP 2] Subtract 77: 47 - 77 = -30\n[CHECK] -30 + 77 = 47\n[RESULT] -30\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 6x + 20 = 32.\nResponse:\n",
+    "target": "[STEP 1] Subtract 20: 6x = 32 - 20 = 12\n[STEP 2] Divide by 6: x = 12 / 6 = 2\n[CHECK] 6 * 2 + 20 = 32\n[RESULT] 2\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (21 + 37) - 79 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 21 + 37 = 58\n[STEP 2] Subtract 79: 58 - 79 = -21\n[CHECK] -21 + 79 = 58\n[RESULT] -21\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 74 meters per hour for 5 hours plus a 33 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 74 * 5 = 370\n[STEP 2] Add burst = 370 + 33 = 403\n[CHECK] (403 - 33) / 5 = 74\n[RESULT] 403\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 5 by 7 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 5 * 7 = 35\n[STEP 2] Perimeter = 2 * (5 + 7) = 24\n[CHECK] 35 / 5 = 7\n[RESULT] area=35, perimeter=24\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 10x + 77 = 187.\nResponse:\n",
+    "target": "[STEP 1] Subtract 77: 10x = 187 - 77 = 110\n[STEP 2] Divide by 10: x = 110 / 10 = 11\n[CHECK] 10 * 11 + 77 = 187\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 5x + 78 = 103.\nResponse:\n",
+    "target": "[STEP 1] Subtract 78: 5x = 103 - 78 = 25\n[STEP 2] Divide by 5: x = 25 / 5 = 5\n[CHECK] 5 * 5 + 78 = 103\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 26 kilograms per hour for 9 hours plus a 26 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 26 * 9 = 234\n[STEP 2] Add burst = 234 + 26 = 260\n[CHECK] (260 - 26) / 9 = 26\n[RESULT] 260\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 36 liters per hour for 10 hours plus a 45 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 36 * 10 = 360\n[STEP 2] Add burst = 360 + 45 = 405\n[CHECK] (405 - 45) / 10 = 36\n[RESULT] 405\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 23 by 5 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 23 * 5 = 115\n[STEP 2] Perimeter = 2 * (23 + 5) = 56\n[CHECK] 115 / 23 = 5\n[RESULT] area=115, perimeter=56\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 78 = 141.\nResponse:\n",
+    "target": "[STEP 1] Subtract 78: 9x = 141 - 78 = 63\n[STEP 2] Divide by 9: x = 63 / 9 = 7\n[CHECK] 9 * 7 + 78 = 141\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 7 by 24 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 7 * 24 = 168\n[STEP 2] Perimeter = 2 * (7 + 24) = 62\n[CHECK] 168 / 7 = 24\n[RESULT] area=168, perimeter=62\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 16 by 5 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 16 * 5 = 80\n[STEP 2] Perimeter = 2 * (16 + 5) = 42\n[CHECK] 80 / 16 = 5\n[RESULT] area=80, perimeter=42\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 15 by 5 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 15 * 5 = 75\n[STEP 2] Perimeter = 2 * (15 + 5) = 40\n[CHECK] 75 / 15 = 5\n[RESULT] area=75, perimeter=40\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 12 by 9 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 12 * 9 = 108\n[STEP 2] Perimeter = 2 * (12 + 9) = 42\n[CHECK] 108 / 12 = 9\n[RESULT] area=108, perimeter=42\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 5 by 20 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 5 * 20 = 100\n[STEP 2] Perimeter = 2 * (5 + 20) = 50\n[CHECK] 100 / 5 = 20\n[RESULT] area=100, perimeter=50\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 19 by 4 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 19 * 4 = 76\n[STEP 2] Perimeter = 2 * (19 + 4) = 46\n[CHECK] 76 / 19 = 4\n[RESULT] area=76, perimeter=46\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 11x + 39 = 61.\nResponse:\n",
+    "target": "[STEP 1] Subtract 39: 11x = 61 - 39 = 22\n[STEP 2] Divide by 11: x = 22 / 11 = 2\n[CHECK] 11 * 2 + 39 = 61\n[RESULT] 2\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 11x + 60 = 137.\nResponse:\n",
+    "target": "[STEP 1] Subtract 60: 11x = 137 - 60 = 77\n[STEP 2] Divide by 11: x = 77 / 11 = 7\n[CHECK] 11 * 7 + 60 = 137\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 4 by 7 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 4 * 7 = 28\n[STEP 2] Perimeter = 2 * (4 + 7) = 22\n[CHECK] 28 / 4 = 7\n[RESULT] area=28, perimeter=22\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 49 kilograms per hour for 4 hours plus a 50 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 49 * 4 = 196\n[STEP 2] Add burst = 196 + 50 = 246\n[CHECK] (246 - 50) / 4 = 49\n[RESULT] 246\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 11x + 34 = 100.\nResponse:\n",
+    "target": "[STEP 1] Subtract 34: 11x = 100 - 34 = 66\n[STEP 2] Divide by 11: x = 66 / 11 = 6\n[CHECK] 11 * 6 + 34 = 100\n[RESULT] 6\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (24 + 41) - 27 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 24 + 41 = 65\n[STEP 2] Subtract 27: 65 - 27 = 38\n[CHECK] 38 + 27 = 65\n[RESULT] 38\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 5 by 5 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 5 * 5 = 25\n[STEP 2] Perimeter = 2 * (5 + 5) = 20\n[CHECK] 25 / 5 = 5\n[RESULT] area=25, perimeter=20\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 10 by 7 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 10 * 7 = 70\n[STEP 2] Perimeter = 2 * (10 + 7) = 34\n[CHECK] 70 / 10 = 7\n[RESULT] area=70, perimeter=34\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 11 by 25 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 11 * 25 = 275\n[STEP 2] Perimeter = 2 * (11 + 25) = 72\n[CHECK] 275 / 11 = 25\n[RESULT] area=275, perimeter=72\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 6x + 16 = 76.\nResponse:\n",
+    "target": "[STEP 1] Subtract 16: 6x = 76 - 16 = 60\n[STEP 2] Divide by 6: x = 60 / 6 = 10\n[CHECK] 6 * 10 + 16 = 76\n[RESULT] 10\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 22 by 6 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 22 * 6 = 132\n[STEP 2] Perimeter = 2 * (22 + 6) = 56\n[CHECK] 132 / 22 = 6\n[RESULT] area=132, perimeter=56\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 11x + 61 = 83.\nResponse:\n",
+    "target": "[STEP 1] Subtract 61: 11x = 83 - 61 = 22\n[STEP 2] Divide by 11: x = 22 / 11 = 2\n[CHECK] 11 * 2 + 61 = 83\n[RESULT] 2\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 17 by 9 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 17 * 9 = 153\n[STEP 2] Perimeter = 2 * (17 + 9) = 52\n[CHECK] 153 / 17 = 9\n[RESULT] area=153, perimeter=52\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 70 kilograms per hour for 6 hours plus a 26 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 70 * 6 = 420\n[STEP 2] Add burst = 420 + 26 = 446\n[CHECK] (446 - 26) / 6 = 70\n[RESULT] 446\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 80 liters per hour for 9 hours plus a 13 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 80 * 9 = 720\n[STEP 2] Add burst = 720 + 13 = 733\n[CHECK] (733 - 13) / 9 = 80\n[RESULT] 733\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 4x + 39 = 75.\nResponse:\n",
+    "target": "[STEP 1] Subtract 39: 4x = 75 - 39 = 36\n[STEP 2] Divide by 4: x = 36 / 4 = 9\n[CHECK] 4 * 9 + 39 = 75\n[RESULT] 9\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 3x + 18 = 48.\nResponse:\n",
+    "target": "[STEP 1] Subtract 18: 3x = 48 - 18 = 30\n[STEP 2] Divide by 3: x = 30 / 3 = 10\n[CHECK] 3 * 10 + 18 = 48\n[RESULT] 10\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 5 servers at $120 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 5 * 120 = 600\n[STEP 2] Tax = 600 * 20/100 = 120\n[CHECK] 600 + 120 = 720\n[RESULT] 720\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 18 by 15 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 18 * 15 = 270\n[STEP 2] Perimeter = 2 * (18 + 15) = 66\n[CHECK] 270 / 18 = 15\n[RESULT] area=270, perimeter=66\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (68 + 82) - 30 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 68 + 82 = 150\n[STEP 2] Subtract 30: 150 - 30 = 120\n[CHECK] 120 + 30 = 150\n[RESULT] 120\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (89 + 88) - 30 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 89 + 88 = 177\n[STEP 2] Subtract 30: 177 - 30 = 147\n[CHECK] 147 + 30 = 177\n[RESULT] 147\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 25 by 11 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 25 * 11 = 275\n[STEP 2] Perimeter = 2 * (25 + 11) = 72\n[CHECK] 275 / 25 = 11\n[RESULT] area=275, perimeter=72\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 2x + 10 = 28.\nResponse:\n",
+    "target": "[STEP 1] Subtract 10: 2x = 28 - 10 = 18\n[STEP 2] Divide by 2: x = 18 / 2 = 9\n[CHECK] 2 * 9 + 10 = 28\n[RESULT] 9\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 3 GPUs at $12 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 3 * 12 = 36\n[STEP 2] Tax = 36 * 20/100 = 7.20\n[CHECK] 36 + 7.20 = 43.20\n[RESULT] 43.20\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 76 meters per hour for 5 hours plus a 25 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 76 * 5 = 380\n[STEP 2] Add burst = 380 + 25 = 405\n[CHECK] (405 - 25) / 5 = 76\n[RESULT] 405\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 13 by 7 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 13 * 7 = 91\n[STEP 2] Perimeter = 2 * (13 + 7) = 40\n[CHECK] 91 / 13 = 7\n[RESULT] area=91, perimeter=40\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 3x + 44 = 56.\nResponse:\n",
+    "target": "[STEP 1] Subtract 44: 3x = 56 - 44 = 12\n[STEP 2] Divide by 3: x = 12 / 3 = 4\n[CHECK] 3 * 4 + 44 = 56\n[RESULT] 4\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 3x + 69 = 102.\nResponse:\n",
+    "target": "[STEP 1] Subtract 69: 3x = 102 - 69 = 33\n[STEP 2] Divide by 3: x = 33 / 3 = 11\n[CHECK] 3 * 11 + 69 = 102\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 15 by 10 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 15 * 10 = 150\n[STEP 2] Perimeter = 2 * (15 + 10) = 50\n[CHECK] 150 / 15 = 10\n[RESULT] area=150, perimeter=50\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 27 = 108.\nResponse:\n",
+    "target": "[STEP 1] Subtract 27: 9x = 108 - 27 = 81\n[STEP 2] Divide by 9: x = 81 / 9 = 9\n[CHECK] 9 * 9 + 27 = 108\n[RESULT] 9\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (31 + 62) - 64 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 31 + 62 = 93\n[STEP 2] Subtract 64: 93 - 64 = 29\n[CHECK] 29 + 64 = 93\n[RESULT] 29\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (60 + 20) - 69 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 60 + 20 = 80\n[STEP 2] Subtract 69: 80 - 69 = 11\n[CHECK] 11 + 69 = 80\n[RESULT] 11\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 67 liters per hour for 7 hours plus a 37 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 67 * 7 = 469\n[STEP 2] Add burst = 469 + 37 = 506\n[CHECK] (506 - 37) / 7 = 67\n[RESULT] 506\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 12 routers at $25 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 12 * 25 = 300\n[STEP 2] Tax = 300 * 5/100 = 15\n[CHECK] 300 + 15 = 315\n[RESULT] 315\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 cables at $250 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 250 = 4500\n[STEP 2] Tax = 4500 * 12/100 = 540\n[CHECK] 4500 + 540 = 5040\n[RESULT] 5040\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 6 by 19 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 6 * 19 = 114\n[STEP 2] Perimeter = 2 * (6 + 19) = 50\n[CHECK] 114 / 6 = 19\n[RESULT] area=114, perimeter=50\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (48 + 15) - 39 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 48 + 15 = 63\n[STEP 2] Subtract 39: 63 - 39 = 24\n[CHECK] 24 + 39 = 63\n[RESULT] 24\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 75 meters per hour for 3 hours plus a 17 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 75 * 3 = 225\n[STEP 2] Add burst = 225 + 17 = 242\n[CHECK] (242 - 17) / 3 = 75\n[RESULT] 242\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 6 routers at $50 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 6 * 50 = 300\n[STEP 2] Tax = 300 * 8/100 = 24\n[CHECK] 300 + 24 = 324\n[RESULT] 324\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (89 + 39) - 15 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 89 + 39 = 128\n[STEP 2] Subtract 15: 128 - 15 = 113\n[CHECK] 113 + 15 = 128\n[RESULT] 113\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (50 + 61) - 47 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 50 + 61 = 111\n[STEP 2] Subtract 47: 111 - 47 = 64\n[CHECK] 64 + 47 = 111\n[RESULT] 64\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (78 + 30) - 16 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 78 + 30 = 108\n[STEP 2] Subtract 16: 108 - 16 = 92\n[CHECK] 92 + 16 = 108\n[RESULT] 92\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 11 sensors at $20 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 11 * 20 = 220\n[STEP 2] Tax = 220 * 8/100 = 17.60\n[CHECK] 220 + 17.60 = 237.60\n[RESULT] 237.60\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 68 = 143.\nResponse:\n",
+    "target": "[STEP 1] Subtract 68: 15x = 143 - 68 = 75\n[STEP 2] Divide by 15: x = 75 / 15 = 5\n[CHECK] 15 * 5 + 68 = 143\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 3 sensors at $250 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 3 * 250 = 750\n[STEP 2] Tax = 750 * 12/100 = 90\n[CHECK] 750 + 90 = 840\n[RESULT] 840\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 81 meters per hour for 8 hours plus a 19 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 81 * 8 = 648\n[STEP 2] Add burst = 648 + 19 = 667\n[CHECK] (667 - 19) / 8 = 81\n[RESULT] 667\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 5 by 12 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 5 * 12 = 60\n[STEP 2] Perimeter = 2 * (5 + 12) = 34\n[CHECK] 60 / 5 = 12\n[RESULT] area=60, perimeter=34\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 11 cables at $12 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 11 * 12 = 132\n[STEP 2] Tax = 132 * 12/100 = 15.84\n[CHECK] 132 + 15.84 = 147.84\n[RESULT] 147.84\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 10 servers at $100 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 10 * 100 = 1000\n[STEP 2] Tax = 1000 * 10/100 = 100\n[CHECK] 1000 + 100 = 1100\n[RESULT] 1100\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 45 liters per hour for 6 hours plus a 23 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 45 * 6 = 270\n[STEP 2] Add burst = 270 + 23 = 293\n[CHECK] (293 - 23) / 6 = 45\n[RESULT] 293\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 5 monitors at $50 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 5 * 50 = 250\n[STEP 2] Tax = 250 * 12/100 = 30\n[CHECK] 250 + 30 = 280\n[RESULT] 280\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 3x + 42 = 60.\nResponse:\n",
+    "target": "[STEP 1] Subtract 42: 3x = 60 - 42 = 18\n[STEP 2] Divide by 3: x = 18 / 3 = 6\n[CHECK] 3 * 6 + 42 = 60\n[RESULT] 6\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 83 kilograms per hour for 3 hours plus a 23 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 83 * 3 = 249\n[STEP 2] Add burst = 249 + 23 = 272\n[CHECK] (272 - 23) / 3 = 83\n[RESULT] 272\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 12x + 29 = 125.\nResponse:\n",
+    "target": "[STEP 1] Subtract 29: 12x = 125 - 29 = 96\n[STEP 2] Divide by 12: x = 96 / 12 = 8\n[CHECK] 12 * 8 + 29 = 125\n[RESULT] 8\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 14 routers at $25 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 14 * 25 = 350\n[STEP 2] Tax = 350 * 12/100 = 42\n[CHECK] 350 + 42 = 392\n[RESULT] 392\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 14 by 12 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 14 * 12 = 168\n[STEP 2] Perimeter = 2 * (14 + 12) = 52\n[CHECK] 168 / 14 = 12\n[RESULT] area=168, perimeter=52\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 13 by 25 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 13 * 25 = 325\n[STEP 2] Perimeter = 2 * (13 + 25) = 76\n[CHECK] 325 / 13 = 25\n[RESULT] area=325, perimeter=76\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 13 by 8 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 13 * 8 = 104\n[STEP 2] Perimeter = 2 * (13 + 8) = 42\n[CHECK] 104 / 13 = 8\n[RESULT] area=104, perimeter=42\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 73 = 136.\nResponse:\n",
+    "target": "[STEP 1] Subtract 73: 9x = 136 - 73 = 63\n[STEP 2] Divide by 9: x = 63 / 9 = 7\n[CHECK] 9 * 7 + 73 = 136\n[RESULT] 7\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 8x + 14 = 38.\nResponse:\n",
+    "target": "[STEP 1] Subtract 14: 8x = 38 - 14 = 24\n[STEP 2] Divide by 8: x = 24 / 8 = 3\n[CHECK] 8 * 3 + 14 = 38\n[RESULT] 3\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 20 by 14 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 20 * 14 = 280\n[STEP 2] Perimeter = 2 * (20 + 14) = 68\n[CHECK] 280 / 20 = 14\n[RESULT] area=280, perimeter=68\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 73 liters per hour for 11 hours plus a 33 liters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 73 * 11 = 803\n[STEP 2] Add burst = 803 + 33 = 836\n[CHECK] (836 - 33) / 11 = 73\n[RESULT] 836\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (51 + 28) - 54 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 51 + 28 = 79\n[STEP 2] Subtract 54: 79 - 54 = 25\n[CHECK] 25 + 54 = 79\n[RESULT] 25\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 10 cables at $75 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 10 * 75 = 750\n[STEP 2] Tax = 750 * 12/100 = 90\n[CHECK] 750 + 90 = 840\n[RESULT] 840\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 66 kilograms per hour for 5 hours plus a 37 kilograms burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 66 * 5 = 330\n[STEP 2] Add burst = 330 + 37 = 367\n[CHECK] (367 - 37) / 5 = 66\n[RESULT] 367\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 79 meters per hour for 7 hours plus a 28 meters burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 79 * 7 = 553\n[STEP 2] Add burst = 553 + 28 = 581\n[CHECK] (581 - 28) / 7 = 79\n[RESULT] 581\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 8x + 36 = 116.\nResponse:\n",
+    "target": "[STEP 1] Subtract 36: 8x = 116 - 36 = 80\n[STEP 2] Divide by 8: x = 80 / 8 = 10\n[CHECK] 8 * 10 + 36 = 116\n[RESULT] 10\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 6 routers at $100 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 6 * 100 = 600\n[STEP 2] Tax = 600 * 12/100 = 72\n[CHECK] 600 + 72 = 672\n[RESULT] 672\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 3 servers at $25 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 3 * 25 = 75\n[STEP 2] Tax = 75 * 8/100 = 6\n[CHECK] 75 + 6 = 81\n[RESULT] 81\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 11 by 4 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 11 * 4 = 44\n[STEP 2] Perimeter = 2 * (11 + 4) = 30\n[CHECK] 44 / 11 = 4\n[RESULT] area=44, perimeter=30\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 3 drives at $25 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 3 * 25 = 75\n[STEP 2] Tax = 75 * 8/100 = 6\n[CHECK] 75 + 6 = 81\n[RESULT] 81\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 55 watts per hour for 9 hours plus a 38 watts burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 55 * 9 = 495\n[STEP 2] Add burst = 495 + 38 = 533\n[CHECK] (533 - 38) / 9 = 55\n[RESULT] 533\n",
+    "meta": {
+      "pattern": 2
+    }
+  }
+]

@@ -1,0 +1,450 @@
+[
+  {
+    "prompt": "Task: Calculate the total cost of 3 turbines at $120 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 3 * 120 = 360\n[STEP 2] Tax = 360 * 5/100 = 18\n[CHECK] 360 + 18 = 378\n[RESULT] 378\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (57 + 32) - 65 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 57 + 32 = 89\n[STEP 2] Subtract 65: 89 - 65 = 24\n[CHECK] 24 + 65 = 89\n[RESULT] 24\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 licenses at $15 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 15 = 270\n[STEP 2] Tax = 270 * 20/100 = 54\n[CHECK] 270 + 54 = 324\n[RESULT] 324\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 8 nodes at $25 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 8 * 25 = 200\n[STEP 2] Tax = 200 * 8/100 = 16\n[CHECK] 200 + 16 = 216\n[RESULT] 216\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (53 + 67) - 49 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 53 + 67 = 120\n[STEP 2] Subtract 49: 120 - 49 = 71\n[CHECK] 71 + 49 = 120\n[RESULT] 71\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (50 + 58) - 84 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 50 + 58 = 108\n[STEP 2] Subtract 84: 108 - 84 = 24\n[CHECK] 24 + 84 = 108\n[RESULT] 24\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (24 + 21) - 49 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 24 + 21 = 45\n[STEP 2] Subtract 49: 45 - 49 = -4\n[CHECK] -4 + 49 = 45\n[RESULT] -4\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 17 turbines at $75 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 17 * 75 = 1275\n[STEP 2] Tax = 1275 * 20/100 = 255\n[CHECK] 1275 + 255 = 1530\n[RESULT] 1530\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 3x + 74 = 89.\nResponse:\n",
+    "target": "[STEP 1] Subtract 74: 3x = 89 - 74 = 15\n[STEP 2] Divide by 3: x = 15 / 3 = 5\n[CHECK] 3 * 5 + 74 = 89\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 76 seconds per hour for 7 hours plus a 27 seconds burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 76 * 7 = 532\n[STEP 2] Add burst = 532 + 27 = 559\n[CHECK] (559 - 27) / 7 = 76\n[RESULT] 559\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 14x + 37 = 163.\nResponse:\n",
+    "target": "[STEP 1] Subtract 37: 14x = 163 - 37 = 126\n[STEP 2] Divide by 14: x = 126 / 14 = 9\n[CHECK] 14 * 9 + 37 = 163\n[RESULT] 9\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 6x + 42 = 102.\nResponse:\n",
+    "target": "[STEP 1] Subtract 42: 6x = 102 - 42 = 60\n[STEP 2] Divide by 6: x = 60 / 6 = 10\n[CHECK] 6 * 10 + 42 = 102\n[RESULT] 10\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 76 seconds per hour for 2 hours plus a 14 seconds burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 76 * 2 = 152\n[STEP 2] Add burst = 152 + 14 = 166\n[CHECK] (166 - 14) / 2 = 76\n[RESULT] 166\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 3 turbines at $100 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 3 * 100 = 300\n[STEP 2] Tax = 300 * 12/100 = 36\n[CHECK] 300 + 36 = 336\n[RESULT] 336\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 19 licenses at $50 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 19 * 50 = 950\n[STEP 2] Tax = 950 * 20/100 = 190\n[CHECK] 950 + 190 = 1140\n[RESULT] 1140\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 12 switches at $250 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 12 * 250 = 3000\n[STEP 2] Tax = 3000 * 12/100 = 360\n[CHECK] 3000 + 360 = 3360\n[RESULT] 3360\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 69 gigabytes per hour for 2 hours plus a 50 gigabytes burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 69 * 2 = 138\n[STEP 2] Add burst = 138 + 50 = 188\n[CHECK] (188 - 50) / 2 = 69\n[RESULT] 188\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (94 + 85) - 26 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 94 + 85 = 179\n[STEP 2] Subtract 26: 179 - 26 = 153\n[CHECK] 153 + 26 = 179\n[RESULT] 153\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 22 seconds per hour for 6 hours plus a 12 seconds burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 22 * 6 = 132\n[STEP 2] Add burst = 132 + 12 = 144\n[CHECK] (144 - 12) / 6 = 22\n[RESULT] 144\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 4x + 62 = 82.\nResponse:\n",
+    "target": "[STEP 1] Subtract 62: 4x = 82 - 62 = 20\n[STEP 2] Divide by 4: x = 20 / 4 = 5\n[CHECK] 4 * 5 + 62 = 82\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 36 gigabytes per hour for 8 hours plus a 9 gigabytes burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 36 * 8 = 288\n[STEP 2] Add burst = 288 + 9 = 297\n[CHECK] (297 - 9) / 8 = 36\n[RESULT] 297\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 16 nodes at $20 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 16 * 20 = 320\n[STEP 2] Tax = 320 * 20/100 = 64\n[CHECK] 320 + 64 = 384\n[RESULT] 384\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (29 + 73) - 80 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 29 + 73 = 102\n[STEP 2] Subtract 80: 102 - 80 = 22\n[CHECK] 22 + 80 = 102\n[RESULT] 22\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 turbines at $100 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 100 = 1800\n[STEP 2] Tax = 1800 * 20/100 = 360\n[CHECK] 1800 + 360 = 2160\n[RESULT] 2160\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 20 by 25 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 20 * 25 = 500\n[STEP 2] Perimeter = 2 * (20 + 25) = 90\n[CHECK] 500 / 20 = 25\n[RESULT] area=500, perimeter=90\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 12 by 15 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 12 * 15 = 180\n[STEP 2] Perimeter = 2 * (12 + 15) = 54\n[CHECK] 180 / 12 = 15\n[RESULT] area=180, perimeter=54\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 14 turbines at $50 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 14 * 50 = 700\n[STEP 2] Tax = 700 * 20/100 = 140\n[CHECK] 700 + 140 = 840\n[RESULT] 840\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 16 licenses at $250 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 16 * 250 = 4000\n[STEP 2] Tax = 4000 * 10/100 = 400\n[CHECK] 4000 + 400 = 4400\n[RESULT] 4400\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (34 + 89) - 20 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 34 + 89 = 123\n[STEP 2] Subtract 20: 123 - 20 = 103\n[CHECK] 103 + 20 = 123\n[RESULT] 103\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 10 by 13 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 10 * 13 = 130\n[STEP 2] Perimeter = 2 * (10 + 13) = 46\n[CHECK] 130 / 10 = 13\n[RESULT] area=130, perimeter=46\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (24 + 82) - 89 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 24 + 82 = 106\n[STEP 2] Subtract 89: 106 - 89 = 17\n[CHECK] 17 + 89 = 106\n[RESULT] 17\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 3 nodes at $25 each plus 5% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 3 * 25 = 75\n[STEP 2] Tax = 75 * 5/100 = 3.75\n[CHECK] 75 + 3.75 = 78.75\n[RESULT] 78.75\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 2x + 25 = 49.\nResponse:\n",
+    "target": "[STEP 1] Subtract 25: 2x = 49 - 25 = 24\n[STEP 2] Divide by 2: x = 24 / 2 = 12\n[CHECK] 2 * 12 + 25 = 49\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 19 by 11 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 19 * 11 = 209\n[STEP 2] Perimeter = 2 * (19 + 11) = 60\n[CHECK] 209 / 19 = 11\n[RESULT] area=209, perimeter=60\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 licenses at $12 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 12 = 216\n[STEP 2] Tax = 216 * 12/100 = 25.92\n[CHECK] 216 + 25.92 = 241.92\n[RESULT] 241.92\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 9x + 60 = 78.\nResponse:\n",
+    "target": "[STEP 1] Subtract 60: 9x = 78 - 60 = 18\n[STEP 2] Divide by 9: x = 18 / 9 = 2\n[CHECK] 9 * 2 + 60 = 78\n[RESULT] 2\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 81 seconds per hour for 9 hours plus a 49 seconds burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 81 * 9 = 729\n[STEP 2] Add burst = 729 + 49 = 778\n[CHECK] (778 - 49) / 9 = 81\n[RESULT] 778\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 14 turbines at $50 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 14 * 50 = 700\n[STEP 2] Tax = 700 * 12/100 = 84\n[CHECK] 700 + 84 = 784\n[RESULT] 784\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 20 by 15 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 20 * 15 = 300\n[STEP 2] Perimeter = 2 * (20 + 15) = 70\n[CHECK] 300 / 20 = 15\n[RESULT] area=300, perimeter=70\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 17 by 8 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 17 * 8 = 136\n[STEP 2] Perimeter = 2 * (17 + 8) = 50\n[CHECK] 136 / 17 = 8\n[RESULT] area=136, perimeter=50\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 23 by 15 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 23 * 15 = 345\n[STEP 2] Perimeter = 2 * (23 + 15) = 76\n[CHECK] 345 / 23 = 15\n[RESULT] area=345, perimeter=76\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 9 by 17 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 9 * 17 = 153\n[STEP 2] Perimeter = 2 * (9 + 17) = 52\n[CHECK] 153 / 9 = 17\n[RESULT] area=153, perimeter=52\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (35 + 77) - 33 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 35 + 77 = 112\n[STEP 2] Subtract 33: 112 - 33 = 79\n[CHECK] 79 + 33 = 112\n[RESULT] 79\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (26 + 77) - 91 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 26 + 77 = 103\n[STEP 2] Subtract 91: 103 - 91 = 12\n[CHECK] 12 + 91 = 103\n[RESULT] 12\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 15 nodes at $120 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 15 * 120 = 1800\n[STEP 2] Tax = 1800 * 10/100 = 180\n[CHECK] 1800 + 180 = 1980\n[RESULT] 1980\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 nodes at $25 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 25 = 450\n[STEP 2] Tax = 450 * 10/100 = 45\n[CHECK] 450 + 45 = 495\n[RESULT] 495\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (34 + 16) - 45 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 34 + 16 = 50\n[STEP 2] Subtract 45: 50 - 45 = 5\n[CHECK] 5 + 45 = 50\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (31 + 79) - 54 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 31 + 79 = 110\n[STEP 2] Subtract 54: 110 - 54 = 56\n[CHECK] 56 + 54 = 110\n[RESULT] 56\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 3x + 79 = 91.\nResponse:\n",
+    "target": "[STEP 1] Subtract 79: 3x = 91 - 79 = 12\n[STEP 2] Divide by 3: x = 12 / 3 = 4\n[CHECK] 3 * 4 + 79 = 91\n[RESULT] 4\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 24 by 4 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 24 * 4 = 96\n[STEP 2] Perimeter = 2 * (24 + 4) = 56\n[CHECK] 96 / 24 = 4\n[RESULT] area=96, perimeter=56\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 21 by 13 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 21 * 13 = 273\n[STEP 2] Perimeter = 2 * (21 + 13) = 68\n[CHECK] 273 / 21 = 13\n[RESULT] area=273, perimeter=68\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (83 + 30) - 58 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 83 + 30 = 113\n[STEP 2] Subtract 58: 113 - 58 = 55\n[CHECK] 55 + 58 = 113\n[RESULT] 55\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 9 by 24 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 9 * 24 = 216\n[STEP 2] Perimeter = 2 * (9 + 24) = 66\n[CHECK] 216 / 9 = 24\n[RESULT] area=216, perimeter=66\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: A system outputs 59 seconds per hour for 8 hours plus a 40 seconds burst. Find the total.\nResponse:\n",
+    "target": "[STEP 1] Base output = 59 * 8 = 472\n[STEP 2] Add burst = 472 + 40 = 512\n[CHECK] (512 - 40) / 8 = 59\n[RESULT] 512\n",
+    "meta": {
+      "pattern": 2
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 12 nodes at $50 each plus 12% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 12 * 50 = 600\n[STEP 2] Tax = 600 * 12/100 = 72\n[CHECK] 600 + 72 = 672\n[RESULT] 672\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 15x + 59 = 119.\nResponse:\n",
+    "target": "[STEP 1] Subtract 59: 15x = 119 - 59 = 60\n[STEP 2] Divide by 15: x = 60 / 15 = 4\n[CHECK] 15 * 4 + 59 = 119\n[RESULT] 4\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Find the area and perimeter of a 25 by 8 rectangle.\nResponse:\n",
+    "target": "[STEP 1] Area = 25 * 8 = 200\n[STEP 2] Perimeter = 2 * (25 + 8) = 66\n[CHECK] 200 / 25 = 8\n[RESULT] area=200, perimeter=66\n",
+    "meta": {
+      "pattern": 3
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 19 switches at $120 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 19 * 120 = 2280\n[STEP 2] Tax = 2280 * 10/100 = 228\n[CHECK] 2280 + 228 = 2508\n[RESULT] 2508\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (77 + 88) - 56 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 77 + 88 = 165\n[STEP 2] Subtract 56: 165 - 56 = 109\n[CHECK] 109 + 56 = 165\n[RESULT] 109\n",
+    "meta": {
+      "pattern": 4
+    }
+  },
+  {
+    "prompt": "Task: Solve for x: 5x + 46 = 71.\nResponse:\n",
+    "target": "[STEP 1] Subtract 46: 5x = 71 - 46 = 25\n[STEP 2] Divide by 5: x = 25 / 5 = 5\n[CHECK] 5 * 5 + 46 = 71\n[RESULT] 5\n",
+    "meta": {
+      "pattern": 1
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 18 nodes at $75 each plus 8% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 18 * 75 = 1350\n[STEP 2] Tax = 1350 * 8/100 = 108\n[CHECK] 1350 + 108 = 1458\n[RESULT] 1458\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 5 licenses at $50 each plus 10% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 5 * 50 = 250\n[STEP 2] Tax = 250 * 10/100 = 25\n[CHECK] 250 + 25 = 275\n[RESULT] 275\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Calculate the total cost of 16 licenses at $75 each plus 20% tax.\nResponse:\n",
+    "target": "[STEP 1] Subtotal = 16 * 75 = 1200\n[STEP 2] Tax = 1200 * 20/100 = 240\n[CHECK] 1200 + 240 = 1440\n[RESULT] 1440\n",
+    "meta": {
+      "pattern": 0
+    }
+  },
+  {
+    "prompt": "Task: Evaluate (65 + 60) - 38 and verify the result.\nResponse:\n",
+    "target": "[STEP 1] Sum = 65 + 60 = 125\n[STEP 2] Subtract 38: 125 - 38 = 87\n[CHECK] 87 + 38 = 125\n[RESULT] 87\n",
+    "meta": {
+      "pattern": 4
+    }
+  }
+]

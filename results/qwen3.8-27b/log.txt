@@ -1,0 +1,148 @@
+[18:52:29] loaded Qwen3_5ForCausalLM /root/models/qwen3.8-27b on cuda:0 in 25.7s layers=[21, 27, 32, 37, 43, 48, 53, 59] lora1=37 layer_list=model.layers n=64 gate_proj=(17408, 5120)
+[18:52:32] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.04
+[18:53:06]   identity check: base 0.585845 pte-identity 0.586448
+[18:53:54]   step 1/200 loss=0.6076 kl=0.0000 hard=0
+[18:54:17]   step 50/200 loss=0.4215 kl=0.0108 hard=2431
+[18:54:39]   step 100/200 loss=0.0190 kl=0.0017 hard=2085
+[18:55:00]   step 150/200 loss=0.0179 kl=0.0031 hard=2141
+[18:55:22]   step 200/200 loss=0.1281 kl=0.0042 hard=2450
+[18:55:24] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.04 {"phase": "sweep", "task": "realsql", "method": "pte", "seed": 0, "lr": 0.04, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 136.0, "raw_active_edits": 2450, "adapter_bytes_theory": 19632, "entries": 2450, "dev_nll": 0.07589, "eval_seconds": 1.5}
+[18:55:24] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.08
+[18:55:26]   identity check: base 0.585845 pte-identity 0.586448
+[18:55:26]   step 1/200 loss=0.6076 kl=0.0000 hard=0
+[18:55:51]   step 50/200 loss=0.3943 kl=0.0082 hard=3199
+[18:56:16]   step 100/200 loss=0.0214 kl=0.0023 hard=2756
+[18:56:40]   step 150/200 loss=0.0097 kl=0.0037 hard=3396
+[18:57:04]   step 200/200 loss=0.0670 kl=0.0069 hard=3573
+[18:57:06] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.08 {"phase": "sweep", "task": "realsql", "method": "pte", "seed": 0, "lr": 0.08, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 98.1, "raw_active_edits": 3573, "adapter_bytes_theory": 28616, "entries": 3573, "dev_nll": 0.0697, "eval_seconds": 1.5}
+[18:57:06] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.16
+[18:57:07]   identity check: base 0.585845 pte-identity 0.586448
+[18:57:08]   step 1/200 loss=0.6076 kl=0.0000 hard=0
+[18:57:32]   step 50/200 loss=0.3380 kl=0.0055 hard=3663
+[18:57:56]   step 100/200 loss=0.0210 kl=0.0061 hard=3997
+[18:58:21]   step 150/200 loss=0.0075 kl=0.0033 hard=4084
+[18:58:45]   step 200/200 loss=0.0299 kl=0.0069 hard=4099
+[18:58:48] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pte|0|0.16 {"phase": "sweep", "task": "realsql", "method": "pte", "seed": 0, "lr": 0.16, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 97.7, "raw_active_edits": 4099, "adapter_bytes_theory": 32768, "entries": 4092, "dev_nll": 0.07057, "eval_seconds": 1.5}
+[18:58:48] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.001
+[18:58:48]   step 1/200 loss=0.6727
+[18:59:04]   step 50/200 loss=0.4978
+[18:59:19]   step 100/200 loss=0.0572
+[18:59:35]   step 150/200 loss=0.0321
+[18:59:49]   step 200/200 loss=0.2697
+[18:59:51] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.001 {"phase": "sweep", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.001, "train_seconds": 61.5, "adapter_bytes_theory": 30720, "dev_nll": 0.11722, "eval_seconds": 1.4}
+[18:59:51] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.003
+[18:59:51]   step 1/200 loss=0.6727
+[19:00:06]   step 50/200 loss=0.3801
+[19:00:20]   step 100/200 loss=0.0574
+[19:00:35]   step 150/200 loss=0.0262
+[19:00:49]   step 200/200 loss=0.2827
+[19:00:51] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.003 {"phase": "sweep", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.003, "train_seconds": 58.3, "adapter_bytes_theory": 30720, "dev_nll": 0.11478, "eval_seconds": 1.4}
+[19:00:51] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.01
+[19:00:51]   step 1/200 loss=0.6727
+[19:01:05]   step 50/200 loss=0.4469
+[19:01:20]   step 100/200 loss=0.0442
+[19:01:34]   step 150/200 loss=0.0445
+[19:01:49]   step 200/200 loss=0.2622
+[19:01:50] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.01 {"phase": "sweep", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.01, "train_seconds": 57.9, "adapter_bytes_theory": 30720, "dev_nll": 0.10061, "eval_seconds": 1.4}
+[19:01:50] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.03
+[19:01:51]   step 1/200 loss=0.6727
+[19:02:04]   step 50/200 loss=0.4899
+[19:02:19]   step 100/200 loss=0.1035
+[19:02:33]   step 150/200 loss=0.0348
+[19:02:48]   step 200/200 loss=0.2741
+[19:02:49] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|sweep|realsql|pt3|0|0.03 {"phase": "sweep", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.03, "train_seconds": 57.4, "adapter_bytes_theory": 30720, "dev_nll": 0.11824, "eval_seconds": 1.4}
+[19:02:49] best lr from sweep: {'pte': 0.08, 'pt3': 0.01}
+[19:02:49] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|base|0|0.0
+[19:03:45] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|base|0|0.0 {"phase": "main", "task": "realsql", "method": "base", "seed": 0, "lr": 0.0, "adapter_bytes_theory": 0, "test_nll": 0.61178, "wikitext_ppl": 11.1154, "general_ppl": 3.8902, "exact": 23, "n_test": 200, "exact_rate": 0.115, "format_rate": 0.99, "eval_seconds": 56.2}
+[19:03:45] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|0|0.08
+[19:03:47]   identity check: base 0.585845 pte-identity 0.586448
+[19:03:47]   step 1/200 loss=0.6076 kl=0.0000 hard=0
+[19:04:11]   step 50/200 loss=0.3761 kl=0.0070 hard=3111
+[19:04:34]   step 100/200 loss=0.0265 kl=0.0020 hard=2749
+[19:04:56]   step 150/200 loss=0.0098 kl=0.0029 hard=3416
+[19:05:19]   step 200/200 loss=0.0665 kl=0.0048 hard=3574
+[19:05:44] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|0|0.08 {"phase": "main", "task": "realsql", "method": "pte", "seed": 0, "lr": 0.08, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 92.6, "raw_active_edits": 3574, "adapter_bytes_theory": 28624, "entries": 3574, "test_nll": 0.08761, "wikitext_ppl": 11.1175, "general_ppl": 3.8891, "exact": 134, "n_test": 200, "exact_rate": 0.67, "format_rate": 1.0, "eval_seconds": 24.2}
+[19:05:44] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|1|0.08
+[19:05:45]   identity check: base 0.585845 pte-identity 0.586448
+[19:05:46]   step 1/200 loss=0.6578 kl=0.0000 hard=0
+[19:06:08]   step 50/200 loss=0.0553 kl=0.0077 hard=3021
+[19:06:31]   step 100/200 loss=0.1123 kl=0.0043 hard=2725
+[19:06:54]   step 150/200 loss=0.0265 kl=0.0031 hard=3238
+[19:07:17]   step 200/200 loss=0.0438 kl=0.0147 hard=3429
+[19:07:41] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|1|0.08 {"phase": "main", "task": "realsql", "method": "pte", "seed": 1, "lr": 0.08, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 92.0, "raw_active_edits": 3429, "adapter_bytes_theory": 27464, "entries": 3429, "test_nll": 0.08809, "wikitext_ppl": 11.1469, "general_ppl": 3.8796, "exact": 134, "n_test": 200, "exact_rate": 0.67, "format_rate": 1.0, "eval_seconds": 23.1}
+[19:07:41] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|2|0.08
+[19:07:43]   identity check: base 0.585845 pte-identity 0.586448
+[19:07:43]   step 1/200 loss=0.6845 kl=0.0000 hard=0
+[19:08:06]   step 50/200 loss=0.0802 kl=0.0041 hard=2949
+[19:08:28]   step 100/200 loss=0.2291 kl=0.0036 hard=2817
+[19:08:50]   step 150/200 loss=0.0206 kl=0.0032 hard=3553
+[19:09:12]   step 200/200 loss=0.0604 kl=0.0016 hard=3629
+[19:09:37] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pte|2|0.08 {"phase": "main", "task": "realsql", "method": "pte", "seed": 2, "lr": 0.08, "probe_nll_pte_identity": 0.586448, "probe_nll_base": 0.585845, "train_seconds": 89.7, "raw_active_edits": 3629, "adapter_bytes_theory": 29064, "entries": 3629, "test_nll": 0.08846, "wikitext_ppl": 11.1299, "general_ppl": 3.8802, "exact": 130, "n_test": 200, "exact_rate": 0.65, "format_rate": 1.0, "eval_seconds": 23.1}
+[19:09:37] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|0|0.01
+[19:09:37]   step 1/200 loss=0.6727
+[19:09:50]   step 50/200 loss=0.3368
+[19:10:03]   step 100/200 loss=0.0259
+[19:10:17]   step 150/200 loss=0.0223
+[19:10:31]   step 200/200 loss=0.2726
+[19:10:54] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|0|0.01 {"phase": "main", "task": "realsql", "method": "pt3", "seed": 0, "lr": 0.01, "train_seconds": 54.4, "adapter_bytes_theory": 30720, "test_nll": 0.12445, "wikitext_ppl": 12.8257, "general_ppl": 4.0975, "exact": 111, "n_test": 200, "exact_rate": 0.555, "format_rate": 1.0, "eval_seconds": 23.1}
+[19:10:54] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|1|0.01
+[19:10:55]   step 1/200 loss=0.7542
+[19:11:08]   step 50/200 loss=0.1793
+[19:11:22]   step 100/200 loss=0.1647
+[19:11:36]   step 150/200 loss=0.0789
+[19:11:49]   step 200/200 loss=0.0492
+[19:12:10] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|1|0.01 {"phase": "main", "task": "realsql", "method": "pt3", "seed": 1, "lr": 0.01, "train_seconds": 54.5, "adapter_bytes_theory": 30720, "test_nll": 0.14281, "wikitext_ppl": 13.3967, "general_ppl": 4.3468, "exact": 103, "n_test": 200, "exact_rate": 0.515, "format_rate": 0.985, "eval_seconds": 21.2}
+[19:12:10] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|2|0.01
+[19:12:11]   step 1/200 loss=0.7147
+[19:12:24]   step 50/200 loss=0.2501
+[19:12:37]   step 100/200 loss=0.3891
+[19:12:51]   step 150/200 loss=0.1402
+[19:13:05]   step 200/200 loss=0.2466
+[19:13:30] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|pt3|2|0.01 {"phase": "main", "task": "realsql", "method": "pt3", "seed": 2, "lr": 0.01, "train_seconds": 54.9, "adapter_bytes_theory": 30720, "test_nll": 0.2228, "wikitext_ppl": 16.6207, "general_ppl": 6.6008, "exact": 65, "n_test": 200, "exact_rate": 0.325, "format_rate": 1.0, "eval_seconds": 24.7}
+[19:13:30] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|random_pte|0|0.0
+[19:14:09] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|random_pte|0|0.0 {"phase": "main", "task": "realsql", "method": "random_pte", "seed": 0, "lr": 0.0, "adapter_bytes_theory": 32768, "entries": 4092, "test_nll": 0.60135, "wikitext_ppl": 11.1992, "general_ppl": 3.8888, "exact": 22, "n_test": 200, "exact_rate": 0.11, "format_rate": 0.995, "eval_seconds": 39.0}
+[19:14:12] ALL DONE in 1329s; base gate_proj sha256 unchanged
+[19:14:42] loaded Qwen3_5ForCausalLM /root/models/qwen3.8-27b on cuda:0 in 26.2s layers=[21, 27, 32, 37, 43, 48, 53, 59] lora1=37 layer_list=model.layers n=64 gate_proj=(17408, 5120)
+[19:14:45] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_1L|0|0.003
+[19:14:47]   step 1/200 loss=0.6065
+[19:14:55]   step 50/200 loss=0.3360
+[19:15:05]   step 100/200 loss=0.0254
+[19:15:14]   step 150/200 loss=0.0101
+[19:15:23]   step 200/200 loss=0.0289
+[19:15:43] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_1L|0|0.003 {"phase": "main", "task": "realsql", "method": "lora1_1L", "seed": 0, "lr": 0.003, "train_seconds": 37.4, "adapter_bytes_theory": 45056, "test_nll": 0.07693, "wikitext_ppl": 11.2145, "general_ppl": 3.9409, "exact": 133, "n_test": 200, "exact_rate": 0.665, "format_rate": 1.0, "eval_seconds": 19.8}
+[19:15:43] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_1L|1|0.003
+[19:15:43]   step 1/200 loss=0.6555
+[19:15:51]   step 50/200 loss=0.0397
+[19:16:00]   step 100/200 loss=0.0859
+[19:16:09]   step 150/200 loss=0.0323
+[19:16:17]   step 200/200 loss=0.0223
+[19:16:35] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_1L|1|0.003 {"phase": "main", "task": "realsql", "method": "lora1_1L", "seed": 1, "lr": 0.003, "train_seconds": 34.4, "adapter_bytes_theory": 45056, "test_nll": 0.08916, "wikitext_ppl": 11.142, "general_ppl": 3.9056, "exact": 132, "n_test": 200, "exact_rate": 0.66, "format_rate": 1.0, "eval_seconds": 18.0}
+[19:16:35] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_8L|0|0.001
+[19:16:35]   step 1/200 loss=0.6065
+[19:16:45]   step 50/200 loss=0.2705
+[19:16:55]   step 100/200 loss=0.0148
+[19:17:05]   step 150/200 loss=0.0016
+[19:17:14]   step 200/200 loss=0.0100
+[19:17:34] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_8L|0|0.001 {"phase": "main", "task": "realsql", "method": "lora1_8L", "seed": 0, "lr": 0.001, "train_seconds": 39.3, "adapter_bytes_theory": 360448, "test_nll": 0.06138, "wikitext_ppl": 11.1677, "general_ppl": 3.8831, "exact": 146, "n_test": 200, "exact_rate": 0.73, "format_rate": 1.0, "eval_seconds": 20.1}
+[19:17:34] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_8L|1|0.001
+[19:17:35]   step 1/200 loss=0.6555
+[19:17:45]   step 50/200 loss=0.0472
+[19:17:56]   step 100/200 loss=0.0789
+[19:18:06]   step 150/200 loss=0.0269
+[19:18:16]   step 200/200 loss=0.0227
+[19:18:37] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora1_8L|1|0.001 {"phase": "main", "task": "realsql", "method": "lora1_8L", "seed": 1, "lr": 0.001, "train_seconds": 41.5, "adapter_bytes_theory": 360448, "test_nll": 0.06688, "wikitext_ppl": 11.1469, "general_ppl": 3.8876, "exact": 139, "n_test": 200, "exact_rate": 0.695, "format_rate": 1.0, "eval_seconds": 20.6}
+[19:18:37] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora8_8L|0|0.001
+[19:18:37]   step 1/200 loss=0.6065
+[19:18:47]   step 50/200 loss=0.3230
+[19:18:57]   step 100/200 loss=0.0076
+[19:19:06]   step 150/200 loss=0.0045
+[19:19:16]   step 200/200 loss=0.0364
+[19:19:37] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora8_8L|0|0.001 {"phase": "main", "task": "realsql", "method": "lora8_8L", "seed": 0, "lr": 0.001, "train_seconds": 39.5, "adapter_bytes_theory": 2883584, "test_nll": 0.06123, "wikitext_ppl": 11.3089, "general_ppl": 3.9799, "exact": 139, "n_test": 200, "exact_rate": 0.695, "format_rate": 1.0, "eval_seconds": 21.0}
+[19:19:37] RUN qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora8_8L|1|0.001
+[19:19:38]   step 1/200 loss=0.6555
+[19:19:48]   step 50/200 loss=0.0663
+[19:19:59]   step 100/200 loss=0.0512
+[19:20:09]   step 150/200 loss=0.0242
+[19:20:20]   step 200/200 loss=0.0072
+[19:20:40] DONE qwen3.8-27b|steps200|bs4|budget4092|L21,27,32,37,43,48,53,59|l137|me0|mn96|wt32x256|main|realsql|lora8_8L|1|0.001 {"phase": "main", "task": "realsql", "method": "lora8_8L", "seed": 1, "lr": 0.001, "train_seconds": 42.3, "adapter_bytes_theory": 2883584, "test_nll": 0.05114, "wikitext_ppl": 11.2374, "general_ppl": 3.8989, "exact": 149, "n_test": 200, "exact_rate": 0.745, "format_rate": 1.0, "eval_seconds": 19.9}
+[19:20:42] ALL DONE in 386s; base gate_proj sha256 unchanged
