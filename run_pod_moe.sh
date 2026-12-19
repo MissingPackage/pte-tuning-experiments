@@ -8,9 +8,18 @@ export USE_HUB_KERNELS=NO            # hub 'fla' kernel needs triton>3.4 (run #9
 mkdir -p /root/out
 exec > >(tee -a /root/out/stdout.txt) 2>&1
 echo "start $(date -u)"; nvidia-smi --query-gpu=name,memory.total --format=csv; df -h /root | tail -1
-pip install -q "transformers==5.27.1" huggingface_hub hf_transfer
+pip install -q "transformers==5.27.1" huggingface_hub hf_transfer accelerate
 pip install -q flash-linear-attention || true
 pip uninstall -y -q kernels || true
+# transformers 5.27 MoE dispatch reads torch.cuda device memory_clock_rate, missing in torch 2.8 (run #11):
+# use H200 HBM3e bandwidth (4.8 TB/s); only moves the batched_mm/grouped_mm crossover, both are exact.
+python - <<'PY'
+import transformers.integrations.moe as m
+p = m.__file__; s = open(p).read()
+old = "bandwidth = 2 * properties.memory_clock_rate * 1e3 * properties.memory_bus_width / 8"
+if old in s:
+    open(p, "w").write(s.replace(old, "bandwidth = 4.8e12  # patched: torch 2.8 lacks memory_clock_rate")); print("moe.py patched")
+PY
 python -c "import torch,transformers;print(torch.__version__,transformers.__version__,torch.cuda.is_available())"
 export HF_HUB_ENABLE_HF_TRANSFER=1
 python -c "from huggingface_hub import hf_hub_download as d; d('Qwen/Qwen4-35B-A3B','config.json',local_dir='/root/models/qwen4-35b-a3b')"

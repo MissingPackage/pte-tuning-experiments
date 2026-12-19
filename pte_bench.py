@@ -132,7 +132,18 @@ class Ctx:
         self.L_name, self.L = find_layers(model)
         self.orig = {i: gate_of(self.L[i], self.gt) for i in set(layers) | {lora1_layer}}
         self.soft = None
+        self.soft_ids = None  # token ids the soft prompt was initialised from (its stand-in ids for PLE)
         self.pte = None
+        # Qwen4 per-layer n-gram embeddings (PLE) need token ids. With inputs_embeds only, transformers
+        # rebuilds them by matching every embedding against the vocabulary: ~1 TB temporary, and it cannot
+        # match a trained soft prompt (Dennis's review, 12-19). We hand it the true ids, aligned with the
+        # embeddings we built: soft positions -> soft_ids, padding -> pad (masked to eos by the model).
+        self.ple_ids = None
+        self.ple = False
+        for mod in model.modules():
+            if hasattr(mod, "reverse_embedding"):
+                mod.reverse_embedding = self._reverse_embedding
+                self.ple = True
         self.E = model.get_input_embeddings()
         self.pad = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
 
@@ -140,9 +151,15 @@ class Ctx:
         for i, m in self.orig.items():
             set_gate(self.L[i], self.gt, m)
         unwrap_routed(self.L)
-        self.soft, self.pte = None, None
+        self.soft, self.soft_ids, self.pte = None, None, None
         for p in self.model.parameters():
             p.requires_grad_(False)
+
+    def _reverse_embedding(self, inputs_embeds):
+        ids = self.ple_ids
+        assert ids is not None and tuple(ids.shape) == tuple(inputs_embeds.shape[:2]), \
+            f"PLE ids {None if ids is None else tuple(ids.shape)} vs embeds {tuple(inputs_embeds.shape)}"
+        return ids
 
     # build embeddings (with optional soft prompt) for a list of id lists
     def embed(self, seqs, labels=None, left_pad=False):
@@ -152,6 +169,7 @@ class Ctx:
         emb = torch.zeros(B, T, H, device=self.dev, dtype=self.E.weight.dtype)
         att = torch.zeros(B, T, device=self.dev, dtype=torch.long)
         lab = torch.full((B, T), -100, device=self.dev, dtype=torch.long)
+        ids = torch.full((B, T), self.pad, device=self.dev, dtype=torch.long)
         rows = []
         for b, s in enumerate(seqs):
             e = self.E(torch.tensor(s, device=self.dev))
@@ -161,6 +179,7 @@ class Ctx:
             off = T - L if left_pad else 0
             rows.append((b, off, L, e))
             att[b, off:off + L] = 1
+            ids[b, off:off + L] = torch.tensor((list(self.soft_ids) if n_soft else []) + list(s), device=self.dev)
             if labels is not None:
                 lab[b, off + n_soft:off + L] = torch.tensor(labels[b], device=self.dev)
         if any(r[3].requires_grad for r in rows):  # differentiable path (prompt tuning)
@@ -173,6 +192,7 @@ class Ctx:
         else:
             for b, off, L, e in rows:
                 emb[b, off:off + L] = e
+        self.ple_ids = ids
         return emb, att, lab
 
     def token_nll(self, seqs, labels):
@@ -283,6 +303,7 @@ def install(ctx, method, seed):
         ids = ctx.tok.encode("Output format:", add_special_tokens=False)
         ids = (ids * 3)[:3]
         ctx.soft = nn.Parameter(ctx.E.weight[ids].detach().float().clone())
+        ctx.soft_ids = ids
         return [ctx.soft]
     if method.startswith("lora"):
         rank = 1 if method.startswith("lora1") else 8
@@ -406,7 +427,10 @@ def main():
     dev = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
     dt = torch.bfloat16 if a.dtype == "bf16" else torch.float32
     t0 = time.time()
-    tok = AutoTokenizer.from_pretrained(a.model)
+    # Qwen4 ships a tiktoken tokenizer (Qwen4Tokenizer, custom code); its HF-format twin is in tokenizer-compat/ (run #11)
+    import os
+    tdir = os.path.join(a.model, "tokenizer-compat")
+    tok = AutoTokenizer.from_pretrained(tdir if os.path.isdir(tdir) else a.model)
     model = AutoModelForCausalLM.from_pretrained(a.model, dtype=dt, device_map=str(dev))  # 114 GB MoE: straight to GPU
     model.config.use_cache = False
     for k in ("temperature", "top_p", "top_k"):

@@ -1,0 +1,6 @@
+[22:30:03] loaded Qwen4MoeForCausalLM /root/models/qwen4-35b-a3b on cuda:0 in 46.6s layers=[13, 17, 20, 23, 27, 30, 33, 37] lora1=23 layer_list=model.layers n=40 gate_proj=(512, 2048)
+[22:30:19] RUN qwen4-35b-a3b|steps200|bs4|budget4092|L13,17,20,23,27,30,33,37|l123|me0|mn96|wt32x256|ptrouted|ltshared|sweep|realsql|pte|0|0.04
+[22:31:07]   identity check: base 0.682215 pte-identity 0.682215
+[22:31:09]   step 1/200 loss=0.6841 kl=0.0000 hard=0
+[22:33:35]   step 50/200 loss=0.3067 kl=0.0113 hard=1176
+[22:36:01]   step 100/200 loss=0.0357 kl=0.0051 hard=1331
